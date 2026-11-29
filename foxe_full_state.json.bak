@@ -74119,7 +74119,7 @@
     {
       "id": "ld_28",
       "tanggal": "2026-11-28",
-      "leads": 29.0,
+      "leads": 30.0,
       "dp": 9.0,
       "sesiFoto": 5.0,
       "transaksi": 14.0
@@ -86219,10 +86219,16 @@
   ],
   "sync": [
     {
-      "id": "sy_20261128-2140",
-      "mulai": "2026-11-28T21:40:59.868819+00:00",
+      "id": "sy_20261129-0905",
+      "mulai": "2026-11-29T09:05:55.270271+00:00",
       "status": "berjalan",
       "ringkas": "Sinkronisasi sedang berlangsung..."
+    },
+    {
+      "id": "sy_20261128-2140",
+      "mulai": "2026-11-28T21:40:59.868819+00:00",
+      "status": "sukses",
+      "ringkas": "Integrasi berhasil: 632 order Sep, 458 order Okt, 332 jadwal terpadu Sep (termasuk 141 wisuda), 151 pos pengeluaran Neraca, 279 pipeline Okt."
     },
     {
       "id": "sy_20261128-1400",
@@ -87505,7 +87511,7 @@
     "wisuda_unsoed_9sep_id": "17v-GjdUESuSWDFmduvweCzCe5Cg7QtNn",
     "file1_nov_id": "1PzwR4Z_H_36ey4pD891XnhOS_AyYxlDK",
     "file2_nov_id": "1GthM8cXx2Rm-Qplpc4iYu-jP24JtO3EGDgd3nO5epYw",
-    "last_sync": "2026-11-28T14:00:16.245375+00:00"
+    "last_sync": "2026-11-28T21:40:59.868819+00:00"
   },
   "neracaDetail": [
     {
@@ -230099,7 +230105,7 @@
       {
         "id": "ld_28",
         "tanggal": "2026-11-28",
-        "leads": 29.0,
+        "leads": 30.0,
         "dp": 9.0,
         "sesiFoto": 5.0,
         "transaksi": 14.0
