@@ -24,6 +24,15 @@ import shutil
 if hasattr(sys.stdout, 'reconfigure'):
     sys.stdout.reconfigure(encoding='utf-8')
 
+from month_lifecycle import (
+    CLOSED_CACHE_FILE,
+    REGISTRY_FILE,
+    load_closed_cache,
+    load_registry,
+    now_wib,
+    resolve_month_states,
+)
+
 # Import modul telegram resmi
 try:
     from telegram_notifier import send_telegram_message, load_config
@@ -70,9 +79,16 @@ KNOWN_CREW_ROSTER = {
 
 
 class FoxeSentry:
-    def __init__(self, mode="audit"):
+    def __init__(self, mode="audit", no_tg=False):
         self.mode = mode
-        self.timestamp = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+        self.no_tg = no_tg
+        self.registry = load_registry(REGISTRY_FILE) if os.path.exists(REGISTRY_FILE) else {"months": []}
+        offset = int(self.registry.get("timezone_offset_hours", 7) or 7)
+        self.now_dt = now_wib(offset)
+        self.timestamp = self.now_dt.strftime("%Y-%m-%d %H:%M:%S WIB")
+        self.modes = resolve_month_states(self.registry, self.now_dt) if self.registry.get("months") else {}
+        self.non_frozen_yms = [ym for ym, md in self.modes.items() if md not in ("frozen", "future")]
+        self.frozen_yms = [ym for ym, md in self.modes.items() if md == "frozen"]
         self.critical_errors = []
         self.confusions_anomalies = []
         self.warnings = []
@@ -82,15 +98,29 @@ class FoxeSentry:
         print(f"[{tag}] {msg}")
 
     # =========================================================================
-    # CHECKPOINT 1: Ingestion & Raw Excel Files Integrity
+    # CHECKPOINT 1: Ingestion (Non-Frozen Operational Files + Frozen Caches)
     # =========================================================================
     def check_cp1_files_integrity(self):
-        total_req = len(REQUIRED_OPERATIONAL_FILES)
-        self.log("CP-1", f"Memeriksa integritas {total_req} File Operasional Resmi...")
         import openpyxl
 
+        entry_map = {e["ym"]: e for e in self.registry.get("months", []) if e.get("cache_source") != "historical_cache.json"}
+        req_files = [(self.registry.get("neraca_file", "file_neraca.xlsx"), "Neraca & Buku Kas Studio")]
+        for ym in self.non_frozen_yms:
+            e = entry_map.get(ym, {})
+            lbl = e.get("label", ym)
+            if e.get("log_order_file"):
+                req_files.append((e["log_order_file"], f"Log Order {lbl}"))
+            if e.get("schedule_file"):
+                req_files.append((e["schedule_file"], f"Schedule {lbl}"))
+            for ev in e.get("events", []):
+                if ev.get("file"):
+                    req_files.append((ev["file"], f"Event {ev.get('kategori', '')} ({lbl})"))
+
+        total_req = len(req_files)
+        self.log("CP-1", f"Memeriksa {total_req} file operasional non-frozen ({', '.join(self.non_frozen_yms) or 'none'}) + cache arsip...")
+
         valid_files = 0
-        for fname, desc in REQUIRED_OPERATIONAL_FILES:
+        for fname, desc in req_files:
             if not os.path.exists(fname):
                 self.critical_errors.append({
                     "cp": "CP-1 (Ingestion)",
@@ -110,7 +140,6 @@ class FoxeSentry:
                 })
                 continue
 
-            # Verifikasi apakah file bisa dibuka openpyxl (read-only)
             try:
                 wb = openpyxl.load_workbook(fname, read_only=True, data_only=True)
                 sheets = wb.sheetnames
@@ -132,10 +161,64 @@ class FoxeSentry:
                     "action": "Pastikan file tidak terkunci oleh Excel desktop dan format xlsx/xlsm valid."
                 })
 
-        if valid_files == total_req:
-            self.passed_checks.append(f"Ingestion: {total_req} File Operasional GDrive Lengkap & Terbaca (100%)")
+        # Validasi cache arsip frozen (Jan-Ags historical + Sep+ closed_months_cache)
+        cache_ok = True
+        if not os.path.exists("historical_cache.json"):
+            cache_ok = False
+            self.critical_errors.append({
+                "cp": "CP-1 (Cache Jan-Ags)",
+                "file": "historical_cache.json",
+                "desc": "File cache historis Jan–Ags 'historical_cache.json' tidak ditemukan.",
+                "action": "Pulihkan historical_cache.json dari git."
+            })
+        else:
+            try:
+                with open("historical_cache.json", "r", encoding="utf-8") as hf:
+                    hc = json.load(hf)
+                if len(hc.get("historicalMonths", {})) < 8:
+                    cache_ok = False
+                    self.critical_errors.append({
+                        "cp": "CP-1 (Cache Jan-Ags)",
+                        "file": "historical_cache.json",
+                        "desc": "historical_cache.json tidak lengkap (< 8 bulan).",
+                        "action": "Jalankan parser_historical.py dengan force_reparse=True."
+                    })
+            except Exception as he:
+                cache_ok = False
+                self.critical_errors.append({
+                    "cp": "CP-1 (Cache Jan-Ags)",
+                    "file": "historical_cache.json",
+                    "desc": f"historical_cache.json corrupt: {he}",
+                    "action": "Pulihkan historical_cache.json."
+                })
+
+        if self.frozen_yms:
+            if not os.path.exists(CLOSED_CACHE_FILE):
+                cache_ok = False
+                self.critical_errors.append({
+                    "cp": "CP-1 (Cache Frozen)",
+                    "file": CLOSED_CACHE_FILE,
+                    "desc": f"File cache bulan tertutup '{CLOSED_CACHE_FILE}' hilang.",
+                    "action": "Jalankan 'python deep_sync_foxe.py --no-tg' untuk membangun ulang cache."
+                })
+            else:
+                cc = load_closed_cache(CLOSED_CACHE_FILE)
+                missing_frozen = [ym for ym in self.frozen_yms if ym not in cc.get("months", {})]
+                if missing_frozen:
+                    cache_ok = False
+                    self.critical_errors.append({
+                        "cp": "CP-1 (Cache Frozen)",
+                        "file": CLOSED_CACHE_FILE,
+                        "desc": f"Bulan frozen belum ada di {CLOSED_CACHE_FILE}: {', '.join(missing_frozen)}",
+                        "action": "Jalankan 'python deep_sync_foxe.py --no-tg' untuk melengkapi cache."
+                    })
+
+        if valid_files == total_req and cache_ok:
+            self.passed_checks.append(
+                f"Ingestion: {total_req} File Non-Frozen + Cache {len(self.frozen_yms)} Bulan Frozen Valid (100%)"
+            )
         elif valid_files > 0:
-            self.passed_checks.append(f"Ingestion: {valid_files}/{total_req} File Operasional GDrive Terbaca")
+            self.passed_checks.append(f"Ingestion: {valid_files}/{total_req} File Non-Frozen Terbaca")
 
     # =========================================================================
     # CHECKPOINT 2: State JSON & Schema Integrity
@@ -163,8 +246,11 @@ class FoxeSentry:
             })
             return None
 
-        # Mandatory keys check
-        required_keys = ["config", "orders", "shifts", "neracaDetail", "oktoberPipeline", "oktoberLogOrder"]
+        # Mandatory keys check (lifecycle + legacy compat)
+        required_keys = [
+            "config", "orders", "shifts", "scheduleByMonth", "neracaByMonth",
+            "activeLifecycle", "neracaDetail", "oktoberPipeline", "oktoberLogOrder",
+        ]
         missing_keys = [k for k in required_keys if k not in state]
         if missing_keys:
             self.critical_errors.append({
@@ -186,77 +272,64 @@ class FoxeSentry:
             return
 
         self.log("CP-3", "Mengaudit rekonsiliasi kasir dan matematika keuangan...")
-        
-        # 1. Audit September Orders
+        lo_by_month = state.get("logOrderByMonth", {})
         all_orders = state.get("orders", [])
-        sep_orders = [o for o in all_orders if str(o.get("tanggal", "")).startswith("2026-09")]
-        if sep_orders:
-            tot_sep_omzet = 0
-            tot_sep_cash = 0
-            tot_sep_transfer = 0
+
+        audit_yms = list(self.non_frozen_yms)
+        if not audit_yms:
+            audit_yms = [state.get("config", {}).get("bulan", "2026-11")]
+
+        for ym in audit_yms:
+            m_orders = (lo_by_month.get(ym, {}).get("orders")) if ym in lo_by_month else [
+                o for o in all_orders if str(o.get("tanggal", "")).startswith(f"{ym}-")
+            ]
+            if not m_orders:
+                self.passed_checks.append(f"Kasir {ym}: Belum ada transaksi (Rp 0, siap terima order)")
+                continue
+
+            tot_omzet = 0.0
+            tot_cash = 0.0
+            tot_transfer = 0.0
             anomalous_orders = 0
 
-            for o in sep_orders:
+            for o in m_orders:
                 tot = o.get("total", 0) or 0
                 c = o.get("cash", 0) or 0
                 t = o.get("transfer", 0) or 0
-
                 if tot < 0:
                     anomalous_orders += 1
+                tot_omzet += tot
+                tot_cash += c
+                tot_transfer += t
 
-                tot_sep_omzet += tot
-                tot_sep_cash += c
-                tot_sep_transfer += t
-
-            selisih_sep = abs(tot_sep_omzet - (tot_sep_cash + tot_sep_transfer))
-            if selisih_sep > 1000:
+            selisih = abs(tot_omzet - (tot_cash + tot_transfer))
+            if selisih > 1000:
                 self.confusions_anomalies.append({
-                    "cp": "CP-3 (Reconcile Sep)",
-                    "type": "SELISIH KASIR GANTUNG",
-                    "desc": (f"September: Total Omzet (Rp {tot_sep_omzet:,.0f}) tidak sinkron dengan "
-                             f"Kas+Transfer (Rp {(tot_sep_cash + tot_sep_transfer):,.0f}). "
-                             f"Selisih tidak bertuan: Rp {selisih_sep:,.0f}."),
-                    "action": "Periksa kolom pembayaran kasir di file1.xlsm (Log Order Sept)."
+                    "cp": f"CP-3 (Reconcile {ym})",
+                    "type": f"SELISIH KASIR {ym}",
+                    "desc": (f"{ym}: Total Omzet (Rp {tot_omzet:,.0f}) tidak sinkron dengan "
+                             f"Kas+Transfer (Rp {(tot_cash + tot_transfer):,.0f}). "
+                             f"Selisih: Rp {selisih:,.0f}."),
+                    "action": f"Periksa kolom pembayaran kasir pada Log Order {ym}."
                 })
             else:
-                self.passed_checks.append(f"Kasir September: Reconciled 100% (Rp {tot_sep_omzet:,.0f} | Selisih Rp 0)")
+                self.passed_checks.append(f"Kasir {ym}: Reconciled 100% (Rp {tot_omzet:,.0f} | Selisih Rp 0)")
 
             if anomalous_orders > 0:
                 self.confusions_anomalies.append({
-                    "cp": "CP-3 (Math Sanity)",
+                    "cp": f"CP-3 (Math Sanity {ym})",
                     "type": "OMZET MINUS",
-                    "desc": f"Ditemukan {anomalous_orders} order dengan nominal negatif di September.",
+                    "desc": f"Ditemukan {anomalous_orders} order dengan nominal negatif di {ym}.",
                     "action": "Cek input order apakah ada salah tanda minus."
                 })
 
-        # 2. Audit Oktober Orders
-        okt_lo = state.get("oktoberLogOrder", {})
-        okt_orders = okt_lo.get("orders", [])
-        if okt_orders:
-            tot_okt_omzet = 0
-            tot_okt_cash = 0
-            tot_okt_transfer = 0
-            for o in okt_orders:
-                tot = o.get("total", 0) or 0
-                tot_okt_omzet += tot
-                tot_okt_cash += (o.get("cash", 0) or 0)
-                tot_okt_transfer += (o.get("transfer", 0) or 0)
+        # Audit Neraca Detail Mutasi (compat + non-frozen months)
+        neraca_detail = list(state.get("neracaDetail", []))
+        for ym in audit_yms:
+            nrc_m = state.get("neracaByMonth", {}).get(ym, {})
+            if nrc_m and nrc_m.get("detail"):
+                neraca_detail.extend(nrc_m["detail"])
 
-            selisih_okt = abs(tot_okt_omzet - (tot_okt_cash + tot_okt_transfer))
-            if selisih_okt > 1000:
-                self.confusions_anomalies.append({
-                    "cp": "CP-3 (Reconcile Okt)",
-                    "type": "SELISIH KASIR OKTOBER",
-                    "desc": (f"Oktober: Total Omzet (Rp {tot_okt_omzet:,.0f}) beda dengan "
-                             f"Kas+Transfer (Rp {(tot_okt_cash + tot_okt_transfer):,.0f}). "
-                             f"Selisih: Rp {selisih_okt:,.0f}."),
-                    "action": "Periksa input pembayaran di file1_okt.xlsm."
-                })
-            else:
-                self.passed_checks.append(f"Kasir Oktober: Reconciled 100% (Rp {tot_okt_omzet:,.0f} | Selisih Rp 0)")
-
-        # 3. Audit Neraca Detail Mutasi
-        neraca_detail = state.get("neracaDetail", [])
         corrupted_neraca = 0
         for item in neraca_detail:
             debet = item.get("debet", 0) or 0
@@ -269,7 +342,7 @@ class FoxeSentry:
                 "cp": "CP-3 (Neraca Audit)",
                 "type": "DATA BIAYA CORRUPT",
                 "desc": f"Terdapat {corrupted_neraca} baris di Neraca dengan debet/kredit non-numerik.",
-                "action": "Periksa kolom nominal di file_neraca.xlsx (Sheet Detail)."
+                "action": "Periksa kolom nominal di file_neraca.xlsx."
             })
         else:
             self.passed_checks.append(f"Neraca Keuangan: Buku Detail Valid ({len(neraca_detail)} Mutasi Tervalidasi)")
@@ -282,55 +355,66 @@ class FoxeSentry:
             return
 
         self.log("CP-4", "Mengaudit aturan bisnis, anti-silang bulan, dan anti-ghost slot...")
-        
-        # 1. Anti-Cross-Month Desync Check (Partisi Tanggal Bersih)
-        okt_lo = state.get("oktoberLogOrder", {})
-        okt_orders = okt_lo.get("orders", [])
-        non_okt_in_okt = [o for o in okt_orders if not str(o.get("tanggal", "")).startswith("2026-10")]
-        
-        all_orders = state.get("orders", [])
-        invalid_dates = [o for o in all_orders if not str(o.get("tanggal", "")).startswith("2026-")]
 
-        if non_okt_in_okt:
+        # 1. Anti-Cross-Month Desync Check (Partisi Tanggal Bersih)
+        lo_by_month = state.get("logOrderByMonth", {})
+        cross_leaks = []
+        for ym in self.non_frozen_yms:
+            m_orders = lo_by_month.get(ym, {}).get("orders", [])
+            leaked = [o for o in m_orders if not str(o.get("tanggal", "")).startswith(f"{ym}-")]
+            if leaked:
+                cross_leaks.append((ym, len(leaked)))
+
+        all_orders = state.get("orders", [])
+        invalid_dates = [
+            o for o in all_orders
+            if not re.match(r"^(2026|2027)-\d{2}-\d{2}", str(o.get("tanggal", "")))
+        ]
+
+        if cross_leaks:
+            detail_str = ", ".join(f"{ym}: {cnt} tx" for ym, cnt in cross_leaks)
             self.confusions_anomalies.append({
                 "cp": "CP-4 (Anti-Silang Bulan)",
                 "type": "CROSS-MONTH DATA LEAK",
-                "desc": f"Ditemukan {len(non_okt_in_okt)} transaksi non-Oktober tersusup ke tabel Log Order Oktober!",
-                "action": "Verifikasi tanggal di file1_okt.xlsm."
+                "desc": f"Ditemukan transaksi lintas bulan di Log Order ({detail_str})!",
+                "action": "Verifikasi tanggal di file Log Order bulan terkait."
             })
         elif invalid_dates:
             self.confusions_anomalies.append({
                 "cp": "CP-4 (Anti-Silang Bulan)",
                 "type": "INVALID DATE FORMAT",
-                "desc": f"Ditemukan {len(invalid_dates)} transaksi dengan format tanggal di luar tahun 2026.",
+                "desc": f"Ditemukan {len(invalid_dates)} transaksi dengan format tanggal tidak valid.",
                 "action": "Cek format kolom tanggal di file Log Order."
             })
         else:
-            self.passed_checks.append("Anti-Silang Bulan: Nol Kebocoran Transaksi (Jan–Okt 2026)")
+            self.passed_checks.append("Anti-Silang Bulan: Nol Kebocoran Transaksi")
 
-        # 2. Anti-Ghost Slot & Standard Schedule Color Audit (Oktober Pipeline)
-        pipeline = state.get("oktoberPipeline", {})
-        bookings = pipeline.get("bookings", [])
-        valid_statuses = {"terjadwal", "selesai", "hadir", "reschedule", "confirmed", "done"}
-        unknown_status_count = 0
+        # 2. Anti-Ghost Slot & Standard Schedule Color Audit
+        pip_by_month = state.get("pipelineByMonth", {})
+        sch_by_month = state.get("scheduleByMonth", {})
+        check_sch_yms = sorted(set(self.non_frozen_yms + ["2026-10"]))
         leaked_orange_pelunasan = 0
+        leaked_months = []
 
-        for b in bookings:
-            st = str(b.get("status", "")).lower()
-            if not any(v in st for v in valid_statuses):
-                unknown_status_count += 1
-            
-            # Label Orange wajib dinetralkan sisa pelunasannya (tidak boleh dihitung cash-in hari berjalan)
-            if "reschedule" in st or "orange" in st:
-                sisa = b.get("sisa", 0) or 0
-                if sisa > 0:
-                    leaked_orange_pelunasan += sisa
+        for ym in check_sch_yms:
+            bookings = (pip_by_month.get(ym, {}).get("bookings")) or sch_by_month.get(ym) or []
+            for b in bookings:
+                st = str(b.get("statusSesi") or b.get("status") or "").lower()
+                col = str(b.get("color") or b.get("statusColor") or "").lower()
+                if "reschedule" in st or "orange" in col or b.get("isReschedule"):
+                    sisa = b.get("sisaPelunasan")
+                    if sisa is None:
+                        sisa = b.get("sisa", 0)
+                    if (sisa or 0) > 0:
+                        leaked_orange_pelunasan += sisa
+                        if ym not in leaked_months:
+                            leaked_months.append(ym)
 
         if leaked_orange_pelunasan > 0:
             self.confusions_anomalies.append({
                 "cp": "CP-4 (Schedule Rule)",
                 "type": "ORANGE SLOT OVERESTIMATION",
-                "desc": (f"Booking berstatus Orange (Reschedule) masih memiliki estimasi pelunasan aktif "
+                "desc": (f"Booking berstatus Orange (Reschedule) di {', '.join(leaked_months)} masih memiliki estimasi pelunasan aktif "
                          f"sebesar Rp {leaked_orange_pelunasan:,.0f} yang belum dinetralkan."),
                 "action": "Netralkan sisa pelunasan slot Orange menjadi Rp 0 sesuai Aturan 11."
             })
@@ -463,10 +547,10 @@ class FoxeSentry:
         cp5_stat = "FAIL" if any(e["cp"].startswith("CP-5") for e in self.critical_errors) else "PASS"
 
         items = [
-            ("01. Ingestion 11 File GDrive", cp1_stat),
-            ("02. Skema State JSON", cp2_stat),
-            ("03. Kasir September", cp3_stat),
-            ("04. Kasir Oktober", cp3_stat),
+            ("01. Ingestion Aktif + Cache", cp1_stat),
+            ("02. Skema State & Lifecycle", cp2_stat),
+            ("03. Kasir Bulan Aktif", cp3_stat),
+            ("04. Kasir Transisi/Upcoming", cp3_stat),
             ("05. Neraca Detail Mutasi", cp3_stat),
             ("06. Anti-Silang Bulan Partisi", cp4_stat),
             ("07. Anti-Ghost Slot (DP 30h)", cp4_stat),
@@ -501,9 +585,12 @@ class FoxeSentry:
     # DISPATCHER: Eskalasi Laporan ke Telegram (@NunuFxBot)
     # =========================================================================
     def dispatch_incident_report(self):
-        if not send_telegram_message:
-            self.log("SENTRY", "Modul send_telegram_message tidak tersedia.")
-            return
+        if self.no_tg or not send_telegram_message:
+            if self.no_tg:
+                self.log("SENTRY", "Notifikasi Telegram dilewati (--no-tg).")
+            else:
+                self.log("SENTRY", "Modul send_telegram_message tidak tersedia.")
+            return len(self.critical_errors) == 0 and len(self.confusions_anomalies) == 0
 
         has_critical = len(self.critical_errors) > 0
         has_anomalies = len(self.confusions_anomalies) > 0
@@ -647,6 +734,7 @@ if __name__ == "__main__":
     elif "--verbose" in sys.argv:
         mode_arg = "verbose"
 
-    sentry = FoxeSentry(mode=mode_arg)
+    no_tg_arg = "--no-tg" in sys.argv or "--silent" in sys.argv
+    sentry = FoxeSentry(mode=mode_arg, no_tg=no_tg_arg)
     exit_code = sentry.run_full_audit()
     sys.exit(exit_code)

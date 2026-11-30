@@ -116,26 +116,22 @@ def send_telegram_message(text, chat_id=None, parse_mode="HTML"):
         print(f"[ERROR] Gagal kirim pesan Telegram: {e}")
         return False
 
+def _now_wib():
+    return datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=7)))
+
+
 def build_summary_message(state, bulan=None):
     BULAN_NAMA = ["Januari", "Februari", "Maret", "April", "Mei", "Juni", "Juli", "Agustus", "September", "Oktober", "November", "Desember"]
     cfg = state.get("config", {})
     ok_lo = state.get("oktoberLogOrder", {})
     ok_pip = state.get("oktoberPipeline", {})
 
-    # Auto-detect bulan jika tidak ditentukan secara eksplisit
+    # Auto-detect bulan secara dinamis mengikuti config.bulan -> WIB current YYYY-MM
     if not bulan:
         if cfg.get("bulan"):
             bulan = cfg.get("bulan")
-        elif datetime.datetime.now().month == 11 or state.get("novemberLogOrder", {}).get("orders"):
-            bulan = "2026-11"
-        elif ok_lo and ok_lo.get("orders"):
-            bulan = "2026-10"
-        elif cfg.get("cutoff", "").startswith("2026-10"):
-            bulan = "2026-10"
-        elif datetime.datetime.now().month == 10:
-            bulan = "2026-10"
         else:
-            bulan = "2026-09"
+            bulan = _now_wib().strftime("%Y-%m")
 
     import calendar
     year_val, month_val = int(bulan.split("-")[0]), int(bulan.split("-")[1])
@@ -144,8 +140,19 @@ def build_summary_message(state, bulan=None):
     month_short = BULAN_NAMA[month_val - 1][:3].title()
 
     is_oktober = (bulan == "2026-10")
+    lo_by_month = state.get("logOrderByMonth", {})
+    pip_by_month = state.get("pipelineByMonth", {})
+    sch_by_month = state.get("scheduleByMonth", {})
 
-    if is_oktober:
+    if bulan in lo_by_month:
+        m_lo = lo_by_month[bulan]
+        orders = m_lo.get("orders", [])
+        shifts = m_lo.get("shifts", [])
+        leads_list = m_lo.get("leads", [])
+        cutoff = m_lo.get("cutoff") or (max([o.get("tanggal") for o in orders if o.get("tanggal")] or [f"{bulan}-01"]))
+        expenses = [e for e in state.get("expenses", []) if e.get("tanggal", "").startswith(bulan)]
+        bookings_source = (pip_by_month.get(bulan, {}).get("bookings")) or sch_by_month.get(bulan) or []
+    elif is_oktober:
         cutoff = ok_lo.get("cutoff") or (max([o.get("tanggal") for o in ok_lo.get("orders", []) if o.get("tanggal")] or ["2026-10-01"]))
         orders = ok_lo.get("orders", [])
         shifts = ok_lo.get("shifts", [])
@@ -153,22 +160,24 @@ def build_summary_message(state, bulan=None):
         expenses = [e for e in state.get("expenses", []) if e.get("tanggal", "").startswith("2026-10")]
         bookings_source = ok_pip.get("bookings", [])
     else:
-        cutoff = cfg.get("cutoff") or (max([o.get("tanggal") for o in state.get("orders", []) if o.get("tanggal", "").startswith(bulan)] or [f"{bulan}-{total_days:02d}"]))
+        cutoff = cfg.get("cutoff") if cfg.get("bulan") == bulan and cfg.get("cutoff") else (max([o.get("tanggal") for o in state.get("orders", []) if o.get("tanggal", "").startswith(bulan)] or [f"{bulan}-01"]))
         orders = [o for o in state.get("orders", []) if o.get("tanggal", "").startswith(bulan)]
         shifts = [s for s in state.get("shifts", []) if s.get("tanggal", "").startswith(bulan)]
         leads_list = [l for l in state.get("leads", []) if l.get("tanggal", "").startswith(bulan)]
         expenses = [e for e in state.get("expenses", []) if e.get("tanggal", "").startswith(bulan)]
-        bookings_source = (state.get("scheduleByMonth", {}).get(bulan) or state.get("schedule", {}).get("bookings", []))
+        bookings_source = (sch_by_month.get(bulan) or state.get("schedule", {}).get("bookings", []))
 
     try:
         cutoff_dt = datetime.datetime.strptime(cutoff, "%Y-%m-%d")
     except Exception:
-        cutoff_dt = datetime.datetime.now()
+        cutoff_dt = _now_wib()
     cutoff_day = cutoff_dt.day
 
     tomorrow_dt = cutoff_dt + datetime.timedelta(days=1)
     tomorrow_str = tomorrow_dt.strftime("%Y-%m-%d")
     tomorrow_display = f"{tomorrow_dt.day:02d} {BULAN_NAMA[tomorrow_dt.month-1][:3].upper()} {tomorrow_dt.year}"
+    tomorrow_ym = tomorrow_str[:7]
+    tomorrow_pool = sch_by_month.get(tomorrow_ym) or bookings_source
 
     cash_by_date = defaultdict(float)
     tf_by_date = defaultdict(float)
@@ -349,9 +358,9 @@ def build_summary_message(state, bulan=None):
     shift_lines.append(f"• <b>{'TOTAL SHIFT':<17} : {tot_shifts}</b>")
     shift_block = "\n".join(shift_lines) if shift_lines else "• Belum ada shift tercatat."
 
-    # Jadwal Foto Besok
+    # Jadwal Foto Besok (Cross-Month Aware)
     tomorrow_bookings = [
-        b for b in bookings_source
+        b for b in tomorrow_pool
         if b.get("tgl") == tomorrow_str
     ]
 
@@ -399,6 +408,23 @@ def build_summary_message(state, bulan=None):
             f"• <b>Sabtu, 04 Okt</b> : <b>{len(w_d2)} Sesi Foto</b> (5 Backdrop Wisuda)\n"
             f"• <b>Total Gelombang</b> : <b>{len(w_d1) + len(w_d2)} Sesi Terdaftar</b> (Potensi Kas: Rp 48,65 jt)\n"
             f"• <b>Kesiapan Roster</b> : Siaga 5 Fotografer & Asisten per hari.\n"
+        )
+    elif bulan == "2026-12" and cutoff <= "2026-12-15":
+        w_unsoed = [
+            b for b in bookings_source
+            if b.get("tgl") == "2026-12-15"
+            and "wisuda" in str(b.get("kategori", "")).lower()
+            and not b.get("isReschedule")
+        ]
+        if not w_unsoed:
+            w_unsoed = [b for b in bookings_source if b.get("tgl") == "2026-12-15" and not b.get("isReschedule")]
+        pot_unsoed = sum(float(b.get("harga", 0) or 0) for b in w_unsoed)
+        event_reminder_block = (
+            f"━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n"
+            f"🎓 <b>AGENDA WISUDA UNSOED (15 DES 2026):</b>\n"
+            f"• <b>Selasa, 15 Des</b> : <b>{len(w_unsoed)} Sesi Terdaftar</b> (5 Spot Backdrop)\n"
+            f"• <b>Potensi Omzet</b>  : <b>{rp(pot_unsoed)}</b>\n"
+            f"• <b>Kesiapan Roster</b> : Pantau penambahan booking & kru wisuda.\n"
         )
     else:
         # 2. Jika event sebelumnya sudah lewat (Expired), cari momentum marketing terdekat berikutnya yang AKTIF (dalam jendela H-10)
@@ -466,7 +492,7 @@ def build_summary_message(state, bulan=None):
         else:
             lunas_orders_cnt += 1
 
-    now = datetime.datetime.now()
+    now = _now_wib()
     now_str = f"{now.day:02d} {BULAN_NAMA[now.month-1]} {now.year}, {now.strftime('%H:%M')} WIB"
 
     full_msg = (

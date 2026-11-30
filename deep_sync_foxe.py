@@ -2,53 +2,68 @@
 =============================================================================
 Foxe Studio — Mesin Sinkronisasi & Integrasi Google Drive Utama
 =============================================================================
-Skrip utama yang mengorkestrasikan parser modular:
+Skrip utama yang mengorkestrasikan parser modular berbasis Smart Monthly Lifecycle:
+- months_registry.json & month_lifecycle.py (FROZEN / CLOSING / ACTIVE / UPCOMING)
+- closed_months_cache.json (cache permanen bulan tertutup >= 2026-09)
+- historical_cache.json (cache permanen Jan–Ags 2026)
 - parser_log_order.py (File 1)
-- parser_schedule.py  (File 2)
-- parser_master.py    (File 3)
+- parser_schedule.py  (File 2 & Event Wisuda)
+- parser_neraca.py    (File Neraca multi-tab)
 Dan merakit hasilnya ke:
 - foxe_full_state.json
-- index.html (dan artifact foxe_studio_keuangan.html)
+- index.html & v2/index.html (via assemble_app.py)
 =============================================================================
 """
 
-import os
-import sys
-import json
-import time
+import argparse
 import datetime
+import json
+import os
+import shutil
+import subprocess
+import sys
+import time
+import openpyxl
 import requests
 import urllib3
-import shutil
 
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
-if hasattr(sys.stdout, 'reconfigure'):
-    sys.stdout.reconfigure(encoding='utf-8')
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8")
 
-# Import parser modular (File 1, File 2, dan File Neraca)
-from parser_log_order import parse_log_order
-from parser_schedule import parse_schedule, parse_october_pipeline, parse_september_wisuda
-from parser_neraca import parse_neraca
+from month_lifecycle import (
+    determine_active_month,
+    load_closed_cache,
+    load_registry,
+    now_wib,
+    resolve_month_states,
+    save_closed_cache,
+    save_registry,
+)
 from parser_historical import parse_historical_months
+from parser_log_order import parse_log_order
+from parser_neraca import parse_neraca
+from parser_schedule import parse_month_pipeline
 
+# Tetap pertahankan konstanta ID untuk kompatibilitas modul lain
 LOG_ORDER_FILE_ID = "1tQGIdkwGn4jXwroiMkctmOuEPb_444CJ"
 LOG_ORDER_OKT_FILE_ID = "1xibgfKWJZWmcwh9lxR9Dt7IkHyMi7b75"
 SCHEDULE_SHEET_ID = "14UfXpQhjpRpKtMIwGtdihL0Bu_n5SJpu6vNcLjZ7A8I"
 NERACA_SHEET_ID = "1dvnCNyfZI5z-12081XJjGCVLtMaQpUStYT61qU3orKM"
-
-# Sumber Jadwal September 2026 (Wisuda UIN Saizu 1-2 Sept & Wisuda UNSOED 8-9 Sept)
 WISUDA_UIN_1SEP_FILE_ID = "10ombL-MWte-Gfh9aOkBoSqRAbrA7KiNc"
 WISUDA_UIN_2SEP_FILE_ID = "1QAJ6bRYkpawktaQFSdrPXcTEou0e1RTQ"
 WISUDA_UNSOED_8SEP_FILE_ID = "14zX-ykMTFlff29otmXIlNbl9dF5Eu1vL"
 WISUDA_UNSOED_9SEP_FILE_ID = "17v-GjdUESuSWDFmduvweCzCe5Cg7QtNn"
-
-# Sumber Jadwal Oktober 2026 (Reguler & Wisuda UMP 3 & 4 Okt)
 SCHEDULE_OKT_SHEET_ID = "17QPAAhmPZqkomwajFhAw3JBmDyBFuklfNMqyVqlK484"
 LOG_ORDER_NOV_FILE_ID = "1PzwR4Z_H_36ey4pD891XnhOS_AyYxlDK"
 SCHEDULE_NOV_SHEET_ID = "1GthM8cXx2Rm-Qplpc4iYu-jP24JtO3EGDgd3nO5epYw"
 WISUDA_3OKT_FILE_ID = "1sRILPoZD09Rm5aKn6tswNxvxOiRkSu4Z"
 WISUDA_4OKT_FILE_ID = "1hDeuOh-6fnsP7vzWAl4HVwlYoEumu1hA"
+LOG_ORDER_DES_FILE_ID = "1H2KsFGwYojpSuxaw3zzxZ6UZKhMAemdo"
+SCHEDULE_DES_SHEET_ID = "1ce_o0xCIMfMl4V0tP2R3eQO93fIPR5uOH14RVX4JbgE"
+WISUDA_15DES_FILE_ID = "1dhwxpLiBdJxknLkSUE-RjNTAX-n8gB_P"
+
 
 def safe_save_content(dest_path, content_bytes):
     if not content_bytes or len(content_bytes) < 1000:
@@ -56,8 +71,6 @@ def safe_save_content(dest_path, content_bytes):
         return dest_path
 
     base, ext = os.path.splitext(dest_path)
-    
-    # 1. Coba tulis langsung ke dest_path
     try:
         with open(dest_path, "wb") as f:
             f.write(content_bytes)
@@ -66,17 +79,16 @@ def safe_save_content(dest_path, content_bytes):
     except PermissionError:
         pass
 
-    # 2. Jika dest_path sedang dibuka Excel, coba tulis ke live file
     candidates = [
         f"{base}_live{ext}",
         f"{base}_temp{ext}",
-        f"{base}_dl_{int(time.time())}{ext}"
+        f"{base}_dl_{int(time.time())}{ext}",
     ]
     for c in candidates:
         try:
             with open(c, "wb") as f:
                 f.write(content_bytes)
-            print(f"[WARN] {dest_path} sedang dibuka oleh Excel. Memakai hasil unduh live terbaru: {c} ({len(content_bytes)} bytes)")
+            print(f"[WARN] {dest_path} sedang dibuka Excel. Memakai {c} ({len(content_bytes)} bytes)")
             return c
         except PermissionError:
             continue
@@ -84,48 +96,121 @@ def safe_save_content(dest_path, content_bytes):
     print(f"[WARN] Semua target penulisan {dest_path} terkunci. Memakai salinan lokal.")
     return dest_path
 
+
 def download_gdrive(file_id, dest_path):
     session = requests.Session()
     session.verify = False
     url = "https://drive.google.com/uc?export=download"
     try:
-        res = session.get(url, params={"id": file_id, "confirm": "t"}, stream=True)
+        res = session.get(url, params={"id": file_id, "confirm": "t"}, stream=True, timeout=30)
         token = None
         for k, v in res.cookies.items():
-            if k.startswith('download_warning'):
+            if k.startswith("download_warning"):
                 token = v
                 break
         if token:
-            res = session.get(url, params={"id": file_id, "confirm": token}, stream=True)
-        
-        content = res.content
-        return safe_save_content(dest_path, content)
+            res = session.get(url, params={"id": file_id, "confirm": token}, stream=True, timeout=30)
+        return safe_save_content(dest_path, res.content)
     except Exception as e:
         print(f"[WARN] Gagal mengunduh {dest_path}: {e}. Memakai salinan lokal.")
         return dest_path
+
 
 def download_gsheet(sheet_id, dest_path):
     url = f"https://docs.google.com/spreadsheets/d/{sheet_id}/export?format=xlsx"
     try:
-        res = requests.get(url, verify=False)
+        res = requests.get(url, verify=False, timeout=30)
         if res.status_code == 200 and len(res.content) > 1000:
             return safe_save_content(dest_path, res.content)
-        else:
-            print(f"[WARN] Tidak dapat mengunduh Google Sheet {sheet_id} (status {res.status_code}). Memakai salinan lokal.")
-            return dest_path
+        print(f"[WARN] Tidak dapat mengunduh Google Sheet {sheet_id} (status {res.status_code}). Memakai salinan lokal.")
+        return dest_path
     except Exception as e:
         print(f"[WARN] Gagal mengunduh {dest_path}: {e}. Memakai salinan lokal.")
         return dest_path
 
-def run_integration():
+
+def _acquire_file(fid, dest_path, is_gsheet=True, bootstrap_only=False):
+    if bootstrap_only and os.path.exists(dest_path) and os.path.getsize(dest_path) > 1000:
+        print(f"[LOCAL] Bootstrap cache memakai salinan lokal {dest_path}")
+        return dest_path
+    if is_gsheet:
+        return download_gsheet(fid, dest_path) or dest_path
+    return download_gdrive(fid, dest_path) or dest_path
+
+
+def _empty_neraca():
+    return {"expenses": [], "detail": [], "summary": {}, "rosterGaji": [], "rosterSummary": {}}
+
+
+def _inject_kpi_into_roster(roster_list, kpi_list):
+    if not kpi_list or not roster_list:
+        return 0.0, 0.0
+    pool = 7000000.0
+    bobot = 1.0 / len(kpi_list)
+    kpi_cair_map = {}
+    for kp in kpi_list:
+        nm = str(kp.get("nama", "")).strip().upper()
+        basic = float(kp.get("disiplin", 0) or 0)
+        in_job = (
+            (
+                float(kp.get("akurasi", 0) or 0)
+                + float(kp.get("sop", 0) or 0)
+                + float(kp.get("client", 0) or 0)
+                + float(kp.get("produktivitas", 0) or 0)
+            )
+            / 4.0
+        ) * 3.0
+        op = basic + in_job + float(kp.get("referral", 0) or 0)
+        kpi_cair_map[nm] = round((pool * bobot) * (op / 100.0))
+
+    for r in roster_list:
+        rn = str(r.get("nama", "")).strip().upper()
+        matched_kpi = 0
+        for knm, bcair in kpi_cair_map.items():
+            if knm == rn or knm in rn or rn in knm:
+                matched_kpi = bcair
+                break
+        r["bonus_kpi"] = float(matched_kpi)
+        tot_gaji = float(r.get("total_gaji", 0) or 0)
+        add = float(r.get("additional", 0) or 0)
+        bon = float(r.get("bon", 0) or 0)
+        bonus = float(r.get("bonus", 0) or 0)
+        huk = float(r.get("hukuman", 0) or 0)
+        r["thp"] = tot_gaji + float(matched_kpi) + add + bonus - huk - bon
+
+    return (
+        sum(r.get("bonus_kpi", 0) for r in roster_list),
+        sum(r.get("thp", 0) for r in roster_list),
+    )
+
+
+def _build_sept_wisuda_compat(pipeline_sep, events_meta):
+    bookings = pipeline_sep.get("bookings", [])
+    w_bookings = [b for b in bookings if b.get("kategori") != "Studio Reguler"]
+    bd = pipeline_sep.get("breakdown", {})
+    compat_bd = {}
+    for ev in events_meta:
+        k = ev.get("key")
+        ev_stats = bd.get(k, {"sesi": 0, "nilai": 0.0})
+        compat_bd[k] = {"sesi": ev_stats.get("sesi", 0), "nilai": ev_stats.get("nilai", 0.0)}
+    return {
+        "bookings": w_bookings,
+        "total": len(w_bookings),
+        "totalNilai": sum(b.get("harga", 0.0) for b in w_bookings),
+        "totalDp": sum(b.get("dp", 0.0) for b in w_bookings),
+        "breakdown": compat_bd,
+    }
+
+
+def run_integration(reparse_months=None, freeze_months=None, no_tg=False):
     print("==================================================")
-    print("   FOXE STUDIO — DEEP GOOGLE DRIVE INTEGRATION   ")
+    print("   FOXE STUDIO — SMART LIFECYCLE SYNC ENGINE      ")
     print("==================================================")
-    now = datetime.datetime.now()
-    now_iso = now.astimezone(datetime.timezone.utc).isoformat()
-    sync_id = f"sy_{now.strftime('%Y%m%d-%H%M')}"
-    print(f"Waktu mulai: {now.strftime('%Y-%m-%d %H:%M:%S')}")
-    
+    now_local = datetime.datetime.now()
+    now_iso = now_local.astimezone(datetime.timezone.utc).isoformat()
+    sync_id = f"sy_{now_local.strftime('%Y%m%d-%H%M')}"
+    print(f"Waktu mulai: {now_local.strftime('%Y-%m-%d %H:%M:%S')}")
+
     state_file = "foxe_full_state.json"
     state = {}
     if os.path.exists(state_file):
@@ -155,158 +240,224 @@ def run_integration():
             except Exception as e_mcf:
                 print(f"[WARN] Gagal memuat multiyear_cache.json: {e_mcf}")
 
-    # STEP 3: Tulis sync status 'berjalan'
     current_sync = {
         "id": sync_id,
         "mulai": now_iso,
         "status": "berjalan",
-        "ringkas": "Sinkronisasi sedang berlangsung..."
+        "ringkas": "Sinkronisasi Smart Lifecycle sedang berlangsung...",
     }
     state["sync"].insert(0, current_sync)
     with open(state_file, "w", encoding="utf-8") as f:
         json.dump(state, f, ensure_ascii=False, indent=2)
 
     try:
-        # STEP 4: Unduh sumber operasional resmi (Log Order, Schedule, Wisuda, dan Neraca)
-        print("\n[1/5] Mengunduh sumber operasional (Log Order, Schedule, Wisuda, dan Neraca)...")
-        p_f1 = download_gdrive(LOG_ORDER_FILE_ID, "file1.xlsm") or "file1.xlsm"
-        p_f1_okt = download_gdrive(LOG_ORDER_OKT_FILE_ID, "file1_okt.xlsm") or "file1_okt.xlsm"
-        p_f2 = download_gsheet(SCHEDULE_SHEET_ID, "file2.xlsx") or "file2.xlsx"
-        p_neraca = download_gsheet(NERACA_SHEET_ID, "file_neraca.xlsx") or "file_neraca.xlsx"
-        p_f2_okt = download_gsheet(SCHEDULE_OKT_SHEET_ID, "file2_okt.xlsx") or "file2_okt.xlsx"
-        p_f1_nov = download_gdrive(LOG_ORDER_NOV_FILE_ID, "file1_nov.xlsm") or "file1_nov.xlsm"
-        p_f2_nov = download_gsheet(SCHEDULE_NOV_SHEET_ID, "file2_nov.xlsx") or "file2_nov.xlsx"
-        p_w3 = download_gsheet(WISUDA_3OKT_FILE_ID, "file_wisuda_3okt.xlsx") or "file_wisuda_3okt.xlsx"
-        p_w4 = download_gsheet(WISUDA_4OKT_FILE_ID, "file_wisuda_4okt.xlsx") or "file_wisuda_4okt.xlsx"
-        p_w_uin1 = download_gsheet(WISUDA_UIN_1SEP_FILE_ID, "file_wisuda_uin_1sep.xlsx") or "file_wisuda_uin_1sep.xlsx"
-        p_w_uin2 = download_gsheet(WISUDA_UIN_2SEP_FILE_ID, "file_wisuda_uin_2sep.xlsx") or "file_wisuda_uin_2sep.xlsx"
-        p_w_uns1 = download_gsheet(WISUDA_UNSOED_8SEP_FILE_ID, "file_wisuda_unsoed_8sep.xlsx") or "file_wisuda_unsoed_8sep.xlsx"
-        p_w_uns2 = download_gsheet(WISUDA_UNSOED_9SEP_FILE_ID, "file_wisuda_unsoed_9sep.xlsx") or "file_wisuda_unsoed_9sep.xlsx"
+        registry = load_registry()
+        closed_cache = load_closed_cache()
+        now_dt = now_wib(int(registry.get("timezone_offset_hours", 7) or 7))
+        modes = resolve_month_states(
+            registry,
+            now_dt=now_dt,
+            reparse_months=reparse_months,
+            freeze_months=freeze_months,
+        )
 
-        # STEP 5: Jalankan Parser File 1 (Log Order September & Oktober)
-        print("\n[2/5] Menjalankan parser_log_order.py (File 1 September & Oktober)...")
-        res_f1 = parse_log_order(p_f1, bulan="2026-09")
-        print(f"[OK] File 1 Sept terurai: {len(res_f1['orders'])} transaksi, {len(res_f1['shifts'])} shift, {len(res_f1['cashControl'])} kontrol kas, {len(res_f1['leads'])} data lead.")
-        
-        res_f1_okt = parse_log_order(p_f1_okt, bulan="2026-10")
-        print(f"[OK] File 1 Okt terurai: {len(res_f1_okt['orders'])} transaksi, {len(res_f1_okt['shifts'])} shift, cutoff {res_f1_okt['cutoff']}.")
+        print(f"\n[1/5] Smart Lifecycle Check (WIB: {now_dt.strftime('%Y-%m-%d %H:%M WIB')}):")
+        print("      • 2026-01..2026-08 : FROZEN (historical_cache.json)")
+        for entry in registry.get("months", []):
+            if entry.get("cache_source") == "historical_cache.json":
+                continue
+            ym = entry["ym"]
+            md = modes.get(ym, "future")
+            cached_tag = " [cached]" if ym in closed_cache.get("months", {}) else " [bootstrap needed]"
+            tag = cached_tag if md == "frozen" else ""
+            print(f"      • {ym} ({entry.get('label', ym)}): {md.upper()}{tag}")
 
-        res_f1_nov = parse_log_order(p_f1_nov, bulan="2026-11")
-        print(f"[OK] File 1 Nov terurai: {len(res_f1_nov['orders'])} transaksi, {len(res_f1_nov['shifts'])} shift, cutoff {res_f1_nov['cutoff']}.")
+        # Cek bulan mana saja yang butuh Neraca / parse live
+        month_entries = [
+            e for e in registry.get("months", [])
+            if e.get("cache_source") != "historical_cache.json"
+        ]
+        need_live_entries = [
+            e for e in month_entries
+            if modes.get(e["ym"]) not in ("frozen", "future")
+            or (modes.get(e["ym"]) == "frozen" and e["ym"] not in closed_cache.get("months", {}))
+        ]
 
-        # STEP 6: Jalankan Parser File 2 (Schedule) & Merge Booking Wisuda September
-        print("\n[3/5] Menjalankan parser_schedule.py (File 2 & Wisuda September)...")
-        existing_bk = (state.get("schedule") or {}).get("bookings", [])
-        res_f2_bookings = parse_schedule(p_f2, bulan="2026-09", existing_bookings=existing_bk)
-        print(f"[OK] File 2 terurai: {len(res_f2_bookings)} jadwal booking studio reguler.")
-
-        # Integrasikan 4 File Wisuda September (UIN Saizu & UNSOED)
-        sept_wisuda = parse_september_wisuda(p_w_uin1, p_w_uin2, p_w_uns1, p_w_uns2)
-        b_wisuda_sept = sept_wisuda.get("bookings", [])
-        print(f"[OK] Wisuda September terurai: {len(b_wisuda_sept)} sesi booking (UIN: {sept_wisuda['breakdown']['uin_day1']['sesi']+sept_wisuda['breakdown']['uin_day2']['sesi']}, UNSOED: {sept_wisuda['breakdown']['unsoed_day1']['sesi']+sept_wisuda['breakdown']['unsoed_day2']['sesi']}).")
-
-        # Gabungkan ke bookings resmi September
-        res_f2_bookings = res_f2_bookings + b_wisuda_sept
-        print(f"[OK] Total Jadwal Terpadu September: {len(res_f2_bookings)} sesi booking.")
-
-        res_f2_nov_bookings = parse_schedule(p_f2_nov, bulan="2026-11")
-        print(f"[OK] Schedule November terurai: {len(res_f2_nov_bookings)} jadwal booking reguler.")
-
-        # STEP 7: Jalankan Parser File Neraca (COGS, OPEX, Log Debit Kredit & Gaji Karyawan)
-        print("\n[4/5] Menjalankan parser_neraca.py (File Neraca September & Oktober)...")
-        actual_shifts_sep = {}
-        for s in res_f1.get("shifts", []):
-            nm = str(s.get("nama") or "").upper().strip()
-            if nm:
-                actual_shifts_sep[nm] = actual_shifts_sep.get(nm, 0) + s.get("slot", 1)
-
-        actual_shifts_okt = {}
-        for s in res_f1_okt.get("shifts", []):
-            nm = str(s.get("nama") or "").upper().strip()
-            if nm:
-                actual_shifts_okt[nm] = actual_shifts_okt.get(nm, 0) + s.get("slot", 1)
-
-        res_neraca_sep = parse_neraca(p_neraca, sheet_name="September 2026", actual_shifts=actual_shifts_sep)
-
-        # Parse Oktober & November 2026 jika sheet ada di spreadsheet
-        actual_shifts_nov = {}
-        for s in res_f1_nov.get("shifts", []):
-            nm = str(s.get("nama") or "").upper().strip()
-            if nm:
-                actual_shifts_nov[nm] = actual_shifts_nov.get(nm, 0) + s.get("slot", 1)
-
-        import openpyxl
-        wb_nrc = openpyxl.load_workbook(p_neraca, read_only=True)
-        res_neraca_okt = None
-        if "Oktober 2026" in wb_nrc.sheetnames:
-            res_neraca_okt = parse_neraca(p_neraca, sheet_name="Oktober 2026", actual_shifts=actual_shifts_okt)
-            print(f"[OK] Sheet Oktober 2026 berhasil diikat: {len(res_neraca_okt['expenses'])} pos biaya, {len(res_neraca_okt['detail'])} mutasi detail, {len(res_neraca_okt['rosterGaji'])} karyawan roster.")
-
-        res_neraca_nov = None
-        if "November 2026" in wb_nrc.sheetnames:
-            res_neraca_nov = parse_neraca(p_neraca, sheet_name="November 2026", actual_shifts=actual_shifts_nov)
-            print(f"[OK] Sheet November 2026 berhasil diikat: {len(res_neraca_nov['expenses'])} pos biaya, {len(res_neraca_nov['detail'])} mutasi detail, {len(res_neraca_nov['rosterGaji'])} karyawan roster.")
+        neraca_file = registry.get("neraca_file", "file_neraca.xlsx")
+        neraca_sheet_id = registry.get("neraca_sheet_id", NERACA_SHEET_ID)
+        nrc_sheets = set()
+        if need_live_entries:
+            print("\n[2/5] Mengunduh Neraca & sumber bulan non-frozen...")
+            p_neraca = download_gsheet(neraca_sheet_id, neraca_file) or neraca_file
+            wb_nrc = openpyxl.load_workbook(p_neraca, read_only=True)
+            nrc_sheets = set(wb_nrc.sheetnames)
+            wb_nrc.close()
         else:
-            print("[INFO] Sheet November 2026 belum ada di Neraca (akan disinkronkan saat tim finance update tgl 3/5).")
-        wb_nrc.close()
+            p_neraca = neraca_file
+            print("\n[2/5] Semua bulan berstatus FROZEN & cached (0 download).")
 
-        # Gabungkan struktur Neraca multi-bulan
-        state["neracaByMonth"] = {
-            "2026-09": res_neraca_sep,
-            "2026-10": res_neraca_okt if res_neraca_okt else {"expenses": [], "detail": [], "summary": {}, "rosterGaji": [], "rosterSummary": {}},
-            "2026-11": res_neraca_nov if res_neraca_nov else {"expenses": [], "detail": [], "summary": {}, "rosterGaji": [], "rosterSummary": {}}
-        }
+        month_bundles = {}
+        cache_dirty = False
+        registry_dirty = False
+        dl_count = 0
 
-        all_expenses = list(res_neraca_sep.get("expenses", []))
-        if res_neraca_okt:
-            all_expenses.extend(res_neraca_okt.get("expenses", []))
-        if res_neraca_nov:
-            all_expenses.extend(res_neraca_nov.get("expenses", []))
-        state["expenses"] = all_expenses
+        for entry in month_entries:
+            ym = entry["ym"]
+            md = modes.get(ym, "future")
+            if md == "future":
+                continue
 
-        state["rosterGajiByMonth"] = {
-            "2026-09": res_neraca_sep.get("rosterGaji", []),
-            "2026-10": res_neraca_okt.get("rosterGaji", []) if res_neraca_okt else [],
-            "2026-11": res_neraca_nov.get("rosterGaji", []) if res_neraca_nov else []
-        }
+            if md == "frozen" and ym in closed_cache.get("months", {}):
+                month_bundles[ym] = closed_cache["months"][ym]
+                print(f"[CACHE] {ym} ({entry.get('label', ym)}) dimuat instan dari closed_months_cache.json [0 download].")
+                continue
 
-        # Simpan default untuk kompatibilitas
-        state["neracaDetail"] = res_neraca_sep.get("detail", [])
-        state["neracaSummary"] = res_neraca_sep.get("summary", {})
-        state["rosterGaji"] = res_neraca_sep.get("rosterGaji", [])
-        state["rosterSummary"] = res_neraca_sep.get("rosterSummary", {})
-        neraca_count = len(state["expenses"])
-        detail_count = len(state["neracaDetail"]) + (len(res_neraca_okt["detail"]) if res_neraca_okt else 0)
-        gaji_count = len(state["rosterGaji"])
+            bootstrap_only = (md == "frozen")
+            print(f"\n[SYNC] Memproses {ym} ({entry.get('label', ym)}) [mode={md}]...")
 
-        # STEP 7.5: Jalankan Parser Schedule Pipeline Oktober 2026 (Reguler + Wisuda 3 & 4 Okt)
-        print("\n[5/5] Menjalankan parse_october_pipeline()...")
-        okt_pipeline = parse_october_pipeline(p_f2_okt, p_w3, p_w4)
-        state["oktoberPipeline"] = okt_pipeline
-        print(f"[OK] Pipeline Oktober terurai: {okt_pipeline['totalBookings']} booking terdaftar (Potensi: Rp {okt_pipeline['potentialOmzet']:,.0f}, Estimasi Pelunasan: Rp {okt_pipeline['estimateCashIn']:,.0f}).")
+            p_log = _acquire_file(
+                entry["log_order_id"],
+                entry["log_order_file"],
+                is_gsheet=False,
+                bootstrap_only=bootstrap_only,
+            )
+            if not bootstrap_only:
+                dl_count += 1
 
-        # STEP 7.6: Jalankan Parser Data Historis 2026 (Januari s.d. Agustus)
-        print("\n[5/5b] Menjalankan parse_historical_months()...")
+            p_sch = _acquire_file(
+                entry["schedule_id"],
+                entry["schedule_file"],
+                is_gsheet=True,
+                bootstrap_only=bootstrap_only,
+            )
+            if not bootstrap_only:
+                dl_count += 1
+
+            ev_paths = []
+            for ev in entry.get("events", []):
+                p_ev = _acquire_file(
+                    ev["id"],
+                    ev["file"],
+                    is_gsheet=True,
+                    bootstrap_only=bootstrap_only,
+                )
+                if not bootstrap_only:
+                    dl_count += 1
+                ev_copy = dict(ev)
+                ev_copy["file"] = p_ev
+                ev_paths.append(ev_copy)
+
+            res_lo = parse_log_order(p_log, bulan=ym)
+            print(f"[OK] Log Order {ym}: {len(res_lo['orders'])} tx, {len(res_lo['shifts'])} shift, cutoff {res_lo['cutoff']}")
+
+            res_pip = parse_month_pipeline(ym, p_sch, events=ev_paths)
+            print(f"[OK] Schedule {ym}: {res_pip['totalBookings']} booking (Potensi Rp {res_pip['potentialOmzet']:,.0f}, Sisa Cash-In Rp {res_pip['remainingCashIn']:,.0f})")
+
+            actual_shifts = {}
+            for s in res_lo.get("shifts", []):
+                nm = str(s.get("nama") or "").upper().strip()
+                if nm:
+                    actual_shifts[nm] = actual_shifts.get(nm, 0) + s.get("slot", 1)
+
+            nrc_sheet_name = entry.get("neraca_sheet", "")
+            if nrc_sheet_name and nrc_sheet_name in nrc_sheets:
+                res_nrc = parse_neraca(p_neraca, sheet_name=nrc_sheet_name, actual_shifts=actual_shifts)
+                print(f"[OK] Neraca '{nrc_sheet_name}': {len(res_nrc['expenses'])} pos biaya, {len(res_nrc['detail'])} mutasi, {len(res_nrc['rosterGaji'])} roster.")
+            else:
+                res_nrc = _empty_neraca()
+                print(f"[INFO] Sheet '{nrc_sheet_name}' belum ada di Neraca (aman kosong Rp 0 sampai tim finance membuat tab).")
+
+            bundle = {
+                "ym": ym,
+                "label": entry.get("label", ym),
+                "logOrder": res_lo,
+                "pipeline": res_pip,
+                "neraca": res_nrc,
+            }
+            if ym == "2026-09":
+                bundle["septemberWisuda"] = _build_sept_wisuda_compat(res_pip, entry.get("events", []))
+
+            month_bundles[ym] = bundle
+
+            if md in ("frozen", "auto_freeze") or (md == "reparse" and entry.get("status") == "frozen"):
+                closed_cache.setdefault("months", {})[ym] = bundle
+                cache_dirty = True
+                print(f"[FREEZE] {ym} disegel ke closed_months_cache.json.")
+                if md == "auto_freeze" or ym in (freeze_months or []):
+                    entry["status"] = "frozen"
+                    registry_dirty = True
+
+        if cache_dirty:
+            save_closed_cache(closed_cache)
+            print("[OK] closed_months_cache.json diperbarui.")
+        if registry_dirty:
+            save_registry(registry)
+            print("[OK] months_registry.json diperbarui (auto-freeze).")
+
+        # STEP 3: Load cache historis Jan-Ags (< 0.01s)
+        print("\n[3/5] Memuat data historis Jan–Ags & merakit state multi-bulan...")
         hist_res = parse_historical_months(p_neraca)
         state["historicalMonths"] = {str(k): v for k, v in hist_res.get("historicalMonths", {}).items()}
 
-        # Gabungkan Schedule multi-bulan ke state (Januari s.d. Oktober 2026)
+        neraca_by_month = {}
+        roster_gaji_by_month = {}
         sch_by_month = dict(hist_res.get("scheduleByMonth", {}))
-        sch_by_month["2026-09"] = res_f2_bookings if res_f2_bookings else state.get("schedule", {}).get("bookings", [])
-        sch_by_month["2026-10"] = okt_pipeline.get("bookings", [])
-        sch_by_month["2026-11"] = res_f2_nov_bookings
-        state["scheduleByMonth"] = sch_by_month
+        log_order_by_month = {}
+        pipeline_by_month = {}
+        all_expenses = []
 
-        # Gabungkan Neraca bulanan dan Roster Gaji bulanan
+        # Jan–Ags Neraca & Roster
         for iso_key, nrc_data in hist_res.get("neracaByMonth", {}).items():
-            state["neracaByMonth"][iso_key] = nrc_data
+            neraca_by_month[iso_key] = nrc_data
             if nrc_data and "expenses" in nrc_data:
                 all_expenses.extend(nrc_data["expenses"])
-        state["expenses"] = all_expenses
         for iso_key, rg_data in hist_res.get("rosterGajiByMonth", {}).items():
-            state["rosterGajiByMonth"][iso_key] = rg_data
+            roster_gaji_by_month[iso_key] = rg_data
 
-        # Update history months 2026 dengan data riil terverifikasi (Anti-Fabrikasi / Zero-Guesswork)
+        # Sep+ dari month_bundles
+        for ym in sorted(month_bundles.keys()):
+            b = month_bundles[ym]
+            log_order_by_month[ym] = b["logOrder"]
+            pipeline_by_month[ym] = b["pipeline"]
+            sch_by_month[ym] = b["pipeline"].get("bookings", [])
+            nrc = b.get("neraca") or _empty_neraca()
+            neraca_by_month[ym] = nrc
+            roster_gaji_by_month[ym] = nrc.get("rosterGaji", [])
+            if nrc.get("expenses"):
+                all_expenses.extend(nrc["expenses"])
+
+        state["neracaByMonth"] = neraca_by_month
+        state["rosterGajiByMonth"] = roster_gaji_by_month
+        state["scheduleByMonth"] = sch_by_month
+        state["logOrderByMonth"] = log_order_by_month
+        state["pipelineByMonth"] = pipeline_by_month
+        state["expenses"] = all_expenses
+
+        # Compat aliases
+        sep_bundle = month_bundles.get("2026-09", {})
+        okt_bundle = month_bundles.get("2026-10", {})
+        nov_bundle = month_bundles.get("2026-11", {})
+        des_bundle = month_bundles.get("2026-12", {})
+
+        res_f1 = sep_bundle.get("logOrder", {"orders": [], "shifts": [], "cashControl": [], "leads": [], "kpi": [], "cutoff": "2026-09-30"})
+        res_f1_okt = okt_bundle.get("logOrder", {"orders": [], "shifts": [], "cashControl": [], "leads": [], "kpi": [], "cutoff": "2026-10-31"})
+        res_f1_nov = nov_bundle.get("logOrder", {"orders": [], "shifts": [], "cashControl": [], "leads": [], "kpi": [], "cutoff": "2026-11-30"})
+        res_f1_des = des_bundle.get("logOrder", {"orders": [], "shifts": [], "cashControl": [], "leads": [], "kpi": [], "cutoff": "2026-12-01"})
+
+        state["oktoberLogOrder"] = res_f1_okt
+        state["oktoberPipeline"] = okt_bundle.get("pipeline", {"bulan": "2026-10", "totalBookings": 0, "bookings": []})
+        state["novemberLogOrder"] = res_f1_nov
+        state["novemberPipeline"] = nov_bundle.get("pipeline", {"bulan": "2026-11", "totalBookings": 0, "bookings": []})
+        state["desemberLogOrder"] = res_f1_des
+        state["desemberPipeline"] = des_bundle.get("pipeline", {"bulan": "2026-12", "totalBookings": 0, "bookings": []})
+
+        res_neraca_sep = sep_bundle.get("neraca") or _empty_neraca()
+        state["neracaDetail"] = res_neraca_sep.get("detail", [])
+        state["neracaSummary"] = res_neraca_sep.get("summary", {})
+        state["rosterGaji"] = list(res_neraca_sep.get("rosterGaji", []))
+        state["rosterSummary"] = dict(res_neraca_sep.get("rosterSummary", {}))
+
+        # History months 2026
         if "history" not in state or not isinstance(state["history"], dict):
             state["history"] = {"months": []}
         h_2025 = [m for m in state["history"].get("months", []) if m.get("tahun") == 2025]
@@ -314,92 +465,107 @@ def run_integration():
         for m_idx in range(1, 9):
             m_val = state["historicalMonths"].get(str(m_idx)) or state["historicalMonths"].get(m_idx)
             if m_val:
-                h_2026.append({
-                    "tahun": 2026,
-                    "no": m_idx,
-                    "omzet": m_val["omzet"]
-                })
-        sep_omz = sum(o.get("total", 0) for o in res_f1["orders"] if o.get("tanggal", "").startswith("2026-09-")) or 118015000
-        h_2026.append({"tahun": 2026, "no": 9, "omzet": sep_omz})
-        okt_live_omz = sum(o.get("total", 0) for o in res_f1_okt["orders"] if o.get("tanggal", "").startswith("2026-10-")) or 91695000
-        h_2026.append({"tahun": 2026, "no": 10, "omzet": okt_live_omz})
-        nov_live_omz = sum(o.get("total", 0) for o in res_f1_nov["orders"] if o.get("tanggal", "").startswith("2026-11-"))
-        h_2026.append({"tahun": 2026, "no": 11, "omzet": nov_live_omz})
+                h_2026.append({"tahun": 2026, "no": m_idx, "omzet": m_val["omzet"]})
+
+        for m_idx, ym in [(9, "2026-09"), (10, "2026-10"), (11, "2026-11"), (12, "2026-12")]:
+            lo = log_order_by_month.get(ym, {})
+            m_omz = sum(o.get("total", 0) for o in lo.get("orders", []) if str(o.get("tanggal", "")).startswith(f"{ym}-"))
+            if ym == "2026-09" and m_omz == 0:
+                m_omz = 118015000
+            elif ym == "2026-10" and m_omz == 0:
+                m_omz = 91695000
+            if m_idx <= 11 or m_omz > 0:
+                h_2026.append({"tahun": 2026, "no": m_idx, "omzet": m_omz})
         state["history"]["months"] = h_2025 + h_2026
 
-        # STEP 8: Perbarui State Gabungan (November 2026 Aktif Live)
-        active_days_nov = [int(o["tanggal"].split("-")[2]) for o in res_f1_nov["orders"] if o.get("tanggal", "").startswith("2026-11-")]
-        latest_day_nov = max(active_days_nov) if active_days_nov else 1
-        cutoff_date_nov = f"2026-11-{latest_day_nov:02d}"
+        # STEP 4: Active Month Determination (Opsi A Smart Switch)
+        active_ym = determine_active_month(registry, log_order_by_month, now_dt=now_dt)
+        active_lo = log_order_by_month.get(active_ym, {})
+        active_orders = active_lo.get("orders", [])
+        active_days = [
+            int(str(o["tanggal"]).split("-")[2])
+            for o in active_orders
+            if str(o.get("tanggal", "")).startswith(f"{active_ym}-") and float(o.get("total", 0) or 0) > 0
+        ]
+        cutoff_date = f"{active_ym}-{max(active_days):02d}" if active_days else f"{active_ym}-01"
 
         cfg = state.get("config", {})
-        cfg["bulan"] = "2026-11"
-        cfg["cutoff"] = cutoff_date_nov
+        cfg["bulan"] = active_ym
+        cfg["cutoff"] = cutoff_date
         cfg["status"] = "Progressive"
         if "targets" not in cfg:
             cfg["targets"] = [
                 {"tier": 1, "omzet": 70000000, "persen": 0.05},
                 {"tier": 2, "omzet": 85000000, "persen": 0.06},
-                {"tier": 3, "omzet": 100000000, "persen": 0.07}
+                {"tier": 3, "omzet": 100000000, "persen": 0.07},
             ]
         state["config"] = cfg
-        state["oktoberLogOrder"] = res_f1_okt
-        state["novemberLogOrder"] = res_f1_nov
+
         hist_orders = hist_res.get("historicalOrders", [])
         hist_shifts = hist_res.get("historicalShifts", [])
-        state["orders"] = hist_orders + res_f1["orders"] + res_f1_okt["orders"] + res_f1_nov["orders"]
-        state["shifts"] = hist_shifts + res_f1["shifts"] + res_f1_okt["shifts"] + res_f1_nov["shifts"]
-        state["cashControl"] = res_f1["cashControl"] + res_f1_okt["cashControl"] + res_f1_nov["cashControl"]
-        state["leads"] = res_f1["leads"] + [l for l in res_f1_okt["leads"] if l.get("transaksi") or l.get("dp") or l.get("leads")] + [l for l in res_f1_nov["leads"] if l.get("transaksi") or l.get("dp") or l.get("leads")]
-        state["kpi"] = res_f1_nov["kpi"] if (res_f1_nov.get("kpi") and any(k.get("hariDinilai", 0) > 0 for k in res_f1_nov["kpi"])) else res_f1_okt["kpi"]
+        all_orders = list(hist_orders)
+        all_shifts = list(hist_shifts)
+        all_cash_ctrl = []
+        all_leads = []
+        for ym in sorted(log_order_by_month.keys()):
+            lo = log_order_by_month[ym]
+            all_orders.extend(lo.get("orders", []))
+            all_shifts.extend(lo.get("shifts", []))
+            all_cash_ctrl.extend(lo.get("cashControl", []))
+            if ym == "2026-09":
+                all_leads.extend(lo.get("leads", []))
+            else:
+                all_leads.extend([l for l in lo.get("leads", []) if l.get("transaksi") or l.get("dp") or l.get("leads")])
 
-        # Injeksi otomatis Bonus KPI dari Sheet 9 ke Roster Gaji (Adif, Saka, Amel, Indah)
-        kpi_list = state.get("kpi", [])
-        if kpi_list and state.get("rosterGaji"):
-            pool = 7000000.0
-            bobot = 1.0 / len(kpi_list) if len(kpi_list) else 0.25
-            kpi_cair_map = {}
-            for kp in kpi_list:
-                nm = str(kp.get("nama", "")).strip().upper()
-                basic = float(kp.get("disiplin", 0) or 0)
-                in_job = ((float(kp.get("akurasi", 0) or 0) + float(kp.get("sop", 0) or 0) + float(kp.get("client", 0) or 0) + float(kp.get("produktivitas", 0) or 0)) / 4.0) * 3.0
-                op = basic + in_job + float(kp.get("referral", 0) or 0)
-                b_cair = round((pool * bobot) * (op / 100.0))
-                kpi_cair_map[nm] = b_cair
+        state["orders"] = all_orders
+        state["shifts"] = all_shifts
+        state["cashControl"] = all_cash_ctrl
+        state["leads"] = all_leads
 
-            for r in state["rosterGaji"]:
-                rn = str(r.get("nama", "")).strip().upper()
-                matched_kpi = 0
-                for knm, bcair in kpi_cair_map.items():
-                    if knm == rn or knm in rn or rn in knm:
-                        matched_kpi = bcair
-                        break
-                r["bonus_kpi"] = float(matched_kpi)
-                tot_gaji = float(r.get("total_gaji", 0) or 0)
-                add = float(r.get("additional", 0) or 0)
-                bon = float(r.get("bon", 0) or 0)
-                bonus = float(r.get("bonus", 0) or 0)
-                huk = float(r.get("hukuman", 0) or 0)
-                r["thp"] = tot_gaji + float(matched_kpi) + add + bonus - huk - bon
+        # Pilih KPI terbaru yang sudah memiliki hariDinilai > 0
+        selected_kpi = []
+        for ym in sorted(log_order_by_month.keys(), reverse=True):
+            if ym > active_ym:
+                continue
+            cand = log_order_by_month[ym].get("kpi", [])
+            if cand and any(k.get("hariDinilai", 0) > 0 for k in cand):
+                selected_kpi = cand
+                break
+        state["kpi"] = selected_kpi
 
-            if "rosterSummary" in state:
-                state["rosterSummary"]["total_bonus_kpi"] = sum(r.get("bonus_kpi", 0) for r in state["rosterGaji"])
-                state["rosterSummary"]["grand_total_thp"] = sum(r.get("thp", 0) for r in state["rosterGaji"])
+        # Injeksi KPI ke rosterGaji compat & roster aktif
+        tot_bkpi, tot_thp = _inject_kpi_into_roster(state["rosterGaji"], state["kpi"])
+        if state["rosterGaji"] and "rosterSummary" in state:
+            state["rosterSummary"]["total_bonus_kpi"] = tot_bkpi
+            state["rosterSummary"]["grand_total_thp"] = tot_thp
+        for ym, rg_list in roster_gaji_by_month.items():
+            if ym >= "2026-09" and rg_list:
+                ym_kpi = log_order_by_month.get(ym, {}).get("kpi", [])
+                if ym_kpi and any(k.get("hariDinilai", 0) > 0 for k in ym_kpi):
+                    _inject_kpi_into_roster(rg_list, ym_kpi)
 
         state["baseline"] = state.get("baseline", {"label": "September 2025", "omzet": 88000000, "net": 35000000})
-        state["history"] = state.get("history", [])
         state["ads"] = state.get("ads", {})
         state["adsByMonth"] = state.get("adsByMonth", {})
         state["marketingCalendar"] = state.get("marketingCalendar", [])
+
+        sept_bk = sch_by_month.get("2026-09", [])
         state["schedule"] = {
             "bulan": "2026-09",
             "sumber": "Schedule Terpadu September 2026 (Studio Reguler + Wisuda UIN & UNSOED)",
             "lgPerOrang": 25000,
-            "bookings": res_f2_bookings if res_f2_bookings else state.get("schedule", {}).get("bookings", []),
-            "septemberWisuda": sept_wisuda
+            "bookings": sept_bk if sept_bk else state.get("schedule", {}).get("bookings", []),
+            "septemberWisuda": sep_bundle.get("septemberWisuda", state.get("schedule", {}).get("septemberWisuda", {})),
         }
-        
-        # Metadata Google Drive (File 1, File 2, Wisuda, dan File Neraca)
+
+        state["activeLifecycle"] = {
+            "activeMonth": active_ym,
+            "modes": modes,
+            "frozenMonths": sorted([ym for ym, md in modes.items() if md in ("frozen", "auto_freeze")]),
+            "graceWindowDays": int(registry.get("grace_window_days", 7) or 7),
+            "evaluatedAtWib": now_dt.isoformat(),
+        }
+
         state["gdrive"] = {
             "file1_id": LOG_ORDER_FILE_ID,
             "file1_okt_id": LOG_ORDER_OKT_FILE_ID,
@@ -414,22 +580,29 @@ def run_integration():
             "wisuda_unsoed_9sep_id": WISUDA_UNSOED_9SEP_FILE_ID,
             "file1_nov_id": LOG_ORDER_NOV_FILE_ID,
             "file2_nov_id": SCHEDULE_NOV_SHEET_ID,
-            "last_sync": now.astimezone(datetime.timezone.utc).isoformat()
+            "file1_des_id": LOG_ORDER_DES_FILE_ID,
+            "file2_des_id": SCHEDULE_DES_SHEET_ID,
+            "wisuda_15des_id": WISUDA_15DES_FILE_ID,
+            "last_sync": now_dt.astimezone(datetime.timezone.utc).isoformat(),
         }
 
-        # STEP 10: Sinkronkan Multiyear Cache (2022 s.d. 2026 Nov Live)
+        # Sinkronkan Multiyear Cache (Jan–Des 2026)
         try:
             from update_multiyear_2026 import sync_multiyear_cache
             state = sync_multiyear_cache(state) or state
-            print("[OK] multiyearArsip & multiyear_cache.json disinkronkan ke November 2026 Live.")
+            print("[OK] multiyearArsip & multiyear_cache.json disinkronkan (Jan–Des 2026).")
         except Exception as my_err:
             print(f"[WARN] Gagal sinkron multiyear: {my_err}")
 
-        # STEP 11: Tutup sync -> status 'sukses'
+        frozen_cnt = len(state["activeLifecycle"]["frozenMonths"])
+        des_bk_cnt = state["desemberPipeline"].get("totalBookings", 0)
         current_sync["status"] = "sukses"
-        current_sync["ringkas"] = f"Integrasi berhasil: {len(res_f1_nov['orders'])} order Nov (cutoff {res_f1_nov['cutoff']}), {len(res_f1_okt['orders'])} order Okt, {len(res_f1['orders'])} order Sep, {neraca_count} pos pengeluaran Neraca."
+        current_sync["ringkas"] = (
+            f"Smart Sync OK [{active_ym}]: {len(active_orders)} order aktif (cutoff {cutoff_date}), "
+            f"{des_bk_cnt} pipeline Des, {frozen_cnt} bulan frozen dari cache ({dl_count} file live diunduh)."
+        )
 
-        # Rekonsiliasi Leads CRM dengan data Log Order & Schedule terbaru
+        # Rekonsiliasi Leads CRM
         try:
             from agentic_lead_engine import AgenticLeadEngine
             lead_engine = AgenticLeadEngine()
@@ -439,29 +612,31 @@ def run_integration():
         except Exception as l_err:
             print(f"[WARN] Rekonsiliasi Leads CRM dilewati: {l_err}")
 
-        print("\n[5/5] Menyimpan state dan merender artefak...")
+        print("\n[4/5] Menyimpan state dan merender artefak...")
         try:
-            import shutil
-            if os.path.exists("foxe_full_state.json"):
-                shutil.copy2("foxe_full_state.json", "foxe_full_state.json.bak")
-            with open("foxe_full_state.json.tmp", "w", encoding="utf-8") as f:
+            if os.path.exists(state_file):
+                shutil.copy2(state_file, state_file + ".bak")
+            with open(state_file + ".tmp", "w", encoding="utf-8") as f:
                 json.dump(state, f, ensure_ascii=False, indent=2)
-            os.replace("foxe_full_state.json.tmp", "foxe_full_state.json")
+            os.replace(state_file + ".tmp", state_file)
             if os.path.exists("/opt/rag-stack/"):
-                shutil.copy2("foxe_full_state.json", "/opt/rag-stack/foxe_full_state.json")
+                shutil.copy2(state_file, "/opt/rag-stack/foxe_full_state.json")
             print("[OK] foxe_full_state.json tersimpan atomic dan disinkronkan.")
         except Exception as e_save:
             print(f"[ERROR] Gagal atomic save: {e_save}")
-            with open("foxe_full_state.json", "w", encoding="utf-8") as f:
+            with open(state_file, "w", encoding="utf-8") as f:
                 json.dump(state, f, ensure_ascii=False, indent=2)
 
-        # Render index.html
-        import subprocess
         subprocess.run([sys.executable, "assemble_app.py"], check=True)
-        print("[OK] index.html berhasil dirakit ulang!")
+        print("[OK] index.html & v2/index.html berhasil dirakit ulang!")
 
-        # Salin ke direktori artifact conversation jika ada (lingkungan lokal Antigravity)
-        for c_id in ["a6e12579-a5c3-4902-b644-cd0292034410", "a9b8acb9-5ee7-437b-8fa7-362a5c8bfb84", "a202e1d1-7772-49fd-ab2a-7c3772959edd", "b33216a3-0a5f-4df8-aff3-aeef2408089b", "cab0ebc5-5150-4303-bbe6-c97db01a1692"]:
+        for c_id in [
+            "a6e12579-a5c3-4902-b644-cd0292034410",
+            "a9b8acb9-5ee7-437b-8fa7-362a5c8bfb84",
+            "a202e1d1-7772-49fd-ab2a-7c3772959edd",
+            "b33216a3-0a5f-4df8-aff3-aeef2408089b",
+            "cab0ebc5-5150-4303-bbe6-c97db01a1692",
+        ]:
             art_dir = os.path.join(r"C:\Users\ASUS\.gemini\antigravity\brain", c_id)
             if os.path.exists(art_dir):
                 try:
@@ -471,10 +646,10 @@ def run_integration():
                 except Exception as copy_err:
                     print(f"[WARN] Lewati salin artifact ke {c_id}: {copy_err}")
 
-        # Kirim notifikasi otomatis ke Telegram (jika bot & chat sudah terhubung dan bukan mode silent)
-        if "--no-tg" not in sys.argv and "--silent" not in sys.argv:
+        print("\n[5/5] Finalisasi & Telegram...")
+        if not no_tg and "--no-tg" not in sys.argv and "--silent" not in sys.argv:
             try:
-                from telegram_notifier import send_telegram_message, build_summary_message
+                from telegram_notifier import build_summary_message, send_telegram_message
                 tg_msg = build_summary_message(state)
                 send_telegram_message(tg_msg)
             except Exception as tg_err:
@@ -483,15 +658,21 @@ def run_integration():
             print("[INFO] Notifikasi Telegram dilewati (mode silent).")
 
         print("\n==================================================")
-        print("   INTEGRASI GOOGLE DRIVE BERHASIL LENGKAP!       ")
+        print("   SMART LIFECYCLE SYNC BERHASIL LENGKAP!        ")
         print("==================================================")
     except Exception as e:
         print(f"\n[ERROR] Sinkronisasi terputus: {e}", file=sys.stderr)
         current_sync["status"] = "gagal"
         current_sync["ringkas"] = f"Gagal di tengah proses: {str(e)}"
-        with open("foxe_full_state.json", "w", encoding="utf-8") as f:
+        with open(state_file, "w", encoding="utf-8") as f:
             json.dump(state, f, ensure_ascii=False, indent=2)
         raise
 
+
 if __name__ == "__main__":
-    run_integration()
+    parser = argparse.ArgumentParser(description="Foxe Studio Smart Lifecycle Sync Engine")
+    parser.add_argument("--no-tg", "--silent", action="store_true", dest="no_tg", help="Skip Telegram notification")
+    parser.add_argument("--reparse", action="append", default=[], metavar="YYYY-MM", help="Force re-download & re-parse month")
+    parser.add_argument("--freeze", action="append", default=[], metavar="YYYY-MM", help="Freeze month into cache")
+    args, _ = parser.parse_known_args()
+    run_integration(reparse_months=args.reparse, freeze_months=args.freeze, no_tg=args.no_tg)

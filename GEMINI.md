@@ -4,30 +4,28 @@
 Jika USER mengirimkan instruksi **"ayo kerja"** (atau variasi serupa seperti "update data", "sinkronkan data"), Agent **HARUS LANGSUNG mengeksekusi pipeline kerja lengkap** secara mandiri dari awal hingga selesai tanpa perlu konfirmasi manual lagi:
 
 ### 1. Eksekusi Sinkronisasi Operasional Google Drive (`deep_sync_foxe.py`):
-- Unduh & parse data operasional dari 11 sumber Google Drive resmi (File 3 / Rekap Global DI-SKIP):
-  * **File 1 (Log Order Sept `.xlsm`)**: ID `1tQGIdkwGn4jXwroiMkctmOuEPb_444CJ` (`file1.xlsm`).
-  * **File 1 (Log Order Okt `.xlsm`)**: ID `1xibgfKWJZWmcwh9lxR9Dt7IkHyMi7b75` (`file1_okt.xlsm`).
-  * **File 2 (Schedule Sept `.xlsx`)**: ID `14UfXpQhjpRpKtMIwGtdihL0Bu_n5SJpu6vNcLjZ7A8I` (`file2.xlsx`).
-  * **File Neraca (`.xlsx`)**: ID `1dvnCNyfZI5z-12081XJjGCVLtMaQpUStYT61qU3orKM` (`file_neraca.xlsx`).
-  * **Schedule Reguler Oktober (`.xlsx`)**: ID `17QPAAhmPZqkomwajFhAw3JBmDyBFuklfNMqyVqlK484` (`file2_okt.xlsx`).
-  * **Wisuda UMP Hari 1 / 3 Okt (`.xlsx`)**: ID `1sRILPoZD09Rm5aKn6tswNxvxOiRkSu4Z` (`file_wisuda_3okt.xlsx`).
-  * **Wisuda UMP Hari 2 / 4 Okt (`.xlsx`)**: ID `1hDeuOh-6fnsP7vzWAl4HVwlYoEumu1hA` (`file_wisuda_4okt.xlsx`).
-  * **Wisuda UIN Saizu Hari 1 / 1 Sept (`.xlsx`)**: ID `10ombL-MWte-Gfh9aOkBoSqRAbrA7KiNc` (`file_wisuda_uin_1sep.xlsx`).
-  * **Wisuda UIN Saizu Hari 2 / 2 Sept (`.xlsx`)**: ID `1QAJ6bRYkpawktaQFSdrPXcTEou0e1RTQ` (`file_wisuda_uin_2sep.xlsx`).
-  * **Wisuda UNSOED Hari 1 / 8 Sept (`.xlsx`)**: ID `14zX-ykMTFlff29otmXIlNbl9dF5Eu1vL` (`file_wisuda_unsoed_8sep.xlsx`).
-  * **Wisuda UNSOED Hari 2 / 9 Sept (`.xlsx`)**: ID `17v-GjdUESuSWDFmduvweCzCe5Cg7QtNn` (`file_wisuda_unsoed_9sep.xlsx`).
-- **Pipeline & Realisasi Live Oktober:** Otomatis parse & merge realisasi live 1 transaksi DP (Rp 100 rb) via AMEL (2 shift) + 164 booking terdaftar (Potensi omzet Rp 59,15 jt, estimasi pelunasan Rp 47,80 jt).
+- **Smart Monthly Lifecycle (`months_registry.json` & `month_lifecycle.py`)**:
+  * Bulan berstatus `FROZEN` (Jan–Ags di `historical_cache.json`, Sep–Okt di `closed_months_cache.json`) dimuat instan (< 0.01s) dengan **0 download GDrive & 0 parse Excel**.
+  * Masa transisi `CLOSING` berlaku 7 hari pertama bulan baru (tgl 1–7 WIB) agar susulan tab Neraca/gaji bulan lalu tetap sinkron; mulai tgl 8 WIB bulan lalu otomatis disegel (`auto_freeze`) ke `closed_months_cache.json`.
+  * Override manual tersedia: `--reparse YYYY-MM` (parse ulang bulan arsip) dan `--freeze YYYY-MM` (tutup buku manual lebih cepat).
+  * **Opsi A Smart Active Switch (WIB UTC+7)**: Mengikuti tanggal kalender WIB (mis. 30 Nov tetap di `2026-11`), otomatis pindah ke `2026-12` pada `00:00 WIB` tgl 1 Des (atau lebih awal jika sudah ada ≥1 transaksi riil di Log Order Desember).
+- Sumber Operasional Terbaru (Desember 2026 & Aktif):
+  * **File 1 (Log Order Nov `.xlsm`)**: ID `1PzwR4Z_H_36ey4pD891XnhOS_AyYxlDK` (`file1_nov.xlsm`).
+  * **Schedule Reguler Nov (`.xlsx`)**: ID `1GthM8cXx2Rm-Qplpc4iYu-jP24JtO3EGDgd3nO5epYw` (`file2_nov.xlsx`).
+  * **File 1 (Log Order Des `.xlsm`)**: ID `1H2KsFGwYojpSuxaw3zzxZ6UZKhMAemdo` (`file1_des.xlsm`).
+  * **Schedule Reguler Des (`.xlsx`)**: ID `1ce_o0xCIMfMl4V0tP2R3eQO93fIPR5uOH14RVX4JbgE` (`file2_des.xlsx`).
+  * **Wisuda UNSOED (15 Des `.xlsx`)**: ID `1dhwxpLiBdJxknLkSUE-RjNTAX-n8gB_P` (`file_wisuda_15des.xlsx`).
+  * **File Neraca (`.xlsx`)**: ID `1dvnCNyfZI5z-12081XJjGCVLtMaQpUStYT61qU3orKM` (`file_neraca.xlsx`, auto-detect tab `"Desember 2026"`).
 - **Roster Shift:** Hitung akumulasi total shift slot aktual dari Log Order s.d. tanggal sekarang/cut-off.
 - **ATURAN MUTLAK BIAYA:** Pengeluaran COGS & OPEX murni diambil dari section `Detail` File Neraca (kolom P s.d. U). JANGAN mengambil pengeluaran dari File Log Order karena referensinya berbeda.
 - **SECTION TERPADU:** Section COGS dan OPEX digabung menjadi satu section resmi bernama **`Neraca (COGS & OPEX)`** yang dilengkapi **Buku Detail Neraca (Debit & Kredit)**.
-- Deteksi cut-off dinamis (Sept: 30 Sep, Okt: 01 Okt).
-- **Optimasi Cepat Data Historis (Closed Books Jan–Ags)**: Menggunakan cache instan `historical_cache.json` (< 0.01 detik). Sinkronisasi harian/rutin DILARANG membaca ulang 16 file arsip dari awal, melainkan fokus 100% pada bulan aktif berjalan (September rekap final & Oktober live).
+- Deteksi cut-off dinamis per bulan aktif.
 - Simpan state gabungan ke `foxe_full_state.json`.
-- Rakit ulang file visual `index.html` dan salin ke artefak `foxe_studio_keuangan.html`.
+- Rakit ulang file visual `index.html` & `v2/index.html` (`assemble_app.py`).
 
 ### 2. Auto-Commit & Deploy ke GitHub:
 - Otomatis commit dan push pembaruan data ke repository:
-  `git add foxe_full_state.json index.html assemble_app.py logo_foxe.png file1.xlsm file1_okt.xlsm file2.xlsx file_neraca.xlsx file2_okt.xlsx file_wisuda_3okt.xlsx file_wisuda_4okt.xlsx file_wisuda_uin_1sep.xlsx file_wisuda_uin_2sep.xlsx file_wisuda_unsoed_8sep.xlsx file_wisuda_unsoed_9sep.xlsx parser_neraca.py parser_schedule.py parser_log_order.py deep_sync_foxe.py telegram_notifier.py AGENTS.md GEMINI.md VAULT.md`
+  `git add foxe_full_state.json foxe_full_state.json.bak index.html v2/index.html months_registry.json closed_months_cache.json multiyear_cache.json leads_vault.json file*.xlsm file*.xlsx *.py AGENTS.md GEMINI.md VAULT.md`
   `git commit -m "Auto-sync data update"`
   `git push origin main`
 - Remote URL: `https://github.com/whynunuu/FoxeStudio.git`

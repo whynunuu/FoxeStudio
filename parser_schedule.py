@@ -318,7 +318,7 @@ def parse_wisuda_schedule(filepath, tgl_str, kategori="Wisuda UMP", start_id=1):
                 "jmlOrang": 1,
                 "harga": harga,
                 "dp": dp,
-                "sisaPelunasan": max(0.0, harga - dp),
+                "sisaPelunasan": 0.0 if col == "ORANGE" else max(0.0, harga - dp),
                 "admin": admin,
                 "noHp": hp,
                 "manual": False,
@@ -355,6 +355,92 @@ def parse_september_wisuda(f_uin1="file_wisuda_uin_1sep.xlsx", f_uin2="file_wisu
             "unsoed_day2": {"sesi": len(b_uns2), "nilai": sum(b["harga"] for b in b_uns2)}
         }
     }
+
+def parse_month_pipeline(bulan, file_default=None, events=None):
+    """
+    Generic multi-source schedule & pipeline parser for any month (YYYY-MM).
+    Combines studio regular schedule + optional event/wisuda files, enforces
+    Rule 11 (Orange/reschedule sisaPelunasan = 0), and computes status breakdown.
+    """
+    import os
+    b_reg = []
+    if file_default and os.path.exists(file_default):
+        b_reg = parse_schedule(file_default, bulan=bulan)
+        for b in b_reg:
+            hp = str(b.get("noHp", "")).lower()
+            m = re.search(r'dp\s*(\d+)', hp)
+            dp = float(m.group(1)) * 1000 if m else (b.get("harga", 0.0) if "lunas" in hp else 0.0)
+            b["dp"] = dp
+            is_resc = (b.get("statusSesi") == "reschedule" or b.get("isReschedule") or b.get("color") == "ORANGE")
+            b["sisaPelunasan"] = 0.0 if is_resc else max(0.0, b.get("harga", 0.0) - dp)
+            b["kategori"] = "Studio Reguler"
+
+    breakdown = {
+        "reguler": {
+            "sesi": len(b_reg),
+            "nilai": sum(b.get("harga", 0.0) for b in b_reg),
+            "dp": sum(b.get("dp", 0.0) for b in b_reg)
+        }
+    }
+    all_bookings = list(b_reg)
+    next_id = 1
+    for idx, ev in enumerate(events or [], 1):
+        ev_file = ev.get("file")
+        ev_date = ev.get("date")
+        ev_kat = ev.get("kategori", "Wisuda")
+        ev_key = ev.get("key") or f"event{idx}"
+        if not ev_file or not ev_date or not os.path.exists(ev_file):
+            breakdown[ev_key] = {"sesi": 0, "nilai": 0.0, "dp": 0.0}
+            continue
+        b_ev = parse_wisuda_schedule(ev_file, ev_date, kategori=ev_kat, start_id=next_id)
+        next_id += len(b_ev)
+        all_bookings.extend(b_ev)
+        breakdown[ev_key] = {
+            "sesi": len(b_ev),
+            "nilai": sum(b.get("harga", 0.0) for b in b_ev),
+            "dp": sum(b.get("dp", 0.0) for b in b_ev)
+        }
+
+    all_bookings.sort(key=lambda b: (str(b.get("tgl") or ""), str(b.get("waktu") or ""), str(b.get("id") or "")))
+    total_val = sum(b.get("harga", 0.0) for b in all_bookings)
+    total_dp = sum(b.get("dp", 0.0) for b in all_bookings)
+    estimate_cash_in = max(0.0, total_val - total_dp)
+
+    status_breakdown = {
+        "done": {
+            "sesi": len([b for b in all_bookings if b.get("statusSesi") == "done"]),
+            "nilai": sum(b.get("harga", 0.0) for b in all_bookings if b.get("statusSesi") == "done"),
+            "dp": sum(b.get("dp", 0.0) for b in all_bookings if b.get("statusSesi") == "done"),
+            "cashIn": sum(b.get("sisaPelunasan", 0.0) for b in all_bookings if b.get("statusSesi") == "done")
+        },
+        "confirmed": {
+            "sesi": len([b for b in all_bookings if b.get("statusSesi") == "confirmed"]),
+            "nilai": sum(b.get("harga", 0.0) for b in all_bookings if b.get("statusSesi") == "confirmed"),
+            "dp": sum(b.get("dp", 0.0) for b in all_bookings if b.get("statusSesi") == "confirmed"),
+            "cashIn": sum(b.get("sisaPelunasan", 0.0) for b in all_bookings if b.get("statusSesi") == "confirmed")
+        },
+        "reschedule": {
+            "sesi": len([b for b in all_bookings if b.get("statusSesi") == "reschedule"]),
+            "nilai": sum(b.get("harga", 0.0) for b in all_bookings if b.get("statusSesi") == "reschedule"),
+            "dp": sum(b.get("dp", 0.0) for b in all_bookings if b.get("statusSesi") == "reschedule"),
+            "cashIn": 0.0
+        }
+    }
+    remaining_cash_in = status_breakdown["confirmed"]["cashIn"]
+
+    return {
+        "bulan": bulan,
+        "totalBookings": len(all_bookings),
+        "potentialOmzet": total_val,
+        "totalDp": total_dp,
+        "estimateCashIn": remaining_cash_in,
+        "remainingCashIn": remaining_cash_in,
+        "totalPipelineCashIn": estimate_cash_in,
+        "breakdown": breakdown,
+        "statusBreakdown": status_breakdown,
+        "bookings": all_bookings
+    }
+
 
 def parse_october_pipeline(file_default="file2_okt.xlsx", file_w1="file_wisuda_3okt.xlsx", file_w2="file_wisuda_4okt.xlsx"):
     import os

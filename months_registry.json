@@ -1,0 +1,156 @@
+{
+  "neraca_sheet_id": "1dvnCNyfZI5z-12081XJjGCVLtMaQpUStYT61qU3orKM",
+  "neraca_file": "file_neraca.xlsx",
+  "grace_window_days": 7,
+  "timezone_offset_hours": 7,
+  "months": [
+    {
+      "ym": "2026-01",
+      "label": "Januari 2026",
+      "status": "frozen",
+      "cache_source": "historical_cache.json"
+    },
+    {
+      "ym": "2026-02",
+      "label": "Februari 2026",
+      "status": "frozen",
+      "cache_source": "historical_cache.json"
+    },
+    {
+      "ym": "2026-03",
+      "label": "Maret 2026",
+      "status": "frozen",
+      "cache_source": "historical_cache.json"
+    },
+    {
+      "ym": "2026-04",
+      "label": "April 2026",
+      "status": "frozen",
+      "cache_source": "historical_cache.json"
+    },
+    {
+      "ym": "2026-05",
+      "label": "Mei 2026",
+      "status": "frozen",
+      "cache_source": "historical_cache.json"
+    },
+    {
+      "ym": "2026-06",
+      "label": "Juni 2026",
+      "status": "frozen",
+      "cache_source": "historical_cache.json"
+    },
+    {
+      "ym": "2026-07",
+      "label": "Juli 2026",
+      "status": "frozen",
+      "cache_source": "historical_cache.json"
+    },
+    {
+      "ym": "2026-08",
+      "label": "Agustus 2026",
+      "status": "frozen",
+      "cache_source": "historical_cache.json"
+    },
+    {
+      "ym": "2026-09",
+      "label": "September 2026",
+      "status": "frozen",
+      "cache_source": "closed_months_cache.json",
+      "log_order_id": "1tQGIdkwGn4jXwroiMkctmOuEPb_444CJ",
+      "log_order_file": "file1.xlsm",
+      "schedule_id": "14UfXpQhjpRpKtMIwGtdihL0Bu_n5SJpu6vNcLjZ7A8I",
+      "schedule_file": "file2.xlsx",
+      "neraca_sheet": "September 2026",
+      "events": [
+        {
+          "id": "10ombL-MWte-Gfh9aOkBoSqRAbrA7KiNc",
+          "file": "file_wisuda_uin_1sep.xlsx",
+          "date": "2026-09-01",
+          "kategori": "Wisuda UIN Saizu",
+          "key": "uin_day1"
+        },
+        {
+          "id": "1QAJ6bRYkpawktaQFSdrPXcTEou0e1RTQ",
+          "file": "file_wisuda_uin_2sep.xlsx",
+          "date": "2026-09-02",
+          "kategori": "Wisuda UIN Saizu",
+          "key": "uin_day2"
+        },
+        {
+          "id": "14zX-ykMTFlff29otmXIlNbl9dF5Eu1vL",
+          "file": "file_wisuda_unsoed_8sep.xlsx",
+          "date": "2026-09-08",
+          "kategori": "Wisuda UNSOED",
+          "key": "unsoed_day1"
+        },
+        {
+          "id": "17v-GjdUESuSWDFmduvweCzCe5Cg7QtNn",
+          "file": "file_wisuda_unsoed_9sep.xlsx",
+          "date": "2026-09-09",
+          "kategori": "Wisuda UNSOED",
+          "key": "unsoed_day2"
+        }
+      ]
+    },
+    {
+      "ym": "2026-10",
+      "label": "Oktober 2026",
+      "status": "frozen",
+      "cache_source": "closed_months_cache.json",
+      "log_order_id": "1xibgfKWJZWmcwh9lxR9Dt7IkHyMi7b75",
+      "log_order_file": "file1_okt.xlsm",
+      "schedule_id": "17QPAAhmPZqkomwajFhAw3JBmDyBFuklfNMqyVqlK484",
+      "schedule_file": "file2_okt.xlsx",
+      "neraca_sheet": "Oktober 2026",
+      "events": [
+        {
+          "id": "1sRILPoZD09Rm5aKn6tswNxvxOiRkSu4Z",
+          "file": "file_wisuda_3okt.xlsx",
+          "date": "2026-10-03",
+          "kategori": "Wisuda UMP",
+          "key": "wisudaDay1"
+        },
+        {
+          "id": "1hDeuOh-6fnsP7vzWAl4HVwlYoEumu1hA",
+          "file": "file_wisuda_4okt.xlsx",
+          "date": "2026-10-04",
+          "kategori": "Wisuda UMP",
+          "key": "wisudaDay2"
+        }
+      ]
+    },
+    {
+      "ym": "2026-11",
+      "label": "November 2026",
+      "status": "auto",
+      "cache_source": "closed_months_cache.json",
+      "log_order_id": "1PzwR4Z_H_36ey4pD891XnhOS_AyYxlDK",
+      "log_order_file": "file1_nov.xlsm",
+      "schedule_id": "1GthM8cXx2Rm-Qplpc4iYu-jP24JtO3EGDgd3nO5epYw",
+      "schedule_file": "file2_nov.xlsx",
+      "neraca_sheet": "November 2026",
+      "events": []
+    },
+    {
+      "ym": "2026-12",
+      "label": "Desember 2026",
+      "status": "auto",
+      "cache_source": "closed_months_cache.json",
+      "log_order_id": "1H2KsFGwYojpSuxaw3zzxZ6UZKhMAemdo",
+      "log_order_file": "file1_des.xlsm",
+      "schedule_id": "1ce_o0xCIMfMl4V0tP2R3eQO93fIPR5uOH14RVX4JbgE",
+      "schedule_file": "file2_des.xlsx",
+      "neraca_sheet": "Desember 2026",
+      "events": [
+        {
+          "id": "1dhwxpLiBdJxknLkSUE-RjNTAX-n8gB_P",
+          "file": "file_wisuda_15des.xlsx",
+          "date": "2026-12-15",
+          "kategori": "Wisuda UNSOED",
+          "key": "wisudaUnsoed15Des"
+        }
+      ]
+    }
+  ]
+}

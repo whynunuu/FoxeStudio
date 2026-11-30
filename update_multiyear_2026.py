@@ -102,6 +102,9 @@ def sync_multiyear_cache(state=None):
     no = state.get("novemberLogOrder", {}).get("orders", [])
     if not no:
         no = [o for o in so if o.get("tanggal", "").startswith("2026-11-")]
+    do = state.get("desemberLogOrder", {}).get("orders", [])
+    if not do:
+        do = [o for o in so if o.get("tanggal", "").startswith("2026-12-")]
 
     m_list = my["years"]["2026"]["months"]
     y_omz = 0
@@ -137,6 +140,13 @@ def sync_multiyear_cache(state=None):
             m_obj["omzet"] = sum(d["total"] for d in m_obj["daily"])
             m_obj["cash"] = sum(d["cash"] for d in m_obj["daily"])
             m_obj["transfer"] = sum(d["transfer"] for d in m_obj["daily"])
+        elif m == 12:
+            raw_exp = nb.get(iso, {}).get("expenses", [])
+            m_obj["expenses"] = norm_exp(raw_exp, iso)
+            m_obj["daily"] = build_daily(do, iso)
+            m_obj["omzet"] = sum(d["total"] for d in m_obj["daily"])
+            m_obj["cash"] = sum(d["cash"] for d in m_obj["daily"])
+            m_obj["transfer"] = sum(d["transfer"] for d in m_obj["daily"])
         else:
             m_obj["expenses"] = []
             m_obj["daily"] = []
@@ -144,7 +154,7 @@ def sync_multiyear_cache(state=None):
             m_obj["cash"] = 0
             m_obj["transfer"] = 0
 
-        if m <= 11:
+        if m <= 12:
             cg = sum(e["nilai"] for e in m_obj["expenses"] if e["jenis"] == "COGS")
             op = sum(e["nilai"] for e in m_obj["expenses"] if e["jenis"] == "OPEX")
             outc = cg + op
@@ -192,7 +202,7 @@ def main():
     fs = sync_multiyear_cache(fs)
     with open("foxe_full_state.json", "w", encoding="utf-8") as f:
         json.dump(fs, f, ensure_ascii=False, indent=2)
-    print("Multiyear cache & foxe_full_state.json successfully updated for 2026 (Jan–Nov Live)!")
+    print("Multiyear cache & foxe_full_state.json successfully updated for 2026 (Jan–Des Live)!")
 
 if __name__ == "__main__":
     main()
