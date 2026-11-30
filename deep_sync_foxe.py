@@ -427,7 +427,7 @@ def run_integration():
 
         # STEP 11: Tutup sync -> status 'sukses'
         current_sync["status"] = "sukses"
-        current_sync["ringkas"] = f"Integrasi berhasil: {len(res_f1['orders'])} order Sep, {len(res_f1_okt['orders'])} order Okt, {len(res_f2_bookings)} jadwal terpadu Sep (termasuk 141 wisuda), {neraca_count} pos pengeluaran Neraca, {okt_pipeline['totalBookings']} pipeline Okt."
+        current_sync["ringkas"] = f"Integrasi berhasil: {len(res_f1_nov['orders'])} order Nov (cutoff {res_f1_nov['cutoff']}), {len(res_f1_okt['orders'])} order Okt, {len(res_f1['orders'])} order Sep, {neraca_count} pos pengeluaran Neraca."
 
         # Rekonsiliasi Leads CRM dengan data Log Order & Schedule terbaru
         try:
