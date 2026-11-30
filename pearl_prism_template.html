@@ -9,15 +9,46 @@
     <meta name="foxe-sync-id" content="__FOXE_SYNC_ID__" />
     <title>Foxe Studio Keuangan</title>
     <link rel="icon" type="image/png" href="./assets/glass/logo-foxe.png" />
-    <script>const BUILD_ID = "__FOXE_BUILD_ID__"; window.FOXE_BUILD_ID = BUILD_ID;</script>
+    <script>
+      const BUILD_ID = "__FOXE_BUILD_ID__";
+      window.FOXE_BUILD_ID = BUILD_ID;
+      window.__foxeRenderRecovery = function () {
+        var root = document.getElementById("root");
+        if (!root || root.childElementCount > 0) return;
+        root.innerHTML =
+          '<div style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;background:#EEF3FA;font-family:Plus Jakarta Sans,system-ui,sans-serif;color:#141923">' +
+          '<div style="max-width:420px;width:100%;background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:24px;text-align:center;box-shadow:0 10px 30px rgba(15,23,42,.08)">' +
+          '<div style="font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#547EE0;margin-bottom:8px">Foxe Studio Keuangan</div>' +
+          '<div style="font-size:17px;font-weight:800;margin-bottom:8px">Versi Baru Tersedia</div>' +
+          '<p style="font-size:13px;color:#475569;margin:0 0 18px;line-height:1.5">Versi baru Foxe Studio tersedia — klik tombol di bawah untuk memuat ulang halaman.</p>' +
+          '<button type="button" onclick="location.replace(location.pathname+\'?_v=\'+Date.now())" style="width:100%;padding:10px 16px;border:0;border-radius:10px;background:#547EE0;color:#fff;font-size:13px;font-weight:700;cursor:pointer">Muat Ulang Dashboard</button>' +
+          '</div></div>';
+      };
+      window.__foxeBootFail = function () {
+        try {
+          if (sessionStorage.getItem("foxe_boot_retry") !== BUILD_ID) {
+            sessionStorage.setItem("foxe_boot_retry", BUILD_ID);
+            location.replace(location.pathname + "?_v=" + Date.now());
+            return;
+          }
+        } catch (e) {}
+        window.__foxeRenderRecovery();
+      };
+      window.setTimeout(function () {
+        var root = document.getElementById("root");
+        if (root && root.childElementCount === 0) {
+          window.__foxeRenderRecovery();
+        }
+      }, 5000);
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <script type="module" crossorigin src="./assets/index-BuycRrUo.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CeSZZD4E.css">
+    <script type="module" crossorigin src="./assets/index-BKb-2TFV.js" onerror="window.__foxeBootFail&&window.__foxeBootFail()"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DD57n1vh.css">
   </head>
   <body>
     <div id="root"></div>
