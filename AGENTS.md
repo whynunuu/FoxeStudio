@@ -8,6 +8,9 @@ Jika USER mengirimkan instruksi **"ayo kerja"** (atau "update data", "sinkronkan
      * Masa transisi `CLOSING` berlaku 7 hari pertama bulan baru (tgl 1–7 WIB) agar susulan tab Neraca/gaji bulan lalu tetap sinkron; mulai tgl 8 WIB bulan lalu otomatis disegel (`auto_freeze`) ke `closed_months_cache.json`.
      * Override manual tersedia: `--reparse YYYY-MM` (parse ulang bulan arsip) dan `--freeze YYYY-MM` (tutup buku manual lebih cepat).
      * **Opsi A Smart Active Switch (WIB UTC+7)**: Mengikuti tanggal kalender WIB (mis. 30 Nov tetap di `2026-11`), otomatis pindah ke `2026-12` pada `00:00 WIB` tgl 1 Des (atau lebih awal jika sudah ada ≥1 transaksi riil di Log Order Desember).
+     * **Prinsip Statis ke Belakang · Dinamis ke Depan (Frontend SPA)**:
+       - **Statis ke Belakang:** Bulan berstatus `FROZEN` dibaca statis dari cache permanen (`historical_cache.json` & `closed_months_cache.json`).
+       - **Dinamis ke Depan:** Setiap bulan berjalan & bulan mendatang yang sudah memiliki data (schedule/pipeline, log order, atau Neraca) wajib langsung terbuka dan dapat diakses penuh di *Laporan Tahunan* (`Dashboard <Bln>`), *Dashboard Bulanan* (kalender menampilkan reservasi sejak tanggal 1), *Estimasi Omzet*, dan seluruh switcher periode, tanpa mencampur potensi pipeline ke hitungan YTD riil.
    - Sumber Operasional Terbaru (Desember 2026 & Aktif):
      * File 1 Log Order Nov: ID `1PzwR4Z_H_36ey4pD891XnhOS_AyYxlDK` (`file1_nov.xlsm`)
      * Schedule Reguler Nov: ID `1GthM8cXx2Rm-Qplpc4iYu-jP24JtO3EGDgd3nO5epYw` (`file2_nov.xlsx`)
