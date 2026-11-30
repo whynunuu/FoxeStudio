@@ -1,7 +1,7 @@
 {
   "config": {
     "bulan": "2026-11",
-    "cutoff": "2026-11-29",
+    "cutoff": "2026-11-30",
     "status": "Progressive",
     "targets": [
       {
@@ -60198,6 +60198,71 @@
       "pembayaran": "DP",
       "admin": "INDAH",
       "fotografer": ""
+    },
+    {
+      "id": "or_322",
+      "tanggal": "2026-11-30",
+      "client": "awaya",
+      "paket": "Large Group",
+      "tanggalFoto": "2026-12-01",
+      "cash": 0.0,
+      "transfer": 100000.0,
+      "total": 100000.0,
+      "pembayaran": "DP",
+      "admin": "AMEL",
+      "fotografer": ""
+    },
+    {
+      "id": "or_323",
+      "tanggal": "2026-11-30",
+      "client": "Elika",
+      "paket": "Large Group",
+      "tanggalFoto": "2026-11-30",
+      "cash": 0.0,
+      "transfer": 100000.0,
+      "total": 100000.0,
+      "pembayaran": "DP",
+      "admin": "AMEL",
+      "fotografer": ""
+    },
+    {
+      "id": "or_324",
+      "tanggal": "2026-11-30",
+      "client": "Kumara",
+      "paket": "Large Group",
+      "tanggalFoto": "2026-12-12",
+      "cash": 0.0,
+      "transfer": 100000.0,
+      "total": 100000.0,
+      "pembayaran": "DP",
+      "admin": "AMEL",
+      "fotografer": ""
+    },
+    {
+      "id": "or_325",
+      "tanggal": "2026-11-30",
+      "client": "Adinda",
+      "paket": "Large Group",
+      "tanggalFoto": "2026-12-01",
+      "cash": 0.0,
+      "transfer": 100000.0,
+      "total": 100000.0,
+      "pembayaran": "DP",
+      "admin": "AMEL",
+      "fotografer": ""
+    },
+    {
+      "id": "or_326",
+      "tanggal": "2026-11-30",
+      "client": "HMSI UNSOED",
+      "paket": "Large Group",
+      "tanggalFoto": "2026-12-05",
+      "cash": 0.0,
+      "transfer": 100000.0,
+      "total": 100000.0,
+      "pembayaran": "DP",
+      "admin": "AMEL",
+      "fotografer": ""
     }
   ],
   "shifts": [
@@ -67940,6 +68005,18 @@
       "tanggal": "2026-11-29",
       "nama": "ADIF",
       "slot": 1
+    },
+    {
+      "id": "sh_117",
+      "tanggal": "2026-11-30",
+      "nama": "AMEL",
+      "slot": 1
+    },
+    {
+      "id": "sh_118",
+      "tanggal": "2026-11-30",
+      "nama": "SAKA",
+      "slot": 1
     }
   ],
   "expenses": [
@@ -69301,6 +69378,51 @@
       "kategori": "Listrik & Air",
       "deskripsi": "Listrik",
       "nilai": 503000.0
+    },
+    {
+      "id": "ex_nrc_30",
+      "tanggal": "2026-11-21",
+      "bulan": "2026-11",
+      "jenis": "OPEX",
+      "kategori": "Office & Cleaning Supplies",
+      "deskripsi": "Atk & Amplop C",
+      "nilai": 128000.0
+    },
+    {
+      "id": "ex_nrc_31",
+      "tanggal": "2026-11-22",
+      "bulan": "2026-11",
+      "jenis": "OPEX",
+      "kategori": "Office & Cleaning Supplies",
+      "deskripsi": "Galon",
+      "nilai": 16000.0
+    },
+    {
+      "id": "ex_nrc_32",
+      "tanggal": "2026-11-23",
+      "bulan": "2026-11",
+      "jenis": "COGS",
+      "kategori": "Properti / Consumable Sesi",
+      "deskripsi": "Batrei Np 50",
+      "nilai": 20000.0
+    },
+    {
+      "id": "ex_nrc_33",
+      "tanggal": "2026-11-24",
+      "bulan": "2026-11",
+      "jenis": "COGS",
+      "kategori": "Cetak Foto & Photo Paper",
+      "deskripsi": "Cetakan",
+      "nilai": 1423500.0
+    },
+    {
+      "id": "ex_nrc_34",
+      "tanggal": "2026-11-24",
+      "bulan": "2026-11",
+      "jenis": "OPEX",
+      "kategori": "Maintenance Studio & Equipment",
+      "deskripsi": "Serv Ac",
+      "nilai": 145000.0
     },
     {
       "id": "ex_nrc_1",
@@ -74350,6 +74472,14 @@
       "dp": 5.0,
       "sesiFoto": 10.0,
       "transaksi": 15.0
+    },
+    {
+      "id": "ld_30",
+      "tanggal": "2026-11-30",
+      "leads": 0.0,
+      "dp": 5.0,
+      "sesiFoto": 0.0,
+      "transaksi": 5.0
     }
   ],
   "kpi": [
@@ -86097,7 +86227,7 @@
       {
         "tahun": 2026,
         "no": 11,
-        "omzet": 66100000.0
+        "omzet": 66600000.0
       }
     ]
   },
@@ -86446,10 +86576,16 @@
   ],
   "sync": [
     {
-      "id": "sy_20261130-1625",
-      "mulai": "2026-11-30T09:25:07.006036+00:00",
+      "id": "sy_20261130-1015",
+      "mulai": "2026-11-30T10:15:20.576019+00:00",
       "status": "berjalan",
       "ringkas": "Sinkronisasi sedang berlangsung..."
+    },
+    {
+      "id": "sy_20261130-1625",
+      "mulai": "2026-11-30T09:25:07.006036+00:00",
+      "status": "sukses",
+      "ringkas": "Integrasi berhasil: 326 order Nov (cutoff 2026-11-30), 458 order Okt, 632 order Sep, 156 pos pengeluaran Neraca."
     },
     {
       "id": "sy_20261129-1402",
@@ -87750,7 +87886,7 @@
     "wisuda_unsoed_9sep_id": "17v-GjdUESuSWDFmduvweCzCe5Cg7QtNn",
     "file1_nov_id": "1PzwR4Z_H_36ey4pD891XnhOS_AyYxlDK",
     "file2_nov_id": "1GthM8cXx2Rm-Qplpc4iYu-jP24JtO3EGDgd3nO5epYw",
-    "last_sync": "2026-11-29T14:02:52.251982+00:00"
+    "last_sync": "2026-11-30T09:25:07.006036+00:00"
   },
   "neracaDetail": [
     {
@@ -107792,6 +107928,51 @@
           "kategori": "Listrik & Air",
           "deskripsi": "Listrik",
           "nilai": 503000.0
+        },
+        {
+          "id": "ex_nrc_30",
+          "tanggal": "2026-11-21",
+          "bulan": "2026-11",
+          "jenis": "OPEX",
+          "kategori": "Office & Cleaning Supplies",
+          "deskripsi": "Atk & Amplop C",
+          "nilai": 128000.0
+        },
+        {
+          "id": "ex_nrc_31",
+          "tanggal": "2026-11-22",
+          "bulan": "2026-11",
+          "jenis": "OPEX",
+          "kategori": "Office & Cleaning Supplies",
+          "deskripsi": "Galon",
+          "nilai": 16000.0
+        },
+        {
+          "id": "ex_nrc_32",
+          "tanggal": "2026-11-23",
+          "bulan": "2026-11",
+          "jenis": "COGS",
+          "kategori": "Properti / Consumable Sesi",
+          "deskripsi": "Batrei Np 50",
+          "nilai": 20000.0
+        },
+        {
+          "id": "ex_nrc_33",
+          "tanggal": "2026-11-24",
+          "bulan": "2026-11",
+          "jenis": "COGS",
+          "kategori": "Cetak Foto & Photo Paper",
+          "deskripsi": "Cetakan",
+          "nilai": 1423500.0
+        },
+        {
+          "id": "ex_nrc_34",
+          "tanggal": "2026-11-24",
+          "bulan": "2026-11",
+          "jenis": "OPEX",
+          "kategori": "Maintenance Studio & Equipment",
+          "deskripsi": "Serv Ac",
+          "nilai": 145000.0
         }
       ],
       "detail": [
@@ -108219,10 +108400,10 @@
           "tanggal_iso": "2026-11-21",
           "first_of_day": true,
           "masuk": 1200000.0,
-          "keluar": 0.0,
-          "balance": 26516080.0,
-          "ket_masuk": "",
-          "ket_keluar": ""
+          "keluar": 128000.0,
+          "balance": 26388080.0,
+          "ket_masuk": "Cash",
+          "ket_keluar": "Atk & Amplop C"
         },
         {
           "id": "det_nrc_40",
@@ -108231,7 +108412,7 @@
           "first_of_day": false,
           "masuk": 1150000.0,
           "keluar": 0.0,
-          "balance": 27666080.0,
+          "balance": 27538080.0,
           "ket_masuk": "",
           "ket_keluar": ""
         },
@@ -108241,10 +108422,10 @@
           "tanggal_iso": "2026-11-22",
           "first_of_day": true,
           "masuk": 2575000.0,
-          "keluar": 0.0,
-          "balance": 30241080.0,
-          "ket_masuk": "",
-          "ket_keluar": ""
+          "keluar": 16000.0,
+          "balance": 30097080.0,
+          "ket_masuk": "Cash",
+          "ket_keluar": "Galon"
         },
         {
           "id": "det_nrc_42",
@@ -108253,7 +108434,7 @@
           "first_of_day": false,
           "masuk": 950000.0,
           "keluar": 0.0,
-          "balance": 31191080.0,
+          "balance": 31047080.0,
           "ket_masuk": "",
           "ket_keluar": ""
         },
@@ -108263,10 +108444,10 @@
           "tanggal_iso": "2026-11-23",
           "first_of_day": true,
           "masuk": 1025000.0,
-          "keluar": 0.0,
-          "balance": 32216080.0,
-          "ket_masuk": "",
-          "ket_keluar": ""
+          "keluar": 20000.0,
+          "balance": 32052080.0,
+          "ket_masuk": "Cash",
+          "ket_keluar": "Batrei Np 50"
         },
         {
           "id": "det_nrc_44",
@@ -108274,10 +108455,10 @@
           "tanggal_iso": "2026-11-24",
           "first_of_day": true,
           "masuk": 2570000.0,
-          "keluar": 0.0,
-          "balance": 34786080.0,
-          "ket_masuk": "",
-          "ket_keluar": ""
+          "keluar": 1423500.0,
+          "balance": 33198580.0,
+          "ket_masuk": "Transfer",
+          "ket_keluar": "Cetakan"
         },
         {
           "id": "det_nrc_45",
@@ -108285,10 +108466,10 @@
           "tanggal_iso": "2026-11-24",
           "first_of_day": false,
           "masuk": 2010000.0,
-          "keluar": 0.0,
-          "balance": 36796080.0,
-          "ket_masuk": "",
-          "ket_keluar": ""
+          "keluar": 145000.0,
+          "balance": 35063580.0,
+          "ket_masuk": "Transfer",
+          "ket_keluar": "Serv Ac"
         },
         {
           "id": "det_nrc_46",
@@ -108297,7 +108478,7 @@
           "first_of_day": true,
           "masuk": 2085000.0,
           "keluar": 0.0,
-          "balance": 38881080.0,
+          "balance": 37148580.0,
           "ket_masuk": "",
           "ket_keluar": ""
         },
@@ -108308,7 +108489,7 @@
           "first_of_day": true,
           "masuk": 600000.0,
           "keluar": 0.0,
-          "balance": 39481080.0,
+          "balance": 37748580.0,
           "ket_masuk": "",
           "ket_keluar": ""
         },
@@ -108319,7 +108500,7 @@
           "first_of_day": false,
           "masuk": 1400000.0,
           "keluar": 0.0,
-          "balance": 40881080.0,
+          "balance": 39148580.0,
           "ket_masuk": "",
           "ket_keluar": ""
         },
@@ -108330,16 +108511,38 @@
           "first_of_day": true,
           "masuk": 2075000.0,
           "keluar": 0.0,
-          "balance": 42956080.0,
+          "balance": 41223580.0,
+          "ket_masuk": "",
+          "ket_keluar": ""
+        },
+        {
+          "id": "det_nrc_50",
+          "tgl": 28,
+          "tanggal_iso": "2026-11-28",
+          "first_of_day": true,
+          "masuk": 1525000.0,
+          "keluar": 0.0,
+          "balance": 42748580.0,
+          "ket_masuk": "",
+          "ket_keluar": ""
+        },
+        {
+          "id": "det_nrc_51",
+          "tgl": 28,
+          "tanggal_iso": "2026-11-28",
+          "first_of_day": false,
+          "masuk": 575000.0,
+          "keluar": 0.0,
+          "balance": 43323580.0,
           "ket_masuk": "",
           "ket_keluar": ""
         }
       ],
       "summary": {
-        "total_masuk": 60800000.0,
-        "total_keluar": 17843920.0,
-        "ending_balance": 42956080.0,
-        "total_rows": 49
+        "total_masuk": 62900000.0,
+        "total_keluar": 19576420.0,
+        "ending_balance": 43323580.0,
+        "total_rows": 51
       },
       "rosterGaji": [
         {
@@ -108366,25 +108569,6 @@
           "row_idx": 12,
           "nama": "Saka",
           "job": "Fotografer",
-          "q": 28.0,
-          "q_raw": 0.0,
-          "actual_shift": 28,
-          "cost": 40000.0,
-          "is_fixed": false,
-          "total_gaji": 1120000.0,
-          "bonus_kpi": 0.0,
-          "additional": 0.0,
-          "bonus": 0.0,
-          "hukuman": 0.0,
-          "bon": 0.0,
-          "thp": 1120000.0,
-          "status": "Draft"
-        },
-        {
-          "id": "pay_3",
-          "row_idx": 14,
-          "nama": "Amel",
-          "job": "Admin",
           "q": 29.0,
           "q_raw": 0.0,
           "actual_shift": 29,
@@ -108397,6 +108581,25 @@
           "hukuman": 0.0,
           "bon": 0.0,
           "thp": 1160000.0,
+          "status": "Draft"
+        },
+        {
+          "id": "pay_3",
+          "row_idx": 14,
+          "nama": "Amel",
+          "job": "Admin",
+          "q": 30.0,
+          "q_raw": 0.0,
+          "actual_shift": 30,
+          "cost": 40000.0,
+          "is_fixed": false,
+          "total_gaji": 1200000.0,
+          "bonus_kpi": 0.0,
+          "additional": 0.0,
+          "bonus": 0.0,
+          "hukuman": 0.0,
+          "bon": 0.0,
+          "thp": 1200000.0,
           "status": "Draft"
         },
         {
@@ -108572,13 +108775,13 @@
         }
       ],
       "rosterSummary": {
-        "total_gaji": 12790000.0,
+        "total_gaji": 12870000.0,
         "total_bonus_kpi": 0.0,
         "total_additional": 0.0,
         "total_bonus": 0.0,
         "total_hukuman": 0.0,
         "total_bon": 0.0,
-        "grand_total_thp": 12790000.0,
+        "grand_total_thp": 12870000.0,
         "total_karyawan": 12
       }
     },
@@ -118769,25 +118972,6 @@
         "row_idx": 12,
         "nama": "Saka",
         "job": "Fotografer",
-        "q": 28.0,
-        "q_raw": 0.0,
-        "actual_shift": 28,
-        "cost": 40000.0,
-        "is_fixed": false,
-        "total_gaji": 1120000.0,
-        "bonus_kpi": 0.0,
-        "additional": 0.0,
-        "bonus": 0.0,
-        "hukuman": 0.0,
-        "bon": 0.0,
-        "thp": 1120000.0,
-        "status": "Draft"
-      },
-      {
-        "id": "pay_3",
-        "row_idx": 14,
-        "nama": "Amel",
-        "job": "Admin",
         "q": 29.0,
         "q_raw": 0.0,
         "actual_shift": 29,
@@ -118800,6 +118984,25 @@
         "hukuman": 0.0,
         "bon": 0.0,
         "thp": 1160000.0,
+        "status": "Draft"
+      },
+      {
+        "id": "pay_3",
+        "row_idx": 14,
+        "nama": "Amel",
+        "job": "Admin",
+        "q": 30.0,
+        "q_raw": 0.0,
+        "actual_shift": 30,
+        "cost": 40000.0,
+        "is_fixed": false,
+        "total_gaji": 1200000.0,
+        "bonus_kpi": 0.0,
+        "additional": 0.0,
+        "bonus": 0.0,
+        "hukuman": 0.0,
+        "bon": 0.0,
+        "thp": 1200000.0,
         "status": "Draft"
       },
       {
@@ -173500,7 +173703,7 @@
       {
         "id": "sc_bk_156",
         "tgl": "2026-11-30",
-        "waktu": "16:00",
+        "waktu": "16:40",
         "studio": "Studio 1",
         "studioNama": "Studio 1",
         "nama": "willi",
@@ -173553,6 +173756,28 @@
         "jmlOrang": 20,
         "harga": 500000.0,
         "admin": "IN",
+        "noHp": "dp 100",
+        "manual": false,
+        "color": "HIJAU",
+        "statusColor": "hijau",
+        "statusSesi": "confirmed",
+        "statusLabel": "Terjadwal",
+        "statusBadge": "prog",
+        "isDone": false,
+        "isReschedule": false
+      },
+      {
+        "id": "sc_bk_159",
+        "tgl": "2026-11-30",
+        "waktu": "20:00",
+        "studio": "Studio 1",
+        "studioNama": "Studio 1",
+        "nama": "elika",
+        "paket": "Large Group",
+        "paketRaw": "LG 7",
+        "jmlOrang": 7,
+        "harga": 175000.0,
+        "admin": "AL",
         "noHp": "dp 100",
         "manual": false,
         "color": "HIJAU",
@@ -217741,14 +217966,14 @@
       },
       "2026": {
         "year": "2026",
-        "omzet": 899883450,
+        "omzet": 900383450,
         "cash": 289651000,
-        "transfer": 610232450,
-        "cogs": 152911500,
-        "opex": 206328750,
-        "outcome": 359240250,
-        "nettProfit": 540643200,
-        "margin": 60.08,
+        "transfer": 610732450,
+        "cogs": 154355000,
+        "opex": 206617750,
+        "outcome": 360972750,
+        "nettProfit": 539410700,
+        "margin": 59.91,
         "months": [
           {
             "month": 1,
@@ -224978,14 +225203,14 @@
           {
             "month": 11,
             "name": "November",
-            "omzet": 66100000,
+            "omzet": 66600000,
             "cash": 15380000,
-            "transfer": 50720000,
-            "cogs": 6264500,
-            "opex": 11579420,
-            "outcome": 17843920,
-            "nettProfit": 48256080,
-            "margin": 73.0,
+            "transfer": 51220000,
+            "cogs": 7708000,
+            "opex": 11868420,
+            "outcome": 19576420,
+            "nettProfit": 47023580,
+            "margin": 70.61,
             "ads": 2000000,
             "rekapItems": [],
             "pembagian": {
@@ -225197,6 +225422,13 @@
                 "cash": 0,
                 "transfer": 3200000,
                 "total": 3200000
+              },
+              {
+                "tgl": "2026-11-30",
+                "day": 30,
+                "cash": 0,
+                "transfer": 500000,
+                "total": 500000
               }
             ],
             "expenses": [
@@ -225431,6 +225663,46 @@
                 "jenis": "OPEX",
                 "kategori": "Listrik & Air",
                 "nilai": 503000
+              },
+              {
+                "tgl": "2026-11-21",
+                "day": 21,
+                "desc": "Atk & Amplop C",
+                "jenis": "OPEX",
+                "kategori": "Office & Cleaning Supplies",
+                "nilai": 128000
+              },
+              {
+                "tgl": "2026-11-22",
+                "day": 22,
+                "desc": "Galon",
+                "jenis": "OPEX",
+                "kategori": "Office & Cleaning Supplies",
+                "nilai": 16000
+              },
+              {
+                "tgl": "2026-11-23",
+                "day": 23,
+                "desc": "Batrei Np 50",
+                "jenis": "COGS",
+                "kategori": "Properti / Consumable Sesi",
+                "nilai": 20000
+              },
+              {
+                "tgl": "2026-11-24",
+                "day": 24,
+                "desc": "Cetakan",
+                "jenis": "COGS",
+                "kategori": "Cetak Foto & Photo Paper",
+                "nilai": 1423500
+              },
+              {
+                "tgl": "2026-11-24",
+                "day": 24,
+                "desc": "Serv Ac",
+                "jenis": "OPEX",
+                "kategori": "Maintenance Studio & Equipment",
+                "nilai": 145000
               }
             ],
             "sheetName": null
@@ -229636,6 +229908,71 @@
         "pembayaran": "DP",
         "admin": "INDAH",
         "fotografer": ""
+      },
+      {
+        "id": "or_322",
+        "tanggal": "2026-11-30",
+        "client": "awaya",
+        "paket": "Large Group",
+        "tanggalFoto": "2026-12-01",
+        "cash": 0.0,
+        "transfer": 100000.0,
+        "total": 100000.0,
+        "pembayaran": "DP",
+        "admin": "AMEL",
+        "fotografer": ""
+      },
+      {
+        "id": "or_323",
+        "tanggal": "2026-11-30",
+        "client": "Elika",
+        "paket": "Large Group",
+        "tanggalFoto": "2026-11-30",
+        "cash": 0.0,
+        "transfer": 100000.0,
+        "total": 100000.0,
+        "pembayaran": "DP",
+        "admin": "AMEL",
+        "fotografer": ""
+      },
+      {
+        "id": "or_324",
+        "tanggal": "2026-11-30",
+        "client": "Kumara",
+        "paket": "Large Group",
+        "tanggalFoto": "2026-12-12",
+        "cash": 0.0,
+        "transfer": 100000.0,
+        "total": 100000.0,
+        "pembayaran": "DP",
+        "admin": "AMEL",
+        "fotografer": ""
+      },
+      {
+        "id": "or_325",
+        "tanggal": "2026-11-30",
+        "client": "Adinda",
+        "paket": "Large Group",
+        "tanggalFoto": "2026-12-01",
+        "cash": 0.0,
+        "transfer": 100000.0,
+        "total": 100000.0,
+        "pembayaran": "DP",
+        "admin": "AMEL",
+        "fotografer": ""
+      },
+      {
+        "id": "or_326",
+        "tanggal": "2026-11-30",
+        "client": "HMSI UNSOED",
+        "paket": "Large Group",
+        "tanggalFoto": "2026-12-05",
+        "cash": 0.0,
+        "transfer": 100000.0,
+        "total": 100000.0,
+        "pembayaran": "DP",
+        "admin": "AMEL",
+        "fotografer": ""
       }
     ],
     "shifts": [
@@ -230334,6 +230671,18 @@
         "tanggal": "2026-11-29",
         "nama": "ADIF",
         "slot": 1
+      },
+      {
+        "id": "sh_117",
+        "tanggal": "2026-11-30",
+        "nama": "AMEL",
+        "slot": 1
+      },
+      {
+        "id": "sh_118",
+        "tanggal": "2026-11-30",
+        "nama": "SAKA",
+        "slot": 1
       }
     ],
     "cashControl": [
@@ -230730,9 +231079,9 @@
         "id": "ld_30",
         "tanggal": "2026-11-30",
         "leads": 0.0,
-        "dp": 0.0,
+        "dp": 5.0,
         "sesiFoto": 0.0,
-        "transaksi": 0.0
+        "transaksi": 5.0
       },
       {
         "id": "ld_31",
@@ -231423,7 +231772,7 @@
         ]
       }
     },
-    "cutoff": "2026-11-29",
-    "hariBerjalan": 29
+    "cutoff": "2026-11-30",
+    "hariBerjalan": 30
   }
 }

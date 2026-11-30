@@ -68015,7 +68015,19 @@
     {
       "id": "sh_118",
       "tanggal": "2026-11-30",
+      "nama": "INDAH",
+      "slot": 1
+    },
+    {
+      "id": "sh_119",
+      "tanggal": "2026-11-30",
       "nama": "SAKA",
+      "slot": 1
+    },
+    {
+      "id": "sh_120",
+      "tanggal": "2026-11-30",
+      "nama": "ADIF",
       "slot": 1
     }
   ],
@@ -86576,6 +86588,12 @@
   ],
   "sync": [
     {
+      "id": "sy_20261130-1015",
+      "mulai": "2026-11-30T10:15:20.576019+00:00",
+      "status": "sukses",
+      "ringkas": "Integrasi berhasil: 326 order Nov (cutoff 2026-11-30), 458 order Okt, 632 order Sep, 156 pos pengeluaran Neraca."
+    },
+    {
       "id": "sy_20261130-1625",
       "mulai": "2026-11-30T09:25:07.006036+00:00",
       "status": "sukses",
@@ -87880,7 +87898,7 @@
     "wisuda_unsoed_9sep_id": "17v-GjdUESuSWDFmduvweCzCe5Cg7QtNn",
     "file1_nov_id": "1PzwR4Z_H_36ey4pD891XnhOS_AyYxlDK",
     "file2_nov_id": "1GthM8cXx2Rm-Qplpc4iYu-jP24JtO3EGDgd3nO5epYw",
-    "last_sync": "2026-11-30T09:25:07.006036+00:00"
+    "last_sync": "2026-11-30T10:15:20.576019+00:00"
   },
   "neracaDetail": [
     {
@@ -108544,18 +108562,18 @@
           "row_idx": 10,
           "nama": "Adif",
           "job": "Fotografer",
-          "q": 30.0,
+          "q": 31.0,
           "q_raw": 0.0,
-          "actual_shift": 30,
+          "actual_shift": 31,
           "cost": 40000.0,
           "is_fixed": false,
-          "total_gaji": 1200000.0,
+          "total_gaji": 1240000.0,
           "bonus_kpi": 0.0,
           "additional": 0.0,
           "bonus": 0.0,
           "hukuman": 0.0,
           "bon": 0.0,
-          "thp": 1200000.0,
+          "thp": 1240000.0,
           "status": "Draft"
         },
         {
@@ -108601,18 +108619,18 @@
           "row_idx": 16,
           "nama": "Indah",
           "job": "Admin",
-          "q": 29.0,
+          "q": 30.0,
           "q_raw": 0.0,
-          "actual_shift": 29,
+          "actual_shift": 30,
           "cost": 40000.0,
           "is_fixed": false,
-          "total_gaji": 1160000.0,
+          "total_gaji": 1200000.0,
           "bonus_kpi": 0.0,
           "additional": 0.0,
           "bonus": 0.0,
           "hukuman": 0.0,
           "bon": 0.0,
-          "thp": 1160000.0,
+          "thp": 1200000.0,
           "status": "Draft"
         },
         {
@@ -108769,13 +108787,13 @@
         }
       ],
       "rosterSummary": {
-        "total_gaji": 12870000.0,
+        "total_gaji": 12950000.0,
         "total_bonus_kpi": 0.0,
         "total_additional": 0.0,
         "total_bonus": 0.0,
         "total_hukuman": 0.0,
         "total_bon": 0.0,
-        "grand_total_thp": 12870000.0,
+        "grand_total_thp": 12950000.0,
         "total_karyawan": 12
       }
     },
@@ -118947,18 +118965,18 @@
         "row_idx": 10,
         "nama": "Adif",
         "job": "Fotografer",
-        "q": 30.0,
+        "q": 31.0,
         "q_raw": 0.0,
-        "actual_shift": 30,
+        "actual_shift": 31,
         "cost": 40000.0,
         "is_fixed": false,
-        "total_gaji": 1200000.0,
+        "total_gaji": 1240000.0,
         "bonus_kpi": 0.0,
         "additional": 0.0,
         "bonus": 0.0,
         "hukuman": 0.0,
         "bon": 0.0,
-        "thp": 1200000.0,
+        "thp": 1240000.0,
         "status": "Draft"
       },
       {
@@ -119004,18 +119022,18 @@
         "row_idx": 16,
         "nama": "Indah",
         "job": "Admin",
-        "q": 29.0,
+        "q": 30.0,
         "q_raw": 0.0,
-        "actual_shift": 29,
+        "actual_shift": 30,
         "cost": 40000.0,
         "is_fixed": false,
-        "total_gaji": 1160000.0,
+        "total_gaji": 1200000.0,
         "bonus_kpi": 0.0,
         "additional": 0.0,
         "bonus": 0.0,
         "hukuman": 0.0,
         "bon": 0.0,
-        "thp": 1160000.0,
+        "thp": 1200000.0,
         "status": "Draft"
       },
       {
@@ -173708,12 +173726,12 @@
         "admin": "AL",
         "noHp": "dp 100 limbo",
         "manual": false,
-        "color": "HIJAU",
-        "statusColor": "hijau",
-        "statusSesi": "confirmed",
-        "statusLabel": "Terjadwal",
-        "statusBadge": "prog",
-        "isDone": false,
+        "color": "BIRU",
+        "statusColor": "biru",
+        "statusSesi": "done",
+        "statusLabel": "Selesai / Hadir",
+        "statusBadge": "crit",
+        "isDone": true,
         "isReschedule": false
       },
       {
@@ -230675,7 +230693,19 @@
       {
         "id": "sh_118",
         "tanggal": "2026-11-30",
+        "nama": "INDAH",
+        "slot": 1
+      },
+      {
+        "id": "sh_119",
+        "tanggal": "2026-11-30",
         "nama": "SAKA",
+        "slot": 1
+      },
+      {
+        "id": "sh_120",
+        "tanggal": "2026-11-30",
+        "nama": "ADIF",
         "slot": 1
       }
     ],
