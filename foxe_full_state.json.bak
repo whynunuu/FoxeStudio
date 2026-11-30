@@ -60120,6 +60120,84 @@
       "pembayaran": "Lunas",
       "admin": "INDAH",
       "fotografer": "ADIF"
+    },
+    {
+      "id": "or_316",
+      "tanggal": "2026-11-29",
+      "client": "Fafa",
+      "paket": "Photofox",
+      "tanggalFoto": "2026-11-29",
+      "cash": 0.0,
+      "transfer": 100000.0,
+      "total": 100000.0,
+      "pembayaran": "Lunas",
+      "admin": "INDAH",
+      "fotografer": "ADIF"
+    },
+    {
+      "id": "or_317",
+      "tanggal": "2026-11-29",
+      "client": "Naila",
+      "paket": "Large Group",
+      "tanggalFoto": "2026-11-29",
+      "cash": 0.0,
+      "transfer": 575000.0,
+      "total": 575000.0,
+      "pembayaran": "Lunas",
+      "admin": "INDAH",
+      "fotografer": "ADIF"
+    },
+    {
+      "id": "or_318",
+      "tanggal": "2026-11-29",
+      "client": "Haniffa",
+      "paket": "Large Group",
+      "tanggalFoto": "2026-11-29",
+      "cash": 0.0,
+      "transfer": 175000.0,
+      "total": 175000.0,
+      "pembayaran": "Lunas",
+      "admin": "INDAH",
+      "fotografer": "ADIF"
+    },
+    {
+      "id": "or_319",
+      "tanggal": "2026-11-29",
+      "client": "Ancike",
+      "paket": "Large Group",
+      "tanggalFoto": "2026-11-29",
+      "cash": 0.0,
+      "transfer": 125000.0,
+      "total": 125000.0,
+      "pembayaran": "Lunas",
+      "admin": "INDAH",
+      "fotografer": "ADIF"
+    },
+    {
+      "id": "or_320",
+      "tanggal": "2026-11-29",
+      "client": "Fafaa",
+      "paket": "Family A",
+      "tanggalFoto": "2026-11-29",
+      "cash": 0.0,
+      "transfer": 350000.0,
+      "total": 350000.0,
+      "pembayaran": "Lunas",
+      "admin": "INDAH",
+      "fotografer": "ADIF"
+    },
+    {
+      "id": "or_321",
+      "tanggal": "2026-11-29",
+      "client": "Regina Triwayan",
+      "paket": "Large Group",
+      "tanggalFoto": "2026-12-06",
+      "cash": 0.0,
+      "transfer": 100000.0,
+      "total": 100000.0,
+      "pembayaran": "DP",
+      "admin": "INDAH",
+      "fotografer": ""
     }
   ],
   "shifts": [
@@ -74268,10 +74346,10 @@
     {
       "id": "ld_29",
       "tanggal": "2026-11-29",
-      "leads": 0.0,
-      "dp": 4.0,
-      "sesiFoto": 5.0,
-      "transaksi": 9.0
+      "leads": 20.0,
+      "dp": 5.0,
+      "sesiFoto": 10.0,
+      "transaksi": 15.0
     }
   ],
   "kpi": [
@@ -86019,7 +86097,7 @@
       {
         "tahun": 2026,
         "no": 11,
-        "omzet": 64675000.0
+        "omzet": 66100000.0
       }
     ]
   },
@@ -86368,10 +86446,16 @@
   ],
   "sync": [
     {
-      "id": "sy_20261129-1402",
-      "mulai": "2026-11-29T14:02:52.251982+00:00",
+      "id": "sy_20261130-1625",
+      "mulai": "2026-11-30T09:25:07.006036+00:00",
       "status": "berjalan",
       "ringkas": "Sinkronisasi sedang berlangsung..."
+    },
+    {
+      "id": "sy_20261129-1402",
+      "mulai": "2026-11-29T14:02:52.251982+00:00",
+      "status": "sukses",
+      "ringkas": "Integrasi berhasil: 632 order Sep, 458 order Okt, 332 jadwal terpadu Sep (termasuk 141 wisuda), 151 pos pengeluaran Neraca, 279 pipeline Okt."
     },
     {
       "id": "sy_20261129-0905",
@@ -87666,7 +87750,7 @@
     "wisuda_unsoed_9sep_id": "17v-GjdUESuSWDFmduvweCzCe5Cg7QtNn",
     "file1_nov_id": "1PzwR4Z_H_36ey4pD891XnhOS_AyYxlDK",
     "file2_nov_id": "1GthM8cXx2Rm-Qplpc4iYu-jP24JtO3EGDgd3nO5epYw",
-    "last_sync": "2026-11-29T09:05:55.270271+00:00"
+    "last_sync": "2026-11-29T14:02:52.251982+00:00"
   },
   "neracaDetail": [
     {
@@ -108205,13 +108289,57 @@
           "balance": 36796080.0,
           "ket_masuk": "",
           "ket_keluar": ""
+        },
+        {
+          "id": "det_nrc_46",
+          "tgl": 25,
+          "tanggal_iso": "2026-11-25",
+          "first_of_day": true,
+          "masuk": 2085000.0,
+          "keluar": 0.0,
+          "balance": 38881080.0,
+          "ket_masuk": "",
+          "ket_keluar": ""
+        },
+        {
+          "id": "det_nrc_47",
+          "tgl": 26,
+          "tanggal_iso": "2026-11-26",
+          "first_of_day": true,
+          "masuk": 600000.0,
+          "keluar": 0.0,
+          "balance": 39481080.0,
+          "ket_masuk": "",
+          "ket_keluar": ""
+        },
+        {
+          "id": "det_nrc_48",
+          "tgl": 26,
+          "tanggal_iso": "2026-11-26",
+          "first_of_day": false,
+          "masuk": 1400000.0,
+          "keluar": 0.0,
+          "balance": 40881080.0,
+          "ket_masuk": "",
+          "ket_keluar": ""
+        },
+        {
+          "id": "det_nrc_49",
+          "tgl": 27,
+          "tanggal_iso": "2026-11-27",
+          "first_of_day": true,
+          "masuk": 2075000.0,
+          "keluar": 0.0,
+          "balance": 42956080.0,
+          "ket_masuk": "",
+          "ket_keluar": ""
         }
       ],
       "summary": {
-        "total_masuk": 54640000.0,
+        "total_masuk": 60800000.0,
         "total_keluar": 17843920.0,
-        "ending_balance": 36796080.0,
-        "total_rows": 45
+        "ending_balance": 42956080.0,
+        "total_rows": 49
       },
       "rosterGaji": [
         {
@@ -173273,12 +173401,12 @@
         "admin": "AL",
         "noHp": "dp 100 limbo",
         "manual": false,
-        "color": "HIJAU",
-        "statusColor": "hijau",
-        "statusSesi": "confirmed",
-        "statusLabel": "Terjadwal",
-        "statusBadge": "prog",
-        "isDone": false,
+        "color": "BIRU",
+        "statusColor": "biru",
+        "statusSesi": "done",
+        "statusLabel": "Selesai / Hadir",
+        "statusBadge": "crit",
+        "isDone": true,
         "isReschedule": false
       },
       {
@@ -173306,7 +173434,7 @@
       {
         "id": "sc_bk_153",
         "tgl": "2026-11-29",
-        "waktu": "17:00",
+        "waktu": "17:40",
         "studio": "Studio 1",
         "studioNama": "Studio 1",
         "nama": "Naila",
@@ -173317,12 +173445,12 @@
         "admin": "IN",
         "noHp": "dp 100",
         "manual": false,
-        "color": "HIJAU",
-        "statusColor": "hijau",
-        "statusSesi": "confirmed",
-        "statusLabel": "Terjadwal",
-        "statusBadge": "prog",
-        "isDone": false,
+        "color": "BIRU",
+        "statusColor": "biru",
+        "statusSesi": "done",
+        "statusLabel": "Selesai / Hadir",
+        "statusBadge": "crit",
+        "isDone": true,
         "isReschedule": false
       },
       {
@@ -173339,12 +173467,12 @@
         "admin": "AL",
         "noHp": "dp 100 limbo",
         "manual": false,
-        "color": "HIJAU",
-        "statusColor": "hijau",
-        "statusSesi": "confirmed",
-        "statusLabel": "Terjadwal",
-        "statusBadge": "prog",
-        "isDone": false,
+        "color": "BIRU",
+        "statusColor": "biru",
+        "statusSesi": "done",
+        "statusLabel": "Selesai / Hadir",
+        "statusBadge": "crit",
+        "isDone": true,
         "isReschedule": false
       },
       {
@@ -173361,12 +173489,12 @@
         "admin": "AL",
         "noHp": "dp 100 limbo",
         "manual": false,
-        "color": "HIJAU",
-        "statusColor": "hijau",
-        "statusSesi": "confirmed",
-        "statusLabel": "Terjadwal",
-        "statusBadge": "prog",
-        "isDone": false,
+        "color": "BIRU",
+        "statusColor": "biru",
+        "statusSesi": "done",
+        "statusLabel": "Selesai / Hadir",
+        "statusBadge": "crit",
+        "isDone": true,
         "isReschedule": false
       },
       {
@@ -217613,14 +217741,14 @@
       },
       "2026": {
         "year": "2026",
-        "omzet": 898458450,
+        "omzet": 899883450,
         "cash": 289651000,
-        "transfer": 608807450,
+        "transfer": 610232450,
         "cogs": 152911500,
         "opex": 206328750,
         "outcome": 359240250,
-        "nettProfit": 539218200,
-        "margin": 60.02,
+        "nettProfit": 540643200,
+        "margin": 60.08,
         "months": [
           {
             "month": 1,
@@ -224850,14 +224978,14 @@
           {
             "month": 11,
             "name": "November",
-            "omzet": 64675000,
+            "omzet": 66100000,
             "cash": 15380000,
-            "transfer": 49295000,
+            "transfer": 50720000,
             "cogs": 6264500,
             "opex": 11579420,
             "outcome": 17843920,
-            "nettProfit": 46831080,
-            "margin": 72.41,
+            "nettProfit": 48256080,
+            "margin": 73.0,
             "ads": 2000000,
             "rekapItems": [],
             "pembagian": {
@@ -225067,8 +225195,8 @@
                 "tgl": "2026-11-29",
                 "day": 29,
                 "cash": 0,
-                "transfer": 1775000,
-                "total": 1775000
+                "transfer": 3200000,
+                "total": 3200000
               }
             ],
             "expenses": [
@@ -229430,6 +229558,84 @@
         "pembayaran": "Lunas",
         "admin": "INDAH",
         "fotografer": "ADIF"
+      },
+      {
+        "id": "or_316",
+        "tanggal": "2026-11-29",
+        "client": "Fafa",
+        "paket": "Photofox",
+        "tanggalFoto": "2026-11-29",
+        "cash": 0.0,
+        "transfer": 100000.0,
+        "total": 100000.0,
+        "pembayaran": "Lunas",
+        "admin": "INDAH",
+        "fotografer": "ADIF"
+      },
+      {
+        "id": "or_317",
+        "tanggal": "2026-11-29",
+        "client": "Naila",
+        "paket": "Large Group",
+        "tanggalFoto": "2026-11-29",
+        "cash": 0.0,
+        "transfer": 575000.0,
+        "total": 575000.0,
+        "pembayaran": "Lunas",
+        "admin": "INDAH",
+        "fotografer": "ADIF"
+      },
+      {
+        "id": "or_318",
+        "tanggal": "2026-11-29",
+        "client": "Haniffa",
+        "paket": "Large Group",
+        "tanggalFoto": "2026-11-29",
+        "cash": 0.0,
+        "transfer": 175000.0,
+        "total": 175000.0,
+        "pembayaran": "Lunas",
+        "admin": "INDAH",
+        "fotografer": "ADIF"
+      },
+      {
+        "id": "or_319",
+        "tanggal": "2026-11-29",
+        "client": "Ancike",
+        "paket": "Large Group",
+        "tanggalFoto": "2026-11-29",
+        "cash": 0.0,
+        "transfer": 125000.0,
+        "total": 125000.0,
+        "pembayaran": "Lunas",
+        "admin": "INDAH",
+        "fotografer": "ADIF"
+      },
+      {
+        "id": "or_320",
+        "tanggal": "2026-11-29",
+        "client": "Fafaa",
+        "paket": "Family A",
+        "tanggalFoto": "2026-11-29",
+        "cash": 0.0,
+        "transfer": 350000.0,
+        "total": 350000.0,
+        "pembayaran": "Lunas",
+        "admin": "INDAH",
+        "fotografer": "ADIF"
+      },
+      {
+        "id": "or_321",
+        "tanggal": "2026-11-29",
+        "client": "Regina Triwayan",
+        "paket": "Large Group",
+        "tanggalFoto": "2026-12-06",
+        "cash": 0.0,
+        "transfer": 100000.0,
+        "total": 100000.0,
+        "pembayaran": "DP",
+        "admin": "INDAH",
+        "fotografer": ""
       }
     ],
     "shifts": [
@@ -230515,10 +230721,10 @@
       {
         "id": "ld_29",
         "tanggal": "2026-11-29",
-        "leads": 0.0,
-        "dp": 4.0,
-        "sesiFoto": 5.0,
-        "transaksi": 9.0
+        "leads": 20.0,
+        "dp": 5.0,
+        "sesiFoto": 10.0,
+        "transaksi": 15.0
       },
       {
         "id": "ld_30",

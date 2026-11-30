@@ -44140,14 +44140,14 @@
     },
     "2026": {
       "year": "2026",
-      "omzet": 899883450,
+      "omzet": 900383450,
       "cash": 289651000,
-      "transfer": 610232450,
-      "cogs": 152911500,
-      "opex": 206328750,
-      "outcome": 359240250,
-      "nettProfit": 540643200,
-      "margin": 60.08,
+      "transfer": 610732450,
+      "cogs": 154355000,
+      "opex": 206617750,
+      "outcome": 360972750,
+      "nettProfit": 539410700,
+      "margin": 59.91,
       "months": [
         {
           "month": 1,
@@ -51377,14 +51377,14 @@
         {
           "month": 11,
           "name": "November",
-          "omzet": 66100000,
+          "omzet": 66600000,
           "cash": 15380000,
-          "transfer": 50720000,
-          "cogs": 6264500,
-          "opex": 11579420,
-          "outcome": 17843920,
-          "nettProfit": 48256080,
-          "margin": 73.0,
+          "transfer": 51220000,
+          "cogs": 7708000,
+          "opex": 11868420,
+          "outcome": 19576420,
+          "nettProfit": 47023580,
+          "margin": 70.61,
           "ads": 2000000,
           "rekapItems": [],
           "pembagian": {
@@ -51596,6 +51596,13 @@
               "cash": 0,
               "transfer": 3200000,
               "total": 3200000
+            },
+            {
+              "tgl": "2026-11-30",
+              "day": 30,
+              "cash": 0,
+              "transfer": 500000,
+              "total": 500000
             }
           ],
           "expenses": [
@@ -51830,6 +51837,46 @@
               "jenis": "OPEX",
               "kategori": "Listrik & Air",
               "nilai": 503000
+            },
+            {
+              "tgl": "2026-11-21",
+              "day": 21,
+              "desc": "Atk & Amplop C",
+              "jenis": "OPEX",
+              "kategori": "Office & Cleaning Supplies",
+              "nilai": 128000
+            },
+            {
+              "tgl": "2026-11-22",
+              "day": 22,
+              "desc": "Galon",
+              "jenis": "OPEX",
+              "kategori": "Office & Cleaning Supplies",
+              "nilai": 16000
+            },
+            {
+              "tgl": "2026-11-23",
+              "day": 23,
+              "desc": "Batrei Np 50",
+              "jenis": "COGS",
+              "kategori": "Properti / Consumable Sesi",
+              "nilai": 20000
+            },
+            {
+              "tgl": "2026-11-24",
+              "day": 24,
+              "desc": "Cetakan",
+              "jenis": "COGS",
+              "kategori": "Cetak Foto & Photo Paper",
+              "nilai": 1423500
+            },
+            {
+              "tgl": "2026-11-24",
+              "day": 24,
+              "desc": "Serv Ac",
+              "jenis": "OPEX",
+              "kategori": "Maintenance Studio & Equipment",
+              "nilai": 145000
             }
           ],
           "sheetName": null
