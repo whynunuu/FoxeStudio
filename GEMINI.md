@@ -83,7 +83,7 @@ Jika USER mengirimkan instruksi **"ayo kerja"** (atau variasi serupa seperti "up
 - Topbar dilengkapi tombol **`🔄 Update`** yang bekerja dalam dua mode:
   1. **Fast Refresh**: Memeriksa `foxe_full_state.json` terbaru di GitHub repository tanpa membebani kuota API.
   2. **Cloud Sync**: Memanggil GitHub API `workflow_dispatch` untuk memicu `.github/workflows/daily_sync.yml`. Sinkronisasi langsung berjalan di server cloud GitHub Actions tanpa perlu perangkat/laptop owner menyala.
-- **Jadwal Cron Otomatis Cloud**: Workflow berjalan otomatis sebelum buka studio pukul **08:30 WIB** (`30 1 * * *` UTC) dan selama jam operasional studio pada pukul **12:00, 15:00, 18:00, dan 21:00 WIB** (`0 5,8,11,14 * * *` UTC). Dilengkapi silent background auto-polling setiap 60 detik di web client dan state sync 15 menit di Railway 24/7.
+- **Jadwal Cron Otomatis Cloud**: Workflow berjalan otomatis 3× sehari pada pukul **08:00, 15:30, dan 21:30 WIB** (`'0 1 * * *'`, `'30 8 * * *'`, `'30 14 * * *'` UTC). Dilengkapi silent background auto-polling setiap 60 detik di web client dan state sync 15 menit di Railway 24/7.
 - **Jadwal Follow-Up Reminder Leads**: Workflow `.github/workflows/leads_reminder.yml` dan Railway scheduler berjalan pada pukul **10:00, 14:00, dan 20:00 WIB** (`0 3,7,13 * * *` UTC) mengirimkan rekap calon klien Hot & Warm secara mandiri ke WhatsApp Admin dan Telegram (@NunuFxBot).
 
 
@@ -152,7 +152,7 @@ Jika USER mengirimkan instruksi **"ayo kerja"** (atau variasi serupa seperti "up
 ### 12. Foxe Sentry — Flow Security, Zero-Guesswork & Nightly Audit Protocol:
 - **Tugas & Tanggung Jawab Utama**:
   - Menjaga seluruh flow operasional (Google Drive, Multi-Parser, Reconcile Kasir, Business Rules, dan Web Deployment) berjalan 100% bebas error.
-  - Berjalan otomatis via GitHub Actions (`.github/workflows/nightly_sentry.yml`) pada jadwal pre-opening sebelum buka studio **08:30 WIB** (`30 1 * * *` UTC), closing malam **21:30 WIB** (`30 14 * * *` UTC), dan dry-run tengah malam **00:00 WIB** (`0 17 * * *` UTC).
+  - Berjalan otomatis via GitHub Actions (`.github/workflows/nightly_sentry.yml`) pada jadwal pre-opening sebelum buka studio **08:30 WIB** (`30 1 * * *` UTC), closing malam **21:45 WIB** (`45 14 * * *` UTC — staggered setelah sync 21:30 WIB), dan dry-run tengah malam **00:00 WIB** (`0 17 * * *` UTC).
 - **Kebijakan Mutlak "Zero Guesswork & Eskalasi Human-in-the-Loop"**:
   - Jika terjadi error teknis (file corrupt, sheet hilang, JSON rusak, web down), **ATAU jika agen mengalami keraguan / anomali logika kasir yang ambigu ("bingung")** seperti:
     * Selisih angka kasir tak bertuan (Kas + Transfer ≠ Omzet),
