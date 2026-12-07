@@ -44140,14 +44140,14 @@
     },
     "2026": {
       "year": "2026",
-      "omzet": 920953450,
+      "omzet": 922503450,
       "cash": 291401000,
-      "transfer": 629552450,
-      "cogs": 159578500,
-      "opex": 211307745,
-      "outcome": 370886245,
-      "nettProfit": 550067205,
-      "margin": 59.73,
+      "transfer": 631102450,
+      "cogs": 160968000,
+      "opex": 211818745,
+      "outcome": 372786745,
+      "nettProfit": 549716705,
+      "margin": 59.59,
       "months": [
         {
           "month": 1,
@@ -52020,14 +52020,14 @@
         {
           "month": 12,
           "name": "Desember",
-          "omzet": 19695000,
+          "omzet": 21245000,
           "cash": 1750000,
-          "transfer": 17945000,
-          "cogs": 0,
-          "opex": 2130000,
-          "outcome": 2130000,
-          "nettProfit": 17565000,
-          "margin": 89.19,
+          "transfer": 19495000,
+          "cogs": 1389500,
+          "opex": 2641000,
+          "outcome": 4030500,
+          "nettProfit": 17214500,
+          "margin": 81.03,
           "ads": 500000,
           "rekapItems": [],
           "pembagian": {
@@ -52078,6 +52078,13 @@
               "cash": 250000,
               "transfer": 5270000,
               "total": 5520000
+            },
+            {
+              "tgl": "2026-12-07",
+              "day": 7,
+              "cash": 0,
+              "transfer": 1550000,
+              "total": 1550000
             }
           ],
           "expenses": [
@@ -52120,6 +52127,30 @@
               "jenis": "OPEX",
               "kategori": "Internet & Telekomunikasi",
               "nilai": 100000
+            },
+            {
+              "tgl": "2026-12-02",
+              "day": 2,
+              "desc": "Galon",
+              "jenis": "OPEX",
+              "kategori": "Office & Cleaning Supplies",
+              "nilai": 8000
+            },
+            {
+              "tgl": "2026-12-03",
+              "day": 3,
+              "desc": "Listrik",
+              "jenis": "OPEX",
+              "kategori": "Listrik & Air",
+              "nilai": 503000
+            },
+            {
+              "tgl": "2026-12-04",
+              "day": 4,
+              "desc": "Cetakan",
+              "jenis": "COGS",
+              "kategori": "Cetak Foto & Photo Paper",
+              "nilai": 1389500
             }
           ],
           "sheetName": null
