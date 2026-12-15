@@ -91412,10 +91412,16 @@
   ],
   "sync": [
     {
-      "id": "sy_20261215-1013",
-      "mulai": "2026-12-15T10:13:34.980616+00:00",
+      "id": "sy_20261215-1135",
+      "mulai": "2026-12-15T11:35:35.973537+00:00",
       "status": "berjalan",
       "ringkas": "Sinkronisasi Smart Lifecycle sedang berlangsung..."
+    },
+    {
+      "id": "sy_20261215-1013",
+      "mulai": "2026-12-15T10:13:34.980616+00:00",
+      "status": "sukses",
+      "ringkas": "Smart Sync OK [2026-12]: 254 order aktif (cutoff 2026-12-15), 159 pipeline Des, 3 bulan frozen dari cache (3 file live diunduh)."
     },
     {
       "id": "sy_20261215-1009",
@@ -93025,7 +93031,7 @@
     "file1_des_id": "1H2KsFGwYojpSuxaw3zzxZ6UZKhMAemdo",
     "file2_des_id": "1ce_o0xCIMfMl4V0tP2R3eQO93fIPR5uOH14RVX4JbgE",
     "wisuda_15des_id": "1dhwxpLiBdJxknLkSUE-RjNTAX-n8gB_P",
-    "last_sync": "2026-12-15T10:09:53.964914+00:00"
+    "last_sync": "2026-12-15T10:13:35.287209+00:00"
   },
   "neracaDetail": [
     {
@@ -184121,12 +184127,12 @@
         "noHp": "dp 100",
         "manual": false,
         "kategori": "Wisuda UNSOED",
-        "color": "HIJAU",
-        "statusColor": "hijau",
-        "statusSesi": "confirmed",
-        "statusLabel": "Terjadwal",
-        "statusBadge": "prog",
-        "isDone": false,
+        "color": "BIRU",
+        "statusColor": "biru",
+        "statusSesi": "done",
+        "statusLabel": "Selesai / Hadir",
+        "statusBadge": "crit",
+        "isDone": true,
         "isReschedule": false
       },
       {
@@ -291283,8 +291289,8 @@
       "totalBookings": 159,
       "potentialOmzet": 69575000.0,
       "totalDp": 15220000.0,
-      "estimateCashIn": 12875000.0,
-      "remainingCashIn": 12875000.0,
+      "estimateCashIn": 12800000.0,
+      "remainingCashIn": 12800000.0,
       "totalPipelineCashIn": 54355000.0,
       "breakdown": {
         "reguler": {
@@ -291300,16 +291306,16 @@
       },
       "statusBreakdown": {
         "done": {
-          "sesi": 123,
-          "nilai": 52150000.0,
-          "dp": 12070000.0,
-          "cashIn": 40080000.0
+          "sesi": 124,
+          "nilai": 52325000.0,
+          "dp": 12170000.0,
+          "cashIn": 40155000.0
         },
         "confirmed": {
-          "sesi": 32,
-          "nilai": 15725000.0,
-          "dp": 2950000.0,
-          "cashIn": 12875000.0
+          "sesi": 31,
+          "nilai": 15550000.0,
+          "dp": 2850000.0,
+          "cashIn": 12800000.0
         },
         "reschedule": {
           "sesi": 4,
@@ -294534,12 +294540,12 @@
           "noHp": "dp 100",
           "manual": false,
           "kategori": "Wisuda UNSOED",
-          "color": "HIJAU",
-          "statusColor": "hijau",
-          "statusSesi": "confirmed",
-          "statusLabel": "Terjadwal",
-          "statusBadge": "prog",
-          "isDone": false,
+          "color": "BIRU",
+          "statusColor": "biru",
+          "statusSesi": "done",
+          "statusLabel": "Selesai / Hadir",
+          "statusBadge": "crit",
+          "isDone": true,
           "isReschedule": false
         },
         {
@@ -303637,8 +303643,8 @@
     "totalBookings": 159,
     "potentialOmzet": 69575000.0,
     "totalDp": 15220000.0,
-    "estimateCashIn": 12875000.0,
-    "remainingCashIn": 12875000.0,
+    "estimateCashIn": 12800000.0,
+    "remainingCashIn": 12800000.0,
     "totalPipelineCashIn": 54355000.0,
     "breakdown": {
       "reguler": {
@@ -303654,16 +303660,16 @@
     },
     "statusBreakdown": {
       "done": {
-        "sesi": 123,
-        "nilai": 52150000.0,
-        "dp": 12070000.0,
-        "cashIn": 40080000.0
+        "sesi": 124,
+        "nilai": 52325000.0,
+        "dp": 12170000.0,
+        "cashIn": 40155000.0
       },
       "confirmed": {
-        "sesi": 32,
-        "nilai": 15725000.0,
-        "dp": 2950000.0,
-        "cashIn": 12875000.0
+        "sesi": 31,
+        "nilai": 15550000.0,
+        "dp": 2850000.0,
+        "cashIn": 12800000.0
       },
       "reschedule": {
         "sesi": 4,
@@ -306888,12 +306894,12 @@
         "noHp": "dp 100",
         "manual": false,
         "kategori": "Wisuda UNSOED",
-        "color": "HIJAU",
-        "statusColor": "hijau",
-        "statusSesi": "confirmed",
-        "statusLabel": "Terjadwal",
-        "statusBadge": "prog",
-        "isDone": false,
+        "color": "BIRU",
+        "statusColor": "biru",
+        "statusSesi": "done",
+        "statusLabel": "Selesai / Hadir",
+        "statusBadge": "crit",
+        "isDone": true,
         "isReschedule": false
       },
       {
@@ -307691,6 +307697,6 @@
       "2026-11"
     ],
     "graceWindowDays": 7,
-    "evaluatedAtWib": "2026-12-15T17:09:53.964914+07:00"
+    "evaluatedAtWib": "2026-12-15T17:13:35.287209+07:00"
   }
 }
