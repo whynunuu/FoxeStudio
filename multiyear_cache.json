@@ -44140,14 +44140,14 @@
     },
     "2026": {
       "year": "2026",
-      "omzet": 957358450,
+      "omzet": 958333450,
       "cash": 297696000,
-      "transfer": 659662450,
-      "cogs": 160968000,
-      "opex": 211818745,
-      "outcome": 372786745,
-      "nettProfit": 584571705,
-      "margin": 61.06,
+      "transfer": 660637450,
+      "cogs": 162868000,
+      "opex": 217908745,
+      "outcome": 380776745,
+      "nettProfit": 577556705,
+      "margin": 60.27,
       "months": [
         {
           "month": 1,
@@ -52020,15 +52020,15 @@
         {
           "month": 12,
           "name": "Desember",
-          "omzet": 56100000,
+          "omzet": 57075000,
           "cash": 8045000,
-          "transfer": 48055000,
-          "cogs": 1389500,
-          "opex": 2641000,
-          "outcome": 4030500,
-          "nettProfit": 52069500,
-          "margin": 92.82,
-          "ads": 500000,
+          "transfer": 49030000,
+          "cogs": 3289500,
+          "opex": 8731000,
+          "outcome": 12020500,
+          "nettProfit": 45054500,
+          "margin": 78.94,
+          "ads": 2000000,
           "rekapItems": [],
           "pembagian": {
             "investor": 0,
@@ -52139,8 +52139,8 @@
               "tgl": "2026-12-15",
               "day": 15,
               "cash": 1510000,
-              "transfer": 5415000,
-              "total": 6925000
+              "transfer": 6390000,
+              "total": 7900000
             }
           ],
           "expenses": [
@@ -52207,6 +52207,142 @@
               "jenis": "COGS",
               "kategori": "Cetak Foto & Photo Paper",
               "nilai": 1389500
+            },
+            {
+              "tgl": "2026-12-04",
+              "day": 4,
+              "desc": "Ads",
+              "jenis": "OPEX",
+              "kategori": "Marketing / Ads / KOL",
+              "nilai": 500000
+            },
+            {
+              "tgl": "2026-12-05",
+              "day": 5,
+              "desc": "Adobe",
+              "jenis": "OPEX",
+              "kategori": "Software / Subscription",
+              "nilai": 618500
+            },
+            {
+              "tgl": "2026-12-06",
+              "day": 6,
+              "desc": "Listrik",
+              "jenis": "OPEX",
+              "kategori": "Listrik & Air",
+              "nilai": 503000
+            },
+            {
+              "tgl": "2026-12-06",
+              "day": 6,
+              "desc": "Gosend",
+              "jenis": "OPEX",
+              "kategori": "Pengiriman & Logistik",
+              "nilai": 15000
+            },
+            {
+              "tgl": "2026-12-06",
+              "day": 6,
+              "desc": "Plastik",
+              "jenis": "OPEX",
+              "kategori": "OPEX Lainnya",
+              "nilai": 41000
+            },
+            {
+              "tgl": "2026-12-08",
+              "day": 8,
+              "desc": "Ac Servis",
+              "jenis": "OPEX",
+              "kategori": "Maintenance Studio & Equipment",
+              "nilai": 140000
+            },
+            {
+              "tgl": "2026-12-08",
+              "day": 8,
+              "desc": "Ads",
+              "jenis": "OPEX",
+              "kategori": "Marketing / Ads / KOL",
+              "nilai": 500000
+            },
+            {
+              "tgl": "2026-12-09",
+              "day": 9,
+              "desc": "Adobe",
+              "jenis": "OPEX",
+              "kategori": "Software / Subscription",
+              "nilai": 315500
+            },
+            {
+              "tgl": "2026-12-09",
+              "day": 9,
+              "desc": "Frame",
+              "jenis": "COGS",
+              "kategori": "Frame / Album / Packaging",
+              "nilai": 950000
+            },
+            {
+              "tgl": "2026-12-10",
+              "day": 10,
+              "desc": "Sofa Kulit",
+              "jenis": "OPEX",
+              "kategori": "OPEX Lainnya",
+              "nilai": 850000
+            },
+            {
+              "tgl": "2026-12-11",
+              "day": 11,
+              "desc": "Frame",
+              "jenis": "COGS",
+              "kategori": "Frame / Album / Packaging",
+              "nilai": 950000
+            },
+            {
+              "tgl": "2026-12-12",
+              "day": 12,
+              "desc": "Ac Servis",
+              "jenis": "OPEX",
+              "kategori": "Maintenance Studio & Equipment",
+              "nilai": 375000
+            },
+            {
+              "tgl": "2026-12-12",
+              "day": 12,
+              "desc": "Ac Servis",
+              "jenis": "OPEX",
+              "kategori": "Maintenance Studio & Equipment",
+              "nilai": 325000
+            },
+            {
+              "tgl": "2026-12-12",
+              "day": 12,
+              "desc": "Listrik",
+              "jenis": "OPEX",
+              "kategori": "Listrik & Air",
+              "nilai": 750000
+            },
+            {
+              "tgl": "2026-12-13",
+              "day": 13,
+              "desc": "Ads",
+              "jenis": "OPEX",
+              "kategori": "Marketing / Ads / KOL",
+              "nilai": 500000
+            },
+            {
+              "tgl": "2026-12-13",
+              "day": 13,
+              "desc": "Listrik",
+              "jenis": "OPEX",
+              "kategori": "Listrik & Air",
+              "nilai": 503000
+            },
+            {
+              "tgl": "2026-12-13",
+              "day": 13,
+              "desc": "Cat Limbo",
+              "jenis": "OPEX",
+              "kategori": "Maintenance Studio & Equipment",
+              "nilai": 154000
             }
           ],
           "sheetName": null

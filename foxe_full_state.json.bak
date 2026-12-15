@@ -63643,6 +63643,32 @@
       "pembayaran": "Lunas",
       "admin": "AMEL",
       "fotografer": "SAKA"
+    },
+    {
+      "id": "or_255",
+      "tanggal": "2026-12-15",
+      "client": "Radian Dwi",
+      "paket": "Graduation",
+      "tanggalFoto": "2026-12-15",
+      "cash": 0.0,
+      "transfer": 350000.0,
+      "total": 350000.0,
+      "pembayaran": "Lunas",
+      "admin": "AMEL",
+      "fotografer": "ADIF"
+    },
+    {
+      "id": "or_256",
+      "tanggal": "2026-12-15",
+      "client": "Anis",
+      "paket": "Large Group",
+      "tanggalFoto": "2026-12-15",
+      "cash": 0.0,
+      "transfer": 75000.0,
+      "total": 75000.0,
+      "pembayaran": "Lunas",
+      "admin": "AMEL",
+      "fotografer": "ADIF"
     }
   ],
   "shifts": [
@@ -78736,8 +78762,8 @@
       "tanggal": "2026-12-15",
       "leads": 0.0,
       "dp": 7.0,
-      "sesiFoto": 21.0,
-      "transaksi": 28.0
+      "sesiFoto": 23.0,
+      "transaksi": 30.0
     }
   ],
   "kpi": [
@@ -91063,7 +91089,7 @@
       {
         "tahun": 2026,
         "no": 12,
-        "omzet": 55675000.0
+        "omzet": 56100000.0
       }
     ]
   },
@@ -91412,10 +91438,16 @@
   ],
   "sync": [
     {
-      "id": "sy_20261215-1135",
-      "mulai": "2026-12-15T11:35:35.973537+00:00",
+      "id": "sy_20261215-2008",
+      "mulai": "2026-12-15T20:08:39.306050+00:00",
       "status": "berjalan",
       "ringkas": "Sinkronisasi Smart Lifecycle sedang berlangsung..."
+    },
+    {
+      "id": "sy_20261215-1135",
+      "mulai": "2026-12-15T11:35:35.973537+00:00",
+      "status": "sukses",
+      "ringkas": "Smart Sync OK [2026-12]: 256 order aktif (cutoff 2026-12-15), 159 pipeline Des, 3 bulan frozen dari cache (3 file live diunduh)."
     },
     {
       "id": "sy_20261215-1013",
@@ -93031,7 +93063,7 @@
     "file1_des_id": "1H2KsFGwYojpSuxaw3zzxZ6UZKhMAemdo",
     "file2_des_id": "1ce_o0xCIMfMl4V0tP2R3eQO93fIPR5uOH14RVX4JbgE",
     "wisuda_15des_id": "1dhwxpLiBdJxknLkSUE-RjNTAX-n8gB_P",
-    "last_sync": "2026-12-15T10:13:35.287209+00:00"
+    "last_sync": "2026-12-15T11:35:36.287514+00:00"
   },
   "neracaDetail": [
     {
@@ -229092,14 +229124,14 @@
       },
       "2026": {
         "year": "2026",
-        "omzet": 956933450,
+        "omzet": 957358450,
         "cash": 297696000,
-        "transfer": 659237450,
+        "transfer": 659662450,
         "cogs": 160968000,
         "opex": 211818745,
         "outcome": 372786745,
-        "nettProfit": 584146705,
-        "margin": 61.04,
+        "nettProfit": 584571705,
+        "margin": 61.06,
         "months": [
           {
             "month": 1,
@@ -236972,14 +237004,14 @@
           {
             "month": 12,
             "name": "Desember",
-            "omzet": 55675000,
+            "omzet": 56100000,
             "cash": 8045000,
-            "transfer": 47630000,
+            "transfer": 48055000,
             "cogs": 1389500,
             "opex": 2641000,
             "outcome": 4030500,
-            "nettProfit": 51644500,
-            "margin": 92.76,
+            "nettProfit": 52069500,
+            "margin": 92.82,
             "ads": 500000,
             "rekapItems": [],
             "pembagian": {
@@ -237091,8 +237123,8 @@
                 "tgl": "2026-12-15",
                 "day": 15,
                 "cash": 1510000,
-                "transfer": 4990000,
-                "total": 6500000
+                "transfer": 5415000,
+                "total": 6925000
               }
             ],
             "expenses": [
@@ -270657,6 +270689,32 @@
           "pembayaran": "Lunas",
           "admin": "AMEL",
           "fotografer": "SAKA"
+        },
+        {
+          "id": "or_255",
+          "tanggal": "2026-12-15",
+          "client": "Radian Dwi",
+          "paket": "Graduation",
+          "tanggalFoto": "2026-12-15",
+          "cash": 0.0,
+          "transfer": 350000.0,
+          "total": 350000.0,
+          "pembayaran": "Lunas",
+          "admin": "AMEL",
+          "fotografer": "ADIF"
+        },
+        {
+          "id": "or_256",
+          "tanggal": "2026-12-15",
+          "client": "Anis",
+          "paket": "Large Group",
+          "tanggalFoto": "2026-12-15",
+          "cash": 0.0,
+          "transfer": 75000.0,
+          "total": 75000.0,
+          "pembayaran": "Lunas",
+          "admin": "AMEL",
+          "fotografer": "ADIF"
         }
       ],
       "shifts": [
@@ -271302,8 +271360,8 @@
           "tanggal": "2026-12-15",
           "leads": 0.0,
           "dp": 7.0,
-          "sesiFoto": 21.0,
-          "transaksi": 28.0
+          "sesiFoto": 23.0,
+          "transaksi": 30.0
         },
         {
           "id": "ld_16",
@@ -302646,6 +302704,32 @@
         "pembayaran": "Lunas",
         "admin": "AMEL",
         "fotografer": "SAKA"
+      },
+      {
+        "id": "or_255",
+        "tanggal": "2026-12-15",
+        "client": "Radian Dwi",
+        "paket": "Graduation",
+        "tanggalFoto": "2026-12-15",
+        "cash": 0.0,
+        "transfer": 350000.0,
+        "total": 350000.0,
+        "pembayaran": "Lunas",
+        "admin": "AMEL",
+        "fotografer": "ADIF"
+      },
+      {
+        "id": "or_256",
+        "tanggal": "2026-12-15",
+        "client": "Anis",
+        "paket": "Large Group",
+        "tanggalFoto": "2026-12-15",
+        "cash": 0.0,
+        "transfer": 75000.0,
+        "total": 75000.0,
+        "pembayaran": "Lunas",
+        "admin": "AMEL",
+        "fotografer": "ADIF"
       }
     ],
     "shifts": [
@@ -303291,8 +303375,8 @@
         "tanggal": "2026-12-15",
         "leads": 0.0,
         "dp": 7.0,
-        "sesiFoto": 21.0,
-        "transaksi": 28.0
+        "sesiFoto": 23.0,
+        "transaksi": 30.0
       },
       {
         "id": "ld_16",
@@ -307697,6 +307781,6 @@
       "2026-11"
     ],
     "graceWindowDays": 7,
-    "evaluatedAtWib": "2026-12-15T17:13:35.287209+07:00"
+    "evaluatedAtWib": "2026-12-15T18:35:36.287514+07:00"
   }
 }
