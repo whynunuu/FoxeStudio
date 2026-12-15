@@ -44140,14 +44140,14 @@
     },
     "2026": {
       "year": "2026",
-      "omzet": 950433450,
+      "omzet": 950833450,
       "cash": 296186000,
-      "transfer": 654247450,
+      "transfer": 654647450,
       "cogs": 160968000,
       "opex": 211818745,
       "outcome": 372786745,
-      "nettProfit": 577646705,
-      "margin": 60.78,
+      "nettProfit": 578046705,
+      "margin": 60.79,
       "months": [
         {
           "month": 1,
@@ -52020,14 +52020,14 @@
         {
           "month": 12,
           "name": "Desember",
-          "omzet": 49175000,
+          "omzet": 49575000,
           "cash": 6535000,
-          "transfer": 42640000,
+          "transfer": 43040000,
           "cogs": 1389500,
           "opex": 2641000,
           "outcome": 4030500,
-          "nettProfit": 45144500,
-          "margin": 91.8,
+          "nettProfit": 45544500,
+          "margin": 91.87,
           "ads": 500000,
           "rekapItems": [],
           "pembagian": {
@@ -52134,6 +52134,13 @@
               "cash": 450000,
               "transfer": 3050000,
               "total": 3500000
+            },
+            {
+              "tgl": "2026-12-15",
+              "day": 15,
+              "cash": 0,
+              "transfer": 400000,
+              "total": 400000
             }
           ],
           "expenses": [
