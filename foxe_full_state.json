@@ -63916,6 +63916,58 @@
       "pembayaran": "Lunas",
       "admin": "INDAH",
       "fotografer": "ADIF"
+    },
+    {
+      "id": "or_276",
+      "tanggal": "2026-12-16",
+      "client": "Riri",
+      "paket": "Large Group",
+      "tanggalFoto": "2026-12-18",
+      "cash": 0.0,
+      "transfer": 100000.0,
+      "total": 100000.0,
+      "pembayaran": "DP",
+      "admin": "INDAH",
+      "fotografer": ""
+    },
+    {
+      "id": "or_277",
+      "tanggal": "2026-12-16",
+      "client": "Zahra",
+      "paket": "Large Group",
+      "tanggalFoto": "2026-12-18",
+      "cash": 0.0,
+      "transfer": 100000.0,
+      "total": 100000.0,
+      "pembayaran": "DP",
+      "admin": "INDAH",
+      "fotografer": ""
+    },
+    {
+      "id": "or_278",
+      "tanggal": "2026-12-16",
+      "client": "Naila Alifatul",
+      "paket": "Large Group",
+      "tanggalFoto": "2026-12-16",
+      "cash": 0.0,
+      "transfer": 1850000.0,
+      "total": 1850000.0,
+      "pembayaran": "Lunas",
+      "admin": "INDAH",
+      "fotografer": "ADIF"
+    },
+    {
+      "id": "or_279",
+      "tanggal": "2026-12-16",
+      "client": "Nares",
+      "paket": "Single",
+      "tanggalFoto": "2026-12-17",
+      "cash": 0.0,
+      "transfer": 100000.0,
+      "total": 100000.0,
+      "pembayaran": "Lunas",
+      "admin": "INDAH",
+      "fotografer": ""
     }
   ],
   "shifts": [
@@ -79210,10 +79262,10 @@
     {
       "id": "ld_16",
       "tanggal": "2026-12-16",
-      "leads": 0.0,
-      "dp": 4.0,
-      "sesiFoto": 9.0,
-      "transaksi": 13.0
+      "leads": 38.0,
+      "dp": 6.0,
+      "sesiFoto": 11.0,
+      "transaksi": 17.0
     }
   ],
   "kpi": [
@@ -91539,7 +91591,7 @@
       {
         "tahun": 2026,
         "no": 12,
-        "omzet": 60275000.0
+        "omzet": 62425000.0
       }
     ]
   },
@@ -91887,6 +91939,12 @@
     }
   ],
   "sync": [
+    {
+      "id": "sy_20261216-1903",
+      "mulai": "2026-12-16T19:03:16.177224+00:00",
+      "status": "sukses",
+      "ringkas": "Smart Sync OK [2026-12]: 279 order aktif (cutoff 2026-12-16), 168 pipeline Des, 3 bulan frozen dari cache (3 file live diunduh)."
+    },
     {
       "id": "sy_20261216-1211",
       "mulai": "2026-12-16T12:11:39.054185+00:00",
@@ -93531,7 +93589,7 @@
     "file1_des_id": "1H2KsFGwYojpSuxaw3zzxZ6UZKhMAemdo",
     "file2_des_id": "1ce_o0xCIMfMl4V0tP2R3eQO93fIPR5uOH14RVX4JbgE",
     "wisuda_15des_id": "1dhwxpLiBdJxknLkSUE-RjNTAX-n8gB_P",
-    "last_sync": "2026-12-16T12:11:39.365311+00:00"
+    "last_sync": "2026-12-16T19:03:16.498939+00:00"
   },
   "neracaDetail": [
     {
@@ -185371,7 +185429,7 @@
         "jmlOrang": 1,
         "harga": 100000.0,
         "admin": "IN",
-        "noHp": "",
+        "noHp": "lunas",
         "manual": false,
         "color": "HIJAU",
         "statusColor": "hijau",
@@ -185380,8 +185438,8 @@
         "statusBadge": "prog",
         "isDone": false,
         "isReschedule": false,
-        "dp": 0.0,
-        "sisaPelunasan": 100000.0,
+        "dp": 100000.0,
+        "sisaPelunasan": 0.0,
         "kategori": "Studio Reguler"
       },
       {
@@ -185612,6 +185670,31 @@
       {
         "id": "sc_bk_125",
         "tgl": "2026-12-18",
+        "waktu": "13:00",
+        "studio": "Studio 1",
+        "studioNama": "Studio 1",
+        "nama": "Riri",
+        "paket": "Large Group",
+        "paketRaw": "LG 7",
+        "jmlOrang": 7,
+        "harga": 175000.0,
+        "admin": "IN",
+        "noHp": "dp 100",
+        "manual": false,
+        "color": "HIJAU",
+        "statusColor": "hijau",
+        "statusSesi": "confirmed",
+        "statusLabel": "Terjadwal",
+        "statusBadge": "prog",
+        "isDone": false,
+        "isReschedule": false,
+        "dp": 100000.0,
+        "sisaPelunasan": 75000.0,
+        "kategori": "Studio Reguler"
+      },
+      {
+        "id": "sc_bk_126",
+        "tgl": "2026-12-18",
         "waktu": "13:40",
         "studio": "Studio 1",
         "studioNama": "Studio 1",
@@ -185635,7 +185718,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_126",
+        "id": "sc_bk_127",
         "tgl": "2026-12-18",
         "waktu": "14:20",
         "studio": "Studio 1",
@@ -185660,7 +185743,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_127",
+        "id": "sc_bk_128",
         "tgl": "2026-12-18",
         "waktu": "15:00",
         "studio": "Studio 1",
@@ -185685,7 +185768,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_128",
+        "id": "sc_bk_129",
         "tgl": "2026-12-18",
         "waktu": "16:00",
         "studio": "Studio 1",
@@ -185710,7 +185793,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_129",
+        "id": "sc_bk_130",
         "tgl": "2026-12-18",
         "waktu": "17:00",
         "studio": "Studio 1",
@@ -185735,7 +185818,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_130",
+        "id": "sc_bk_131",
         "tgl": "2026-12-18",
         "waktu": "18:00",
         "studio": "Studio 1",
@@ -185760,7 +185843,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_131",
+        "id": "sc_bk_132",
         "tgl": "2026-12-18",
         "waktu": "19:20",
         "studio": "Studio 1",
@@ -185785,7 +185868,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_132",
+        "id": "sc_bk_133",
         "tgl": "2026-12-19",
         "waktu": "09:30",
         "studio": "Studio 1",
@@ -185810,7 +185893,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_133",
+        "id": "sc_bk_134",
         "tgl": "2026-12-19",
         "waktu": "11:00",
         "studio": "Studio 1",
@@ -185835,7 +185918,32 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_134",
+        "id": "sc_bk_135",
+        "tgl": "2026-12-19",
+        "waktu": "12:30",
+        "studio": "Studio 1",
+        "studioNama": "Studio 1",
+        "nama": "Zahra",
+        "paket": "Large Group",
+        "paketRaw": "LG 12",
+        "jmlOrang": 12,
+        "harga": 300000.0,
+        "admin": "IN",
+        "noHp": "dp 100 limbo",
+        "manual": false,
+        "color": "HIJAU",
+        "statusColor": "hijau",
+        "statusSesi": "confirmed",
+        "statusLabel": "Terjadwal",
+        "statusBadge": "prog",
+        "isDone": false,
+        "isReschedule": false,
+        "dp": 100000.0,
+        "sisaPelunasan": 200000.0,
+        "kategori": "Studio Reguler"
+      },
+      {
+        "id": "sc_bk_136",
         "tgl": "2026-12-20",
         "waktu": "19:00",
         "studio": "Studio 1",
@@ -185860,7 +185968,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_135",
+        "id": "sc_bk_137",
         "tgl": "2026-12-22",
         "waktu": "10:00",
         "studio": "Studio 1",
@@ -185885,7 +185993,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_136",
+        "id": "sc_bk_138",
         "tgl": "2026-12-23",
         "waktu": "13:20",
         "studio": "Studio 1",
@@ -185910,7 +186018,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_137",
+        "id": "sc_bk_139",
         "tgl": "2026-12-24",
         "waktu": "15:00",
         "studio": "Studio 1",
@@ -185935,7 +186043,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_138",
+        "id": "sc_bk_140",
         "tgl": "2026-12-26",
         "waktu": "10:30",
         "studio": "Studio 1",
@@ -185960,7 +186068,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_139",
+        "id": "sc_bk_141",
         "tgl": "2026-12-30",
         "waktu": "11:00",
         "studio": "Studio 1",
@@ -230162,14 +230270,14 @@
       },
       "2026": {
         "year": "2026",
-        "omzet": 961533450,
+        "omzet": 963683450,
         "cash": 297996000,
-        "transfer": 663537450,
+        "transfer": 665687450,
         "cogs": 162868000,
         "opex": 217908745,
         "outcome": 380776745,
-        "nettProfit": 580756705,
-        "margin": 60.4,
+        "nettProfit": 582906705,
+        "margin": 60.49,
         "months": [
           {
             "month": 1,
@@ -238042,14 +238150,14 @@
           {
             "month": 12,
             "name": "Desember",
-            "omzet": 60275000,
+            "omzet": 62425000,
             "cash": 8345000,
-            "transfer": 51930000,
+            "transfer": 54080000,
             "cogs": 3289500,
             "opex": 8731000,
             "outcome": 12020500,
-            "nettProfit": 48254500,
-            "margin": 80.06,
+            "nettProfit": 50404500,
+            "margin": 80.74,
             "ads": 2000000,
             "rekapItems": [],
             "pembagian": {
@@ -238168,8 +238276,8 @@
                 "tgl": "2026-12-16",
                 "day": 16,
                 "cash": 300000,
-                "transfer": 2900000,
-                "total": 3200000
+                "transfer": 5050000,
+                "total": 5350000
               }
             ],
             "expenses": [
@@ -272143,6 +272251,58 @@
           "pembayaran": "Lunas",
           "admin": "INDAH",
           "fotografer": "ADIF"
+        },
+        {
+          "id": "or_276",
+          "tanggal": "2026-12-16",
+          "client": "Riri",
+          "paket": "Large Group",
+          "tanggalFoto": "2026-12-18",
+          "cash": 0.0,
+          "transfer": 100000.0,
+          "total": 100000.0,
+          "pembayaran": "DP",
+          "admin": "INDAH",
+          "fotografer": ""
+        },
+        {
+          "id": "or_277",
+          "tanggal": "2026-12-16",
+          "client": "Zahra",
+          "paket": "Large Group",
+          "tanggalFoto": "2026-12-18",
+          "cash": 0.0,
+          "transfer": 100000.0,
+          "total": 100000.0,
+          "pembayaran": "DP",
+          "admin": "INDAH",
+          "fotografer": ""
+        },
+        {
+          "id": "or_278",
+          "tanggal": "2026-12-16",
+          "client": "Naila Alifatul",
+          "paket": "Large Group",
+          "tanggalFoto": "2026-12-16",
+          "cash": 0.0,
+          "transfer": 1850000.0,
+          "total": 1850000.0,
+          "pembayaran": "Lunas",
+          "admin": "INDAH",
+          "fotografer": "ADIF"
+        },
+        {
+          "id": "or_279",
+          "tanggal": "2026-12-16",
+          "client": "Nares",
+          "paket": "Single",
+          "tanggalFoto": "2026-12-17",
+          "cash": 0.0,
+          "transfer": 100000.0,
+          "total": 100000.0,
+          "pembayaran": "Lunas",
+          "admin": "INDAH",
+          "fotografer": ""
         }
       ],
       "shifts": [
@@ -272836,10 +272996,10 @@
         {
           "id": "ld_16",
           "tanggal": "2026-12-16",
-          "leads": 0.0,
-          "dp": 4.0,
-          "sesiFoto": 9.0,
-          "transaksi": 13.0
+          "leads": 38.0,
+          "dp": 6.0,
+          "sesiFoto": 11.0,
+          "transaksi": 17.0
         },
         {
           "id": "ld_17",
@@ -292934,17 +293094,17 @@
     },
     "2026-12": {
       "bulan": "2026-12",
-      "totalBookings": 166,
-      "potentialOmzet": 72175000.0,
-      "totalDp": 16020000.0,
-      "estimateCashIn": 9400000.0,
-      "remainingCashIn": 9400000.0,
-      "totalPipelineCashIn": 56155000.0,
+      "totalBookings": 168,
+      "potentialOmzet": 72650000.0,
+      "totalDp": 16320000.0,
+      "estimateCashIn": 9575000.0,
+      "remainingCashIn": 9575000.0,
+      "totalPipelineCashIn": 56330000.0,
       "breakdown": {
         "reguler": {
-          "sesi": 139,
-          "nilai": 63000000.0,
-          "dp": 13270000.0
+          "sesi": 141,
+          "nilai": 63475000.0,
+          "dp": 13570000.0
         },
         "wisudaUnsoed15Des": {
           "sesi": 27,
@@ -292960,10 +293120,10 @@
           "cashIn": 45355000.0
         },
         "confirmed": {
-          "sesi": 26,
-          "nilai": 11700000.0,
-          "dp": 2400000.0,
-          "cashIn": 9400000.0
+          "sesi": 28,
+          "nilai": 12175000.0,
+          "dp": 2700000.0,
+          "cashIn": 9575000.0
         },
         "reschedule": {
           "sesi": 4,
@@ -296537,7 +296697,7 @@
           "jmlOrang": 1,
           "harga": 100000.0,
           "admin": "IN",
-          "noHp": "",
+          "noHp": "lunas",
           "manual": false,
           "color": "HIJAU",
           "statusColor": "hijau",
@@ -296546,8 +296706,8 @@
           "statusBadge": "prog",
           "isDone": false,
           "isReschedule": false,
-          "dp": 0.0,
-          "sisaPelunasan": 100000.0,
+          "dp": 100000.0,
+          "sisaPelunasan": 0.0,
           "kategori": "Studio Reguler"
         },
         {
@@ -296778,6 +296938,31 @@
         {
           "id": "sc_bk_125",
           "tgl": "2026-12-18",
+          "waktu": "13:00",
+          "studio": "Studio 1",
+          "studioNama": "Studio 1",
+          "nama": "Riri",
+          "paket": "Large Group",
+          "paketRaw": "LG 7",
+          "jmlOrang": 7,
+          "harga": 175000.0,
+          "admin": "IN",
+          "noHp": "dp 100",
+          "manual": false,
+          "color": "HIJAU",
+          "statusColor": "hijau",
+          "statusSesi": "confirmed",
+          "statusLabel": "Terjadwal",
+          "statusBadge": "prog",
+          "isDone": false,
+          "isReschedule": false,
+          "dp": 100000.0,
+          "sisaPelunasan": 75000.0,
+          "kategori": "Studio Reguler"
+        },
+        {
+          "id": "sc_bk_126",
+          "tgl": "2026-12-18",
           "waktu": "13:40",
           "studio": "Studio 1",
           "studioNama": "Studio 1",
@@ -296801,7 +296986,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_126",
+          "id": "sc_bk_127",
           "tgl": "2026-12-18",
           "waktu": "14:20",
           "studio": "Studio 1",
@@ -296826,7 +297011,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_127",
+          "id": "sc_bk_128",
           "tgl": "2026-12-18",
           "waktu": "15:00",
           "studio": "Studio 1",
@@ -296851,7 +297036,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_128",
+          "id": "sc_bk_129",
           "tgl": "2026-12-18",
           "waktu": "16:00",
           "studio": "Studio 1",
@@ -296876,7 +297061,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_129",
+          "id": "sc_bk_130",
           "tgl": "2026-12-18",
           "waktu": "17:00",
           "studio": "Studio 1",
@@ -296901,7 +297086,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_130",
+          "id": "sc_bk_131",
           "tgl": "2026-12-18",
           "waktu": "18:00",
           "studio": "Studio 1",
@@ -296926,7 +297111,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_131",
+          "id": "sc_bk_132",
           "tgl": "2026-12-18",
           "waktu": "19:20",
           "studio": "Studio 1",
@@ -296951,7 +297136,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_132",
+          "id": "sc_bk_133",
           "tgl": "2026-12-19",
           "waktu": "09:30",
           "studio": "Studio 1",
@@ -296976,7 +297161,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_133",
+          "id": "sc_bk_134",
           "tgl": "2026-12-19",
           "waktu": "11:00",
           "studio": "Studio 1",
@@ -297001,7 +297186,32 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_134",
+          "id": "sc_bk_135",
+          "tgl": "2026-12-19",
+          "waktu": "12:30",
+          "studio": "Studio 1",
+          "studioNama": "Studio 1",
+          "nama": "Zahra",
+          "paket": "Large Group",
+          "paketRaw": "LG 12",
+          "jmlOrang": 12,
+          "harga": 300000.0,
+          "admin": "IN",
+          "noHp": "dp 100 limbo",
+          "manual": false,
+          "color": "HIJAU",
+          "statusColor": "hijau",
+          "statusSesi": "confirmed",
+          "statusLabel": "Terjadwal",
+          "statusBadge": "prog",
+          "isDone": false,
+          "isReschedule": false,
+          "dp": 100000.0,
+          "sisaPelunasan": 200000.0,
+          "kategori": "Studio Reguler"
+        },
+        {
+          "id": "sc_bk_136",
           "tgl": "2026-12-20",
           "waktu": "19:00",
           "studio": "Studio 1",
@@ -297026,7 +297236,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_135",
+          "id": "sc_bk_137",
           "tgl": "2026-12-22",
           "waktu": "10:00",
           "studio": "Studio 1",
@@ -297051,7 +297261,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_136",
+          "id": "sc_bk_138",
           "tgl": "2026-12-23",
           "waktu": "13:20",
           "studio": "Studio 1",
@@ -297076,7 +297286,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_137",
+          "id": "sc_bk_139",
           "tgl": "2026-12-24",
           "waktu": "15:00",
           "studio": "Studio 1",
@@ -297101,7 +297311,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_138",
+          "id": "sc_bk_140",
           "tgl": "2026-12-26",
           "waktu": "10:30",
           "studio": "Studio 1",
@@ -297126,7 +297336,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_139",
+          "id": "sc_bk_141",
           "tgl": "2026-12-30",
           "waktu": "11:00",
           "studio": "Studio 1",
@@ -304742,6 +304952,58 @@
         "pembayaran": "Lunas",
         "admin": "INDAH",
         "fotografer": "ADIF"
+      },
+      {
+        "id": "or_276",
+        "tanggal": "2026-12-16",
+        "client": "Riri",
+        "paket": "Large Group",
+        "tanggalFoto": "2026-12-18",
+        "cash": 0.0,
+        "transfer": 100000.0,
+        "total": 100000.0,
+        "pembayaran": "DP",
+        "admin": "INDAH",
+        "fotografer": ""
+      },
+      {
+        "id": "or_277",
+        "tanggal": "2026-12-16",
+        "client": "Zahra",
+        "paket": "Large Group",
+        "tanggalFoto": "2026-12-18",
+        "cash": 0.0,
+        "transfer": 100000.0,
+        "total": 100000.0,
+        "pembayaran": "DP",
+        "admin": "INDAH",
+        "fotografer": ""
+      },
+      {
+        "id": "or_278",
+        "tanggal": "2026-12-16",
+        "client": "Naila Alifatul",
+        "paket": "Large Group",
+        "tanggalFoto": "2026-12-16",
+        "cash": 0.0,
+        "transfer": 1850000.0,
+        "total": 1850000.0,
+        "pembayaran": "Lunas",
+        "admin": "INDAH",
+        "fotografer": "ADIF"
+      },
+      {
+        "id": "or_279",
+        "tanggal": "2026-12-16",
+        "client": "Nares",
+        "paket": "Single",
+        "tanggalFoto": "2026-12-17",
+        "cash": 0.0,
+        "transfer": 100000.0,
+        "total": 100000.0,
+        "pembayaran": "Lunas",
+        "admin": "INDAH",
+        "fotografer": ""
       }
     ],
     "shifts": [
@@ -305435,10 +305697,10 @@
       {
         "id": "ld_16",
         "tanggal": "2026-12-16",
-        "leads": 0.0,
-        "dp": 4.0,
-        "sesiFoto": 9.0,
-        "transaksi": 13.0
+        "leads": 38.0,
+        "dp": 6.0,
+        "sesiFoto": 11.0,
+        "transaksi": 17.0
       },
       {
         "id": "ld_17",
@@ -305898,17 +306160,17 @@
   },
   "desemberPipeline": {
     "bulan": "2026-12",
-    "totalBookings": 166,
-    "potentialOmzet": 72175000.0,
-    "totalDp": 16020000.0,
-    "estimateCashIn": 9400000.0,
-    "remainingCashIn": 9400000.0,
-    "totalPipelineCashIn": 56155000.0,
+    "totalBookings": 168,
+    "potentialOmzet": 72650000.0,
+    "totalDp": 16320000.0,
+    "estimateCashIn": 9575000.0,
+    "remainingCashIn": 9575000.0,
+    "totalPipelineCashIn": 56330000.0,
     "breakdown": {
       "reguler": {
-        "sesi": 139,
-        "nilai": 63000000.0,
-        "dp": 13270000.0
+        "sesi": 141,
+        "nilai": 63475000.0,
+        "dp": 13570000.0
       },
       "wisudaUnsoed15Des": {
         "sesi": 27,
@@ -305924,10 +306186,10 @@
         "cashIn": 45355000.0
       },
       "confirmed": {
-        "sesi": 26,
-        "nilai": 11700000.0,
-        "dp": 2400000.0,
-        "cashIn": 9400000.0
+        "sesi": 28,
+        "nilai": 12175000.0,
+        "dp": 2700000.0,
+        "cashIn": 9575000.0
       },
       "reschedule": {
         "sesi": 4,
@@ -309501,7 +309763,7 @@
         "jmlOrang": 1,
         "harga": 100000.0,
         "admin": "IN",
-        "noHp": "",
+        "noHp": "lunas",
         "manual": false,
         "color": "HIJAU",
         "statusColor": "hijau",
@@ -309510,8 +309772,8 @@
         "statusBadge": "prog",
         "isDone": false,
         "isReschedule": false,
-        "dp": 0.0,
-        "sisaPelunasan": 100000.0,
+        "dp": 100000.0,
+        "sisaPelunasan": 0.0,
         "kategori": "Studio Reguler"
       },
       {
@@ -309742,6 +310004,31 @@
       {
         "id": "sc_bk_125",
         "tgl": "2026-12-18",
+        "waktu": "13:00",
+        "studio": "Studio 1",
+        "studioNama": "Studio 1",
+        "nama": "Riri",
+        "paket": "Large Group",
+        "paketRaw": "LG 7",
+        "jmlOrang": 7,
+        "harga": 175000.0,
+        "admin": "IN",
+        "noHp": "dp 100",
+        "manual": false,
+        "color": "HIJAU",
+        "statusColor": "hijau",
+        "statusSesi": "confirmed",
+        "statusLabel": "Terjadwal",
+        "statusBadge": "prog",
+        "isDone": false,
+        "isReschedule": false,
+        "dp": 100000.0,
+        "sisaPelunasan": 75000.0,
+        "kategori": "Studio Reguler"
+      },
+      {
+        "id": "sc_bk_126",
+        "tgl": "2026-12-18",
         "waktu": "13:40",
         "studio": "Studio 1",
         "studioNama": "Studio 1",
@@ -309765,7 +310052,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_126",
+        "id": "sc_bk_127",
         "tgl": "2026-12-18",
         "waktu": "14:20",
         "studio": "Studio 1",
@@ -309790,7 +310077,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_127",
+        "id": "sc_bk_128",
         "tgl": "2026-12-18",
         "waktu": "15:00",
         "studio": "Studio 1",
@@ -309815,7 +310102,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_128",
+        "id": "sc_bk_129",
         "tgl": "2026-12-18",
         "waktu": "16:00",
         "studio": "Studio 1",
@@ -309840,7 +310127,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_129",
+        "id": "sc_bk_130",
         "tgl": "2026-12-18",
         "waktu": "17:00",
         "studio": "Studio 1",
@@ -309865,7 +310152,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_130",
+        "id": "sc_bk_131",
         "tgl": "2026-12-18",
         "waktu": "18:00",
         "studio": "Studio 1",
@@ -309890,7 +310177,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_131",
+        "id": "sc_bk_132",
         "tgl": "2026-12-18",
         "waktu": "19:20",
         "studio": "Studio 1",
@@ -309915,7 +310202,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_132",
+        "id": "sc_bk_133",
         "tgl": "2026-12-19",
         "waktu": "09:30",
         "studio": "Studio 1",
@@ -309940,7 +310227,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_133",
+        "id": "sc_bk_134",
         "tgl": "2026-12-19",
         "waktu": "11:00",
         "studio": "Studio 1",
@@ -309965,7 +310252,32 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_134",
+        "id": "sc_bk_135",
+        "tgl": "2026-12-19",
+        "waktu": "12:30",
+        "studio": "Studio 1",
+        "studioNama": "Studio 1",
+        "nama": "Zahra",
+        "paket": "Large Group",
+        "paketRaw": "LG 12",
+        "jmlOrang": 12,
+        "harga": 300000.0,
+        "admin": "IN",
+        "noHp": "dp 100 limbo",
+        "manual": false,
+        "color": "HIJAU",
+        "statusColor": "hijau",
+        "statusSesi": "confirmed",
+        "statusLabel": "Terjadwal",
+        "statusBadge": "prog",
+        "isDone": false,
+        "isReschedule": false,
+        "dp": 100000.0,
+        "sisaPelunasan": 200000.0,
+        "kategori": "Studio Reguler"
+      },
+      {
+        "id": "sc_bk_136",
         "tgl": "2026-12-20",
         "waktu": "19:00",
         "studio": "Studio 1",
@@ -309990,7 +310302,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_135",
+        "id": "sc_bk_137",
         "tgl": "2026-12-22",
         "waktu": "10:00",
         "studio": "Studio 1",
@@ -310015,7 +310327,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_136",
+        "id": "sc_bk_138",
         "tgl": "2026-12-23",
         "waktu": "13:20",
         "studio": "Studio 1",
@@ -310040,7 +310352,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_137",
+        "id": "sc_bk_139",
         "tgl": "2026-12-24",
         "waktu": "15:00",
         "studio": "Studio 1",
@@ -310065,7 +310377,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_138",
+        "id": "sc_bk_140",
         "tgl": "2026-12-26",
         "waktu": "10:30",
         "studio": "Studio 1",
@@ -310090,7 +310402,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_139",
+        "id": "sc_bk_141",
         "tgl": "2026-12-30",
         "waktu": "11:00",
         "studio": "Studio 1",
@@ -310130,6 +310442,6 @@
       "2026-11"
     ],
     "graceWindowDays": 7,
-    "evaluatedAtWib": "2026-12-16T19:11:39.365311+07:00"
+    "evaluatedAtWib": "2026-12-17T02:03:16.498939+07:00"
   }
 }
