@@ -64540,6 +64540,19 @@
       "pembayaran": "DP",
       "admin": "INDAH",
       "fotografer": ""
+    },
+    {
+      "id": "or_324",
+      "tanggal": "2026-12-19",
+      "client": "Dayena",
+      "paket": "Photofox",
+      "tanggalFoto": "2026-01-17",
+      "cash": 0.0,
+      "transfer": 100000.0,
+      "total": 100000.0,
+      "pembayaran": "DP",
+      "admin": "INDAH",
+      "fotografer": ""
     }
   ],
   "shifts": [
@@ -79906,10 +79919,10 @@
     {
       "id": "ld_19",
       "tanggal": "2026-12-19",
-      "leads": 0.0,
-      "dp": 6.0,
+      "leads": 23.0,
+      "dp": 7.0,
       "sesiFoto": 8.0,
-      "transaksi": 14.0
+      "transaksi": 15.0
     }
   ],
   "kpi": [
@@ -92235,7 +92248,7 @@
       {
         "tahun": 2026,
         "no": 12,
-        "omzet": 72030000.0
+        "omzet": 72130000.0
       }
     ]
   },
@@ -92584,10 +92597,16 @@
   ],
   "sync": [
     {
-      "id": "sy_20261219-1426",
-      "mulai": "2026-12-19T14:26:46.188617+00:00",
+      "id": "sy_20261219-1839",
+      "mulai": "2026-12-19T18:39:19.466599+00:00",
       "status": "berjalan",
       "ringkas": "Sinkronisasi Smart Lifecycle sedang berlangsung..."
+    },
+    {
+      "id": "sy_20261219-1426",
+      "mulai": "2026-12-19T14:26:46.188617+00:00",
+      "status": "sukses",
+      "ringkas": "Smart Sync OK [2026-12]: 324 order aktif (cutoff 2026-12-19), 187 pipeline Des, 3 bulan frozen dari cache (3 file live diunduh)."
     },
     {
       "id": "sy_20261219-1312",
@@ -94305,7 +94324,7 @@
     "file1_des_id": "1H2KsFGwYojpSuxaw3zzxZ6UZKhMAemdo",
     "file2_des_id": "1ce_o0xCIMfMl4V0tP2R3eQO93fIPR5uOH14RVX4JbgE",
     "wisuda_15des_id": "1dhwxpLiBdJxknLkSUE-RjNTAX-n8gB_P",
-    "last_sync": "2026-12-19T13:12:58.210144+00:00"
+    "last_sync": "2026-12-19T14:26:46.552452+00:00"
   },
   "neracaDetail": [
     {
@@ -231461,13 +231480,13 @@
       },
       "2026": {
         "year": "2026",
-        "omzet": 973288450,
+        "omzet": 973388450,
         "cash": 298346000,
-        "transfer": 674942450,
+        "transfer": 675042450,
         "cogs": 162868000,
         "opex": 217908745,
         "outcome": 380776745,
-        "nettProfit": 592511705,
+        "nettProfit": 592611705,
         "margin": 60.88,
         "months": [
           {
@@ -239341,14 +239360,14 @@
           {
             "month": 12,
             "name": "Desember",
-            "omzet": 72030000,
+            "omzet": 72130000,
             "cash": 8695000,
-            "transfer": 63335000,
+            "transfer": 63435000,
             "cogs": 3289500,
             "opex": 8731000,
             "outcome": 12020500,
-            "nettProfit": 60009500,
-            "margin": 83.31,
+            "nettProfit": 60109500,
+            "margin": 83.33,
             "ads": 2000000,
             "rekapItems": [],
             "pembagian": {
@@ -239488,8 +239507,8 @@
                 "tgl": "2026-12-19",
                 "day": 19,
                 "cash": 0,
-                "transfer": 2975000,
-                "total": 2975000
+                "transfer": 3075000,
+                "total": 3075000
               }
             ],
             "expenses": [
@@ -274087,6 +274106,19 @@
           "pembayaran": "DP",
           "admin": "INDAH",
           "fotografer": ""
+        },
+        {
+          "id": "or_324",
+          "tanggal": "2026-12-19",
+          "client": "Dayena",
+          "paket": "Photofox",
+          "tanggalFoto": "2026-01-17",
+          "cash": 0.0,
+          "transfer": 100000.0,
+          "total": 100000.0,
+          "pembayaran": "DP",
+          "admin": "INDAH",
+          "fotografer": ""
         }
       ],
       "shifts": [
@@ -274852,10 +274884,10 @@
         {
           "id": "ld_19",
           "tanggal": "2026-12-19",
-          "leads": 0.0,
-          "dp": 6.0,
+          "leads": 23.0,
+          "dp": 7.0,
           "sesiFoto": 8.0,
-          "transaksi": 14.0
+          "transaksi": 15.0
         },
         {
           "id": "ld_20",
@@ -307983,6 +308015,19 @@
         "pembayaran": "DP",
         "admin": "INDAH",
         "fotografer": ""
+      },
+      {
+        "id": "or_324",
+        "tanggal": "2026-12-19",
+        "client": "Dayena",
+        "paket": "Photofox",
+        "tanggalFoto": "2026-01-17",
+        "cash": 0.0,
+        "transfer": 100000.0,
+        "total": 100000.0,
+        "pembayaran": "DP",
+        "admin": "INDAH",
+        "fotografer": ""
       }
     ],
     "shifts": [
@@ -308748,10 +308793,10 @@
       {
         "id": "ld_19",
         "tanggal": "2026-12-19",
-        "leads": 0.0,
-        "dp": 6.0,
+        "leads": 23.0,
+        "dp": 7.0,
         "sesiFoto": 8.0,
-        "transaksi": 14.0
+        "transaksi": 15.0
       },
       {
         "id": "ld_20",
@@ -314044,6 +314089,6 @@
       "2026-11"
     ],
     "graceWindowDays": 7,
-    "evaluatedAtWib": "2026-12-19T20:12:58.210144+07:00"
+    "evaluatedAtWib": "2026-12-19T21:26:46.552452+07:00"
   }
 }
