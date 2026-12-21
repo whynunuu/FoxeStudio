@@ -64891,6 +64891,19 @@
       "pembayaran": "Lunas",
       "admin": "INDAH",
       "fotografer": "SAKA"
+    },
+    {
+      "id": "or_351",
+      "tanggal": "2026-12-21",
+      "client": "Kholifah Sa'diyah",
+      "paket": "Single",
+      "tanggalFoto": "2026-12-22",
+      "cash": 0.0,
+      "transfer": 100000.0,
+      "total": 100000.0,
+      "pembayaran": "Lunas",
+      "admin": "INDAH",
+      "fotografer": ""
     }
   ],
   "shifts": [
@@ -92632,7 +92645,7 @@
       {
         "tahun": 2026,
         "no": 12,
-        "omzet": 77515000.0
+        "omzet": 77615000.0
       }
     ]
   },
@@ -92981,10 +92994,16 @@
   ],
   "sync": [
     {
-      "id": "sy_20261221-0702",
-      "mulai": "2026-12-21T07:02:12.359648+00:00",
+      "id": "sy_20261221-1804",
+      "mulai": "2026-12-21T18:04:13.209955+00:00",
       "status": "berjalan",
       "ringkas": "Sinkronisasi Smart Lifecycle sedang berlangsung..."
+    },
+    {
+      "id": "sy_20261221-0702",
+      "mulai": "2026-12-21T07:02:12.359648+00:00",
+      "status": "sukses",
+      "ringkas": "Smart Sync OK [2026-12]: 351 order aktif (cutoff 2026-12-21), 201 pipeline Des, 3 bulan frozen dari cache (3 file live diunduh)."
     },
     {
       "id": "sy_20261221-0510",
@@ -94738,7 +94757,7 @@
     "file1_des_id": "1H2KsFGwYojpSuxaw3zzxZ6UZKhMAemdo",
     "file2_des_id": "1ce_o0xCIMfMl4V0tP2R3eQO93fIPR5uOH14RVX4JbgE",
     "wisuda_15des_id": "1dhwxpLiBdJxknLkSUE-RjNTAX-n8gB_P",
-    "last_sync": "2026-12-21T05:10:26.701376+00:00"
+    "last_sync": "2026-12-21T07:02:12.580349+00:00"
   },
   "neracaDetail": [
     {
@@ -187843,6 +187862,31 @@
       },
       {
         "id": "sc_bk_166",
+        "tgl": "2026-12-22",
+        "waktu": "18:00",
+        "studio": "Studio 1",
+        "studioNama": "Studio 1",
+        "nama": "Kholifah Sa'diyah",
+        "paket": "Single",
+        "paketRaw": "Single",
+        "jmlOrang": 1,
+        "harga": 100000.0,
+        "admin": "IN",
+        "noHp": "lunas",
+        "manual": false,
+        "color": "HIJAU",
+        "statusColor": "hijau",
+        "statusSesi": "confirmed",
+        "statusLabel": "Terjadwal",
+        "statusBadge": "prog",
+        "isDone": false,
+        "isReschedule": false,
+        "dp": 100000.0,
+        "sisaPelunasan": 0.0,
+        "kategori": "Studio Reguler"
+      },
+      {
+        "id": "sc_bk_167",
         "tgl": "2026-12-23",
         "waktu": "12:30",
         "studio": "Studio 1",
@@ -187867,7 +187911,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_167",
+        "id": "sc_bk_168",
         "tgl": "2026-12-23",
         "waktu": "13:20",
         "studio": "Studio 1",
@@ -187892,7 +187936,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_168",
+        "id": "sc_bk_169",
         "tgl": "2026-12-24",
         "waktu": "15:00",
         "studio": "Studio 1",
@@ -187917,7 +187961,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_169",
+        "id": "sc_bk_170",
         "tgl": "2026-12-25",
         "waktu": "09:30",
         "studio": "Studio 1",
@@ -187942,7 +187986,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_170",
+        "id": "sc_bk_171",
         "tgl": "2026-12-26",
         "waktu": "10:30",
         "studio": "Studio 1",
@@ -187967,7 +188011,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_171",
+        "id": "sc_bk_172",
         "tgl": "2026-12-28",
         "waktu": "10:30",
         "studio": "Studio 1",
@@ -187992,7 +188036,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_172",
+        "id": "sc_bk_173",
         "tgl": "2026-12-30",
         "waktu": "11:00",
         "studio": "Studio 1",
@@ -188017,7 +188061,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_173",
+        "id": "sc_bk_174",
         "tgl": "2026-12-30",
         "waktu": "16:00",
         "studio": "Studio 1",
@@ -232219,13 +232263,13 @@
       },
       "2026": {
         "year": "2026",
-        "omzet": 978773450,
+        "omzet": 978873450,
         "cash": 300246000,
-        "transfer": 678527450,
+        "transfer": 678627450,
         "cogs": 162868000,
         "opex": 217908745,
         "outcome": 380776745,
-        "nettProfit": 597996705,
+        "nettProfit": 598096705,
         "margin": 61.1,
         "months": [
           {
@@ -240099,14 +240143,14 @@
           {
             "month": 12,
             "name": "Desember",
-            "omzet": 77515000,
+            "omzet": 77615000,
             "cash": 10595000,
-            "transfer": 66920000,
+            "transfer": 67020000,
             "cogs": 3289500,
             "opex": 8731000,
             "outcome": 12020500,
-            "nettProfit": 65494500,
-            "margin": 84.49,
+            "nettProfit": 65594500,
+            "margin": 84.51,
             "ads": 2000000,
             "rekapItems": [],
             "pembagian": {
@@ -240260,8 +240304,8 @@
                 "tgl": "2026-12-21",
                 "day": 21,
                 "cash": 800000,
-                "transfer": 850000,
-                "total": 1650000
+                "transfer": 950000,
+                "total": 1750000
               }
             ],
             "expenses": [
@@ -275210,6 +275254,19 @@
           "pembayaran": "Lunas",
           "admin": "INDAH",
           "fotografer": "SAKA"
+        },
+        {
+          "id": "or_351",
+          "tanggal": "2026-12-21",
+          "client": "Kholifah Sa'diyah",
+          "paket": "Single",
+          "tanggalFoto": "2026-12-22",
+          "cash": 0.0,
+          "transfer": 100000.0,
+          "total": 100000.0,
+          "pembayaran": "Lunas",
+          "admin": "INDAH",
+          "fotografer": ""
         }
       ],
       "shifts": [
@@ -296187,17 +296244,17 @@
     },
     "2026-12": {
       "bulan": "2026-12",
-      "totalBookings": 200,
-      "potentialOmzet": 84375000.0,
-      "totalDp": 19670000.0,
+      "totalBookings": 201,
+      "potentialOmzet": 84475000.0,
+      "totalDp": 19770000.0,
       "estimateCashIn": 6325000.0,
       "remainingCashIn": 6325000.0,
       "totalPipelineCashIn": 64705000.0,
       "breakdown": {
         "reguler": {
-          "sesi": 173,
-          "nilai": 75200000.0,
-          "dp": 16920000.0
+          "sesi": 174,
+          "nilai": 75300000.0,
+          "dp": 17020000.0
         },
         "wisudaUnsoed15Des": {
           "sesi": 27,
@@ -296213,9 +296270,9 @@
           "cashIn": 56780000.0
         },
         "confirmed": {
-          "sesi": 21,
-          "nilai": 8300000.0,
-          "dp": 2175000.0,
+          "sesi": 22,
+          "nilai": 8400000.0,
+          "dp": 2275000.0,
           "cashIn": 6325000.0
         },
         "reschedule": {
@@ -301055,6 +301112,31 @@
         },
         {
           "id": "sc_bk_166",
+          "tgl": "2026-12-22",
+          "waktu": "18:00",
+          "studio": "Studio 1",
+          "studioNama": "Studio 1",
+          "nama": "Kholifah Sa'diyah",
+          "paket": "Single",
+          "paketRaw": "Single",
+          "jmlOrang": 1,
+          "harga": 100000.0,
+          "admin": "IN",
+          "noHp": "lunas",
+          "manual": false,
+          "color": "HIJAU",
+          "statusColor": "hijau",
+          "statusSesi": "confirmed",
+          "statusLabel": "Terjadwal",
+          "statusBadge": "prog",
+          "isDone": false,
+          "isReschedule": false,
+          "dp": 100000.0,
+          "sisaPelunasan": 0.0,
+          "kategori": "Studio Reguler"
+        },
+        {
+          "id": "sc_bk_167",
           "tgl": "2026-12-23",
           "waktu": "12:30",
           "studio": "Studio 1",
@@ -301079,7 +301161,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_167",
+          "id": "sc_bk_168",
           "tgl": "2026-12-23",
           "waktu": "13:20",
           "studio": "Studio 1",
@@ -301104,7 +301186,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_168",
+          "id": "sc_bk_169",
           "tgl": "2026-12-24",
           "waktu": "15:00",
           "studio": "Studio 1",
@@ -301129,7 +301211,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_169",
+          "id": "sc_bk_170",
           "tgl": "2026-12-25",
           "waktu": "09:30",
           "studio": "Studio 1",
@@ -301154,7 +301236,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_170",
+          "id": "sc_bk_171",
           "tgl": "2026-12-26",
           "waktu": "10:30",
           "studio": "Studio 1",
@@ -301179,7 +301261,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_171",
+          "id": "sc_bk_172",
           "tgl": "2026-12-28",
           "waktu": "10:30",
           "studio": "Studio 1",
@@ -301204,7 +301286,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_172",
+          "id": "sc_bk_173",
           "tgl": "2026-12-30",
           "waktu": "11:00",
           "studio": "Studio 1",
@@ -301229,7 +301311,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_173",
+          "id": "sc_bk_174",
           "tgl": "2026-12-30",
           "waktu": "16:00",
           "studio": "Studio 1",
@@ -309820,6 +309902,19 @@
         "pembayaran": "Lunas",
         "admin": "INDAH",
         "fotografer": "SAKA"
+      },
+      {
+        "id": "or_351",
+        "tanggal": "2026-12-21",
+        "client": "Kholifah Sa'diyah",
+        "paket": "Single",
+        "tanggalFoto": "2026-12-22",
+        "cash": 0.0,
+        "transfer": 100000.0,
+        "total": 100000.0,
+        "pembayaran": "Lunas",
+        "admin": "INDAH",
+        "fotografer": ""
       }
     ],
     "shifts": [
@@ -311162,17 +311257,17 @@
   },
   "desemberPipeline": {
     "bulan": "2026-12",
-    "totalBookings": 200,
-    "potentialOmzet": 84375000.0,
-    "totalDp": 19670000.0,
+    "totalBookings": 201,
+    "potentialOmzet": 84475000.0,
+    "totalDp": 19770000.0,
     "estimateCashIn": 6325000.0,
     "remainingCashIn": 6325000.0,
     "totalPipelineCashIn": 64705000.0,
     "breakdown": {
       "reguler": {
-        "sesi": 173,
-        "nilai": 75200000.0,
-        "dp": 16920000.0
+        "sesi": 174,
+        "nilai": 75300000.0,
+        "dp": 17020000.0
       },
       "wisudaUnsoed15Des": {
         "sesi": 27,
@@ -311188,9 +311283,9 @@
         "cashIn": 56780000.0
       },
       "confirmed": {
-        "sesi": 21,
-        "nilai": 8300000.0,
-        "dp": 2175000.0,
+        "sesi": 22,
+        "nilai": 8400000.0,
+        "dp": 2275000.0,
         "cashIn": 6325000.0
       },
       "reschedule": {
@@ -316030,6 +316125,31 @@
       },
       {
         "id": "sc_bk_166",
+        "tgl": "2026-12-22",
+        "waktu": "18:00",
+        "studio": "Studio 1",
+        "studioNama": "Studio 1",
+        "nama": "Kholifah Sa'diyah",
+        "paket": "Single",
+        "paketRaw": "Single",
+        "jmlOrang": 1,
+        "harga": 100000.0,
+        "admin": "IN",
+        "noHp": "lunas",
+        "manual": false,
+        "color": "HIJAU",
+        "statusColor": "hijau",
+        "statusSesi": "confirmed",
+        "statusLabel": "Terjadwal",
+        "statusBadge": "prog",
+        "isDone": false,
+        "isReschedule": false,
+        "dp": 100000.0,
+        "sisaPelunasan": 0.0,
+        "kategori": "Studio Reguler"
+      },
+      {
+        "id": "sc_bk_167",
         "tgl": "2026-12-23",
         "waktu": "12:30",
         "studio": "Studio 1",
@@ -316054,7 +316174,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_167",
+        "id": "sc_bk_168",
         "tgl": "2026-12-23",
         "waktu": "13:20",
         "studio": "Studio 1",
@@ -316079,7 +316199,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_168",
+        "id": "sc_bk_169",
         "tgl": "2026-12-24",
         "waktu": "15:00",
         "studio": "Studio 1",
@@ -316104,7 +316224,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_169",
+        "id": "sc_bk_170",
         "tgl": "2026-12-25",
         "waktu": "09:30",
         "studio": "Studio 1",
@@ -316129,7 +316249,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_170",
+        "id": "sc_bk_171",
         "tgl": "2026-12-26",
         "waktu": "10:30",
         "studio": "Studio 1",
@@ -316154,7 +316274,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_171",
+        "id": "sc_bk_172",
         "tgl": "2026-12-28",
         "waktu": "10:30",
         "studio": "Studio 1",
@@ -316179,7 +316299,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_172",
+        "id": "sc_bk_173",
         "tgl": "2026-12-30",
         "waktu": "11:00",
         "studio": "Studio 1",
@@ -316204,7 +316324,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_173",
+        "id": "sc_bk_174",
         "tgl": "2026-12-30",
         "waktu": "16:00",
         "studio": "Studio 1",
@@ -316244,6 +316364,6 @@
       "2026-11"
     ],
     "graceWindowDays": 7,
-    "evaluatedAtWib": "2026-12-21T12:10:26.701376+07:00"
+    "evaluatedAtWib": "2026-12-21T14:02:12.580349+07:00"
   }
 }
