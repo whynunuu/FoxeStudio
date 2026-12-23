@@ -1,7 +1,7 @@
 {
   "config": {
     "bulan": "2026-12",
-    "cutoff": "2026-12-22",
+    "cutoff": "2026-12-23",
     "status": "Progressive",
     "targets": [
       {
@@ -65411,6 +65411,71 @@
       "pembayaran": "DP",
       "admin": "INDAH",
       "fotografer": ""
+    },
+    {
+      "id": "or_391",
+      "tanggal": "2026-12-23",
+      "client": "Aulia",
+      "paket": "Large Group",
+      "tanggalFoto": "2026-12-28",
+      "cash": 0.0,
+      "transfer": 100000.0,
+      "total": 100000.0,
+      "pembayaran": "DP",
+      "admin": "AMEL",
+      "fotografer": ""
+    },
+    {
+      "id": "or_392",
+      "tanggal": "2026-12-23",
+      "client": "Isnaenira",
+      "paket": "Large Group",
+      "tanggalFoto": "2026-12-23",
+      "cash": 0.0,
+      "transfer": 100000.0,
+      "total": 100000.0,
+      "pembayaran": "Lunas",
+      "admin": "AMEL",
+      "fotografer": "SAKA"
+    },
+    {
+      "id": "or_393",
+      "tanggal": "2026-12-23",
+      "client": "Asih",
+      "paket": "Maternity",
+      "tanggalFoto": "2026-12-23",
+      "cash": 0.0,
+      "transfer": 250000.0,
+      "total": 250000.0,
+      "pembayaran": "Lunas",
+      "admin": "AMEL",
+      "fotografer": "SAKA"
+    },
+    {
+      "id": "or_394",
+      "tanggal": "2026-12-23",
+      "client": "Amilah",
+      "paket": "Large Group",
+      "tanggalFoto": "2026-12-23",
+      "cash": 0.0,
+      "transfer": 75000.0,
+      "total": 75000.0,
+      "pembayaran": "Lunas",
+      "admin": "AMEL",
+      "fotografer": "SAKA"
+    },
+    {
+      "id": "or_395",
+      "tanggal": "2026-12-23",
+      "client": "Atha",
+      "paket": "Large Group",
+      "tanggalFoto": "2026-12-26",
+      "cash": 0.0,
+      "transfer": 100000.0,
+      "total": 100000.0,
+      "pembayaran": "DP",
+      "admin": "AMEL",
+      "fotografer": ""
     }
   ],
   "shifts": [
@@ -73709,23 +73774,35 @@
     {
       "id": "sh_89",
       "tanggal": "2026-12-23",
-      "nama": "INDAH",
+      "nama": "AMEL",
       "slot": 1
     },
     {
       "id": "sh_90",
-      "tanggal": "2026-12-24",
+      "tanggal": "2026-12-23",
       "nama": "INDAH",
       "slot": 1
     },
     {
       "id": "sh_91",
+      "tanggal": "2026-12-23",
+      "nama": "SAKA",
+      "slot": 1
+    },
+    {
+      "id": "sh_92",
+      "tanggal": "2026-12-24",
+      "nama": "INDAH",
+      "slot": 1
+    },
+    {
+      "id": "sh_93",
       "tanggal": "2026-12-25",
       "nama": "INDAH",
       "slot": 1
     },
     {
-      "id": "sh_92",
+      "id": "sh_94",
       "tanggal": "2026-12-25",
       "nama": "INDAH",
       "slot": 1
@@ -80901,6 +80978,14 @@
       "dp": 15.0,
       "sesiFoto": 11.0,
       "transaksi": 26.0
+    },
+    {
+      "id": "ld_23",
+      "tanggal": "2026-12-23",
+      "leads": 0.0,
+      "dp": 2.0,
+      "sesiFoto": 3.0,
+      "transaksi": 5.0
     }
   ],
   "kpi": [
@@ -80932,24 +81017,24 @@
       "id": "kp_3",
       "nama": "INDAH",
       "role": "Admin 1",
-      "hariDinilai": 16,
+      "hariDinilai": 18,
       "disiplin": 5.0,
       "akurasi": 5.0,
       "sop": 5.0,
       "client": 5.0,
-      "produktivitas": 5.0,
+      "produktivitas": 4.89,
       "referral": 0
     },
     {
       "id": "kp_4",
       "nama": "SAKA",
       "role": "Fotografer 2",
-      "hariDinilai": 17,
-      "disiplin": 4.65,
-      "akurasi": 4.94,
-      "sop": 4.76,
-      "client": 4.94,
-      "produktivitas": 4.59,
+      "hariDinilai": 19,
+      "disiplin": 4.68,
+      "akurasi": 4.95,
+      "sop": 4.79,
+      "client": 4.95,
+      "produktivitas": 4.53,
       "referral": 0
     }
   ],
@@ -93226,7 +93311,7 @@
       {
         "tahun": 2026,
         "no": 12,
-        "omzet": 87385000.0
+        "omzet": 88010000.0
       }
     ]
   },
@@ -93575,10 +93660,16 @@
   ],
   "sync": [
     {
-      "id": "sy_20261223-0659",
-      "mulai": "2026-12-23T06:59:10.236905+00:00",
+      "id": "sy_20261223-0916",
+      "mulai": "2026-12-23T09:16:10.502861+00:00",
       "status": "berjalan",
       "ringkas": "Sinkronisasi Smart Lifecycle sedang berlangsung..."
+    },
+    {
+      "id": "sy_20261223-0659",
+      "mulai": "2026-12-23T06:59:10.236905+00:00",
+      "status": "sukses",
+      "ringkas": "Smart Sync OK [2026-12]: 395 order aktif (cutoff 2026-12-23), 218 pipeline Des, 3 bulan frozen dari cache (3 file live diunduh)."
     },
     {
       "id": "sy_20261222-2029",
@@ -95368,7 +95459,7 @@
     "file1_des_id": "1H2KsFGwYojpSuxaw3zzxZ6UZKhMAemdo",
     "file2_des_id": "1ce_o0xCIMfMl4V0tP2R3eQO93fIPR5uOH14RVX4JbgE",
     "wisuda_15des_id": "1dhwxpLiBdJxknLkSUE-RjNTAX-n8gB_P",
-    "last_sync": "2026-12-22T20:29:00.810645+00:00"
+    "last_sync": "2026-12-23T06:59:10.590780+00:00"
   },
   "neracaDetail": [
     {
@@ -103534,12 +103625,12 @@
   ],
   "rosterSummary": {
     "total_gaji": 13430000.0,
-    "total_bonus_kpi": 1346538.0,
+    "total_bonus_kpi": 1345488.0,
     "total_additional": 0.0,
     "total_bonus": 2065307.0,
     "total_hukuman": 0.0,
     "total_bon": 3314000.0,
-    "grand_total_thp": 13527845.0,
+    "grand_total_thp": 13526795.0,
     "total_karyawan": 12
   },
   "oktoberLogOrder": {
@@ -126843,18 +126934,18 @@
           "row_idx": 12,
           "nama": "Saka",
           "job": "Fotografer",
-          "q": 23.0,
+          "q": 24.0,
           "q_raw": 0.0,
-          "actual_shift": 23,
+          "actual_shift": 24,
           "cost": 40000.0,
           "is_fixed": false,
-          "total_gaji": 920000.0,
-          "bonus_kpi": 333769.0,
+          "total_gaji": 960000.0,
+          "bonus_kpi": 334163.0,
           "additional": 0.0,
           "bonus": 0.0,
           "hukuman": 0.0,
           "bon": 0.0,
-          "thp": 1253769.0,
+          "thp": 1294163.0,
           "status": "Draft"
         },
         {
@@ -126862,18 +126953,18 @@
           "row_idx": 14,
           "nama": "Amel",
           "job": "Admin",
-          "q": 22.0,
+          "q": 23.0,
           "q_raw": 0.0,
-          "actual_shift": 22,
+          "actual_shift": 23,
           "cost": 40000.0,
           "is_fixed": false,
-          "total_gaji": 880000.0,
+          "total_gaji": 920000.0,
           "bonus_kpi": 315394.0,
           "additional": 0.0,
           "bonus": 0.0,
           "hukuman": 0.0,
           "bon": 0.0,
-          "thp": 1195394.0,
+          "thp": 1235394.0,
           "status": "Draft"
         },
         {
@@ -126887,12 +126978,12 @@
           "cost": 40000.0,
           "is_fixed": false,
           "total_gaji": 1040000.0,
-          "bonus_kpi": 350000.0,
+          "bonus_kpi": 348556.0,
           "additional": 0.0,
           "bonus": 0.0,
           "hukuman": 0.0,
           "bon": 0.0,
-          "thp": 1390000.0,
+          "thp": 1388556.0,
           "status": "Draft"
         },
         {
@@ -127049,13 +127140,13 @@
         }
       ],
       "rosterSummary": {
-        "total_gaji": 12330000.0,
+        "total_gaji": 12410000.0,
         "total_bonus_kpi": 0.0,
         "total_additional": 0.0,
         "total_bonus": 0.0,
         "total_hukuman": 0.0,
         "total_bon": 0.0,
-        "grand_total_thp": 12330000.0,
+        "grand_total_thp": 12410000.0,
         "total_karyawan": 12
       }
     }
@@ -129730,18 +129821,18 @@
         "row_idx": 12,
         "nama": "Saka",
         "job": "Fotografer",
-        "q": 23.0,
+        "q": 24.0,
         "q_raw": 0.0,
-        "actual_shift": 23,
+        "actual_shift": 24,
         "cost": 40000.0,
         "is_fixed": false,
-        "total_gaji": 920000.0,
-        "bonus_kpi": 333769.0,
+        "total_gaji": 960000.0,
+        "bonus_kpi": 334163.0,
         "additional": 0.0,
         "bonus": 0.0,
         "hukuman": 0.0,
         "bon": 0.0,
-        "thp": 1253769.0,
+        "thp": 1294163.0,
         "status": "Draft"
       },
       {
@@ -129749,18 +129840,18 @@
         "row_idx": 14,
         "nama": "Amel",
         "job": "Admin",
-        "q": 22.0,
+        "q": 23.0,
         "q_raw": 0.0,
-        "actual_shift": 22,
+        "actual_shift": 23,
         "cost": 40000.0,
         "is_fixed": false,
-        "total_gaji": 880000.0,
+        "total_gaji": 920000.0,
         "bonus_kpi": 315394.0,
         "additional": 0.0,
         "bonus": 0.0,
         "hukuman": 0.0,
         "bon": 0.0,
-        "thp": 1195394.0,
+        "thp": 1235394.0,
         "status": "Draft"
       },
       {
@@ -129774,12 +129865,12 @@
         "cost": 40000.0,
         "is_fixed": false,
         "total_gaji": 1040000.0,
-        "bonus_kpi": 350000.0,
+        "bonus_kpi": 348556.0,
         "additional": 0.0,
         "bonus": 0.0,
         "hukuman": 0.0,
         "bon": 0.0,
-        "thp": 1390000.0,
+        "thp": 1388556.0,
         "status": "Draft"
       },
       {
@@ -185847,31 +185938,6 @@
       {
         "id": "sc_bk_89",
         "tgl": "2026-12-13",
-        "waktu": "09:30",
-        "studio": "Studio 1",
-        "studioNama": "Studio 1",
-        "nama": "Yumna",
-        "paket": "Large Group",
-        "paketRaw": "LG 40",
-        "jmlOrang": 40,
-        "harga": 1000000.0,
-        "admin": "AL",
-        "noHp": "dp 100",
-        "manual": false,
-        "color": "ORANGE",
-        "statusColor": "orange",
-        "statusSesi": "reschedule",
-        "statusLabel": "Reschedule / Kendala",
-        "statusBadge": "warn",
-        "isDone": false,
-        "isReschedule": true,
-        "dp": 100000.0,
-        "sisaPelunasan": 0.0,
-        "kategori": "Studio Reguler"
-      },
-      {
-        "id": "sc_bk_90",
-        "tgl": "2026-12-13",
         "waktu": "12:30",
         "studio": "Studio 1",
         "studioNama": "Studio 1",
@@ -185895,7 +185961,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_91",
+        "id": "sc_bk_90",
         "tgl": "2026-12-13",
         "waktu": "14:20",
         "studio": "Studio 1",
@@ -185920,7 +185986,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_92",
+        "id": "sc_bk_91",
         "tgl": "2026-12-13",
         "waktu": "15:20",
         "studio": "Studio 1",
@@ -185945,7 +186011,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_93",
+        "id": "sc_bk_92",
         "tgl": "2026-12-13",
         "waktu": "17:20",
         "studio": "Studio 1",
@@ -185970,7 +186036,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_94",
+        "id": "sc_bk_93",
         "tgl": "2026-12-13",
         "waktu": "18:00",
         "studio": "Studio 1",
@@ -185995,7 +186061,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_95",
+        "id": "sc_bk_94",
         "tgl": "2026-12-13",
         "waktu": "18:20",
         "studio": "Studio 1",
@@ -186020,7 +186086,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_96",
+        "id": "sc_bk_95",
         "tgl": "2026-12-13",
         "waktu": "18:40",
         "studio": "Studio 1",
@@ -186045,7 +186111,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_97",
+        "id": "sc_bk_96",
         "tgl": "2026-12-13",
         "waktu": "19:20",
         "studio": "Studio 1",
@@ -186070,7 +186136,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_98",
+        "id": "sc_bk_97",
         "tgl": "2026-12-14",
         "waktu": "10:00",
         "studio": "Studio 1",
@@ -186095,7 +186161,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_99",
+        "id": "sc_bk_98",
         "tgl": "2026-12-14",
         "waktu": "12:30",
         "studio": "Studio 1",
@@ -186120,7 +186186,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_100",
+        "id": "sc_bk_99",
         "tgl": "2026-12-14",
         "waktu": "14:20",
         "studio": "Studio 1",
@@ -186145,7 +186211,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_101",
+        "id": "sc_bk_100",
         "tgl": "2026-12-14",
         "waktu": "15:00",
         "studio": "Studio 1",
@@ -186170,7 +186236,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_102",
+        "id": "sc_bk_101",
         "tgl": "2026-12-14",
         "waktu": "16:00",
         "studio": "Studio 1",
@@ -186195,7 +186261,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_103",
+        "id": "sc_bk_102",
         "tgl": "2026-12-14",
         "waktu": "17:20",
         "studio": "Studio 1",
@@ -186220,7 +186286,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_104",
+        "id": "sc_bk_103",
         "tgl": "2026-12-14",
         "waktu": "18:00",
         "studio": "Studio 1",
@@ -186245,7 +186311,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_105",
+        "id": "sc_bk_104",
         "tgl": "2026-12-14",
         "waktu": "19:20",
         "studio": "Studio 1",
@@ -186972,7 +187038,7 @@
         "isReschedule": false
       },
       {
-        "id": "sc_bk_106",
+        "id": "sc_bk_105",
         "tgl": "2026-12-16",
         "waktu": "12:30",
         "studio": "Studio 1",
@@ -186997,7 +187063,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_107",
+        "id": "sc_bk_106",
         "tgl": "2026-12-16",
         "waktu": "13:20",
         "studio": "Studio 1",
@@ -187022,7 +187088,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_108",
+        "id": "sc_bk_107",
         "tgl": "2026-12-16",
         "waktu": "14:00",
         "studio": "Studio 1",
@@ -187047,7 +187113,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_109",
+        "id": "sc_bk_108",
         "tgl": "2026-12-16",
         "waktu": "15:20",
         "studio": "Studio 1",
@@ -187072,7 +187138,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_110",
+        "id": "sc_bk_109",
         "tgl": "2026-12-16",
         "waktu": "16:00",
         "studio": "Studio 1",
@@ -187097,7 +187163,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_111",
+        "id": "sc_bk_110",
         "tgl": "2026-12-16",
         "waktu": "17:00",
         "studio": "Studio 1",
@@ -187122,7 +187188,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_112",
+        "id": "sc_bk_111",
         "tgl": "2026-12-16",
         "waktu": "17:40",
         "studio": "Studio 1",
@@ -187147,7 +187213,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_113",
+        "id": "sc_bk_112",
         "tgl": "2026-12-16",
         "waktu": "18:20",
         "studio": "Studio 1",
@@ -187172,7 +187238,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_114",
+        "id": "sc_bk_113",
         "tgl": "2026-12-17",
         "waktu": "11:00",
         "studio": "Studio 1",
@@ -187197,7 +187263,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_115",
+        "id": "sc_bk_114",
         "tgl": "2026-12-17",
         "waktu": "12:00",
         "studio": "Studio 1",
@@ -187222,7 +187288,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_116",
+        "id": "sc_bk_115",
         "tgl": "2026-12-17",
         "waktu": "13:00",
         "studio": "Studio 1",
@@ -187247,7 +187313,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_117",
+        "id": "sc_bk_116",
         "tgl": "2026-12-17",
         "waktu": "14:00",
         "studio": "Studio 1",
@@ -187272,7 +187338,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_118",
+        "id": "sc_bk_117",
         "tgl": "2026-12-17",
         "waktu": "14:40",
         "studio": "Studio 1",
@@ -187297,7 +187363,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_119",
+        "id": "sc_bk_118",
         "tgl": "2026-12-17",
         "waktu": "17:40",
         "studio": "Studio 1",
@@ -187322,7 +187388,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_120",
+        "id": "sc_bk_119",
         "tgl": "2026-12-17",
         "waktu": "18:20",
         "studio": "Studio 1",
@@ -187347,7 +187413,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_121",
+        "id": "sc_bk_120",
         "tgl": "2026-12-17",
         "waktu": "19:00",
         "studio": "Studio 1",
@@ -187372,7 +187438,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_122",
+        "id": "sc_bk_121",
         "tgl": "2026-12-17",
         "waktu": "19:40",
         "studio": "Studio 1",
@@ -187397,7 +187463,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_123",
+        "id": "sc_bk_122",
         "tgl": "2026-12-18",
         "waktu": "09:30",
         "studio": "Studio 1",
@@ -187422,7 +187488,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_124",
+        "id": "sc_bk_123",
         "tgl": "2026-12-18",
         "waktu": "10:30",
         "studio": "Studio 1",
@@ -187447,7 +187513,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_125",
+        "id": "sc_bk_124",
         "tgl": "2026-12-18",
         "waktu": "13:00",
         "studio": "Studio 1",
@@ -187472,7 +187538,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_126",
+        "id": "sc_bk_125",
         "tgl": "2026-12-18",
         "waktu": "14:00",
         "studio": "Studio 1",
@@ -187497,7 +187563,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_127",
+        "id": "sc_bk_126",
         "tgl": "2026-12-18",
         "waktu": "14:40",
         "studio": "Studio 1",
@@ -187522,7 +187588,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_128",
+        "id": "sc_bk_127",
         "tgl": "2026-12-18",
         "waktu": "16:20",
         "studio": "Studio 1",
@@ -187547,7 +187613,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_129",
+        "id": "sc_bk_128",
         "tgl": "2026-12-18",
         "waktu": "17:00",
         "studio": "Studio 1",
@@ -187572,7 +187638,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_130",
+        "id": "sc_bk_129",
         "tgl": "2026-12-18",
         "waktu": "18:20",
         "studio": "Studio 1",
@@ -187597,7 +187663,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_131",
+        "id": "sc_bk_130",
         "tgl": "2026-12-18",
         "waktu": "20:00",
         "studio": "Studio 1",
@@ -187622,7 +187688,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_132",
+        "id": "sc_bk_131",
         "tgl": "2026-12-19",
         "waktu": "10:00",
         "studio": "Studio 1",
@@ -187647,7 +187713,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_133",
+        "id": "sc_bk_132",
         "tgl": "2026-12-19",
         "waktu": "12:30",
         "studio": "Studio 1",
@@ -187672,7 +187738,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_134",
+        "id": "sc_bk_133",
         "tgl": "2026-12-19",
         "waktu": "13:20",
         "studio": "Studio 1",
@@ -187697,7 +187763,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_135",
+        "id": "sc_bk_134",
         "tgl": "2026-12-19",
         "waktu": "15:00",
         "studio": "Studio 1",
@@ -187722,7 +187788,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_136",
+        "id": "sc_bk_135",
         "tgl": "2026-12-19",
         "waktu": "16:00",
         "studio": "Studio 1",
@@ -187747,7 +187813,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_137",
+        "id": "sc_bk_136",
         "tgl": "2026-12-19",
         "waktu": "17:20",
         "studio": "Studio 1",
@@ -187772,7 +187838,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_138",
+        "id": "sc_bk_137",
         "tgl": "2026-12-20",
         "waktu": "09:30",
         "studio": "Studio 1",
@@ -187797,7 +187863,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_139",
+        "id": "sc_bk_138",
         "tgl": "2026-12-20",
         "waktu": "11:00",
         "studio": "Studio 1",
@@ -187822,7 +187888,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_140",
+        "id": "sc_bk_139",
         "tgl": "2026-12-20",
         "waktu": "12:00",
         "studio": "Studio 1",
@@ -187847,7 +187913,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_141",
+        "id": "sc_bk_140",
         "tgl": "2026-12-20",
         "waktu": "13:00",
         "studio": "Studio 1",
@@ -187872,7 +187938,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_142",
+        "id": "sc_bk_141",
         "tgl": "2026-12-20",
         "waktu": "13:40",
         "studio": "Studio 1",
@@ -187897,7 +187963,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_143",
+        "id": "sc_bk_142",
         "tgl": "2026-12-20",
         "waktu": "14:20",
         "studio": "Studio 1",
@@ -187922,7 +187988,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_144",
+        "id": "sc_bk_143",
         "tgl": "2026-12-20",
         "waktu": "15:00",
         "studio": "Studio 1",
@@ -187947,7 +188013,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_145",
+        "id": "sc_bk_144",
         "tgl": "2026-12-20",
         "waktu": "15:40",
         "studio": "Studio 1",
@@ -187972,7 +188038,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_146",
+        "id": "sc_bk_145",
         "tgl": "2026-12-20",
         "waktu": "16:40",
         "studio": "Studio 1",
@@ -187997,7 +188063,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_147",
+        "id": "sc_bk_146",
         "tgl": "2026-12-20",
         "waktu": "17:20",
         "studio": "Studio 1",
@@ -188022,7 +188088,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_148",
+        "id": "sc_bk_147",
         "tgl": "2026-12-20",
         "waktu": "19:00",
         "studio": "Studio 1",
@@ -188047,7 +188113,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_149",
+        "id": "sc_bk_148",
         "tgl": "2026-12-20",
         "waktu": "20:00",
         "studio": "Studio 1",
@@ -188072,7 +188138,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_150",
+        "id": "sc_bk_149",
         "tgl": "2026-12-21",
         "waktu": "09:30",
         "studio": "Studio 1",
@@ -188097,7 +188163,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_151",
+        "id": "sc_bk_150",
         "tgl": "2026-12-21",
         "waktu": "10:30",
         "studio": "Studio 1",
@@ -188122,7 +188188,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_152",
+        "id": "sc_bk_151",
         "tgl": "2026-12-21",
         "waktu": "11:30",
         "studio": "Studio 1",
@@ -188147,7 +188213,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_153",
+        "id": "sc_bk_152",
         "tgl": "2026-12-21",
         "waktu": "12:00",
         "studio": "Studio 1",
@@ -188172,7 +188238,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_154",
+        "id": "sc_bk_153",
         "tgl": "2026-12-21",
         "waktu": "14:40",
         "studio": "Studio 1",
@@ -188197,7 +188263,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_155",
+        "id": "sc_bk_154",
         "tgl": "2026-12-21",
         "waktu": "16:00",
         "studio": "Studio 1",
@@ -188222,7 +188288,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_156",
+        "id": "sc_bk_155",
         "tgl": "2026-12-21",
         "waktu": "17:00",
         "studio": "Studio 1",
@@ -188247,7 +188313,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_157",
+        "id": "sc_bk_156",
         "tgl": "2026-12-21",
         "waktu": "17:40",
         "studio": "Studio 1",
@@ -188272,7 +188338,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_158",
+        "id": "sc_bk_157",
         "tgl": "2026-12-21",
         "waktu": "18:20",
         "studio": "Studio 1",
@@ -188297,7 +188363,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_159",
+        "id": "sc_bk_158",
         "tgl": "2026-12-21",
         "waktu": "19:00",
         "studio": "Studio 1",
@@ -188322,7 +188388,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_160",
+        "id": "sc_bk_159",
         "tgl": "2026-12-21",
         "waktu": "19:40",
         "studio": "Studio 1",
@@ -188347,7 +188413,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_161",
+        "id": "sc_bk_160",
         "tgl": "2026-12-22",
         "waktu": "10:00",
         "studio": "Studio 1",
@@ -188372,7 +188438,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_162",
+        "id": "sc_bk_161",
         "tgl": "2026-12-22",
         "waktu": "13:20",
         "studio": "Studio 1",
@@ -188397,7 +188463,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_163",
+        "id": "sc_bk_162",
         "tgl": "2026-12-22",
         "waktu": "14:20",
         "studio": "Studio 1",
@@ -188422,7 +188488,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_170",
+        "id": "sc_bk_169",
         "tgl": "2026-12-22",
         "waktu": "14:40",
         "studio": "Studio 2",
@@ -188447,7 +188513,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_164",
+        "id": "sc_bk_163",
         "tgl": "2026-12-22",
         "waktu": "15:00",
         "studio": "Studio 1",
@@ -188472,7 +188538,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_165",
+        "id": "sc_bk_164",
         "tgl": "2026-12-22",
         "waktu": "16:00",
         "studio": "Studio 1",
@@ -188497,7 +188563,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_166",
+        "id": "sc_bk_165",
         "tgl": "2026-12-22",
         "waktu": "17:00",
         "studio": "Studio 1",
@@ -188522,7 +188588,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_167",
+        "id": "sc_bk_166",
         "tgl": "2026-12-22",
         "waktu": "18:00",
         "studio": "Studio 1",
@@ -188547,7 +188613,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_168",
+        "id": "sc_bk_167",
         "tgl": "2026-12-22",
         "waktu": "18:40",
         "studio": "Studio 1",
@@ -188572,7 +188638,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_169",
+        "id": "sc_bk_168",
         "tgl": "2026-12-22",
         "waktu": "20:00",
         "studio": "Studio 1",
@@ -188597,7 +188663,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_171",
+        "id": "sc_bk_170",
         "tgl": "2026-12-23",
         "waktu": "10:00",
         "studio": "Studio 1",
@@ -188610,19 +188676,19 @@
         "admin": "IN",
         "noHp": "lunas limbo",
         "manual": false,
-        "color": "HIJAU",
-        "statusColor": "hijau",
-        "statusSesi": "confirmed",
-        "statusLabel": "Terjadwal",
-        "statusBadge": "prog",
-        "isDone": false,
+        "color": "BIRU",
+        "statusColor": "biru",
+        "statusSesi": "done",
+        "statusLabel": "Selesai / Hadir",
+        "statusBadge": "crit",
+        "isDone": true,
         "isReschedule": false,
         "dp": 250000.0,
         "sisaPelunasan": 0.0,
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_172",
+        "id": "sc_bk_171",
         "tgl": "2026-12-23",
         "waktu": "11:00",
         "studio": "Studio 1",
@@ -188635,19 +188701,19 @@
         "admin": "IN",
         "noHp": "dp 100",
         "manual": false,
-        "color": "HIJAU",
-        "statusColor": "hijau",
-        "statusSesi": "confirmed",
-        "statusLabel": "Terjadwal",
-        "statusBadge": "prog",
-        "isDone": false,
+        "color": "BIRU",
+        "statusColor": "biru",
+        "statusSesi": "done",
+        "statusLabel": "Selesai / Hadir",
+        "statusBadge": "crit",
+        "isDone": true,
         "isReschedule": false,
         "dp": 100000.0,
         "sisaPelunasan": 250000.0,
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_173",
+        "id": "sc_bk_172",
         "tgl": "2026-12-23",
         "waktu": "12:30",
         "studio": "Studio 1",
@@ -188660,44 +188726,19 @@
         "admin": "IN",
         "noHp": "dp 100 wooden",
         "manual": false,
-        "color": "HIJAU",
-        "statusColor": "hijau",
-        "statusSesi": "confirmed",
-        "statusLabel": "Terjadwal",
-        "statusBadge": "prog",
-        "isDone": false,
+        "color": "BIRU",
+        "statusColor": "biru",
+        "statusSesi": "done",
+        "statusLabel": "Selesai / Hadir",
+        "statusBadge": "crit",
+        "isDone": true,
         "isReschedule": false,
         "dp": 100000.0,
         "sisaPelunasan": 75000.0,
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_174",
-        "tgl": "2026-12-23",
-        "waktu": "13:20",
-        "studio": "Studio 1",
-        "studioNama": "Studio 1",
-        "nama": "andri",
-        "paket": "Graduation Premium",
-        "paketRaw": "Graduation Premium",
-        "jmlOrang": 1,
-        "harga": 500000.0,
-        "admin": "AL",
-        "noHp": "dp 100 wooden",
-        "manual": false,
-        "color": "HIJAU",
-        "statusColor": "hijau",
-        "statusSesi": "confirmed",
-        "statusLabel": "Terjadwal",
-        "statusBadge": "prog",
-        "isDone": false,
-        "isReschedule": false,
-        "dp": 100000.0,
-        "sisaPelunasan": 400000.0,
-        "kategori": "Studio Reguler"
-      },
-      {
-        "id": "sc_bk_175",
+        "id": "sc_bk_173",
         "tgl": "2026-12-23",
         "waktu": "15:20",
         "studio": "Studio 1",
@@ -188722,7 +188763,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_176",
+        "id": "sc_bk_174",
         "tgl": "2026-12-23",
         "waktu": "16:40",
         "studio": "Studio 1",
@@ -188747,7 +188788,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_177",
+        "id": "sc_bk_175",
         "tgl": "2026-12-23",
         "waktu": "17:20",
         "studio": "Studio 1",
@@ -188772,7 +188813,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_178",
+        "id": "sc_bk_176",
         "tgl": "2026-12-24",
         "waktu": "10:00",
         "studio": "Studio 1",
@@ -188797,7 +188838,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_179",
+        "id": "sc_bk_177",
         "tgl": "2026-12-24",
         "waktu": "11:00",
         "studio": "Studio 1",
@@ -188822,7 +188863,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_180",
+        "id": "sc_bk_178",
         "tgl": "2026-12-24",
         "waktu": "13:00",
         "studio": "Studio 1",
@@ -188847,7 +188888,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_181",
+        "id": "sc_bk_179",
         "tgl": "2026-12-25",
         "waktu": "09:30",
         "studio": "Studio 1",
@@ -188872,7 +188913,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_182",
+        "id": "sc_bk_180",
         "tgl": "2026-12-25",
         "waktu": "13:40",
         "studio": "Studio 1",
@@ -188897,7 +188938,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_183",
+        "id": "sc_bk_181",
         "tgl": "2026-12-26",
         "waktu": "09:30",
         "studio": "Studio 1",
@@ -188922,7 +188963,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_184",
+        "id": "sc_bk_182",
         "tgl": "2026-12-26",
         "waktu": "10:30",
         "studio": "Studio 1",
@@ -188947,7 +188988,32 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_185",
+        "id": "sc_bk_183",
+        "tgl": "2026-12-26",
+        "waktu": "13:00",
+        "studio": "Studio 1",
+        "studioNama": "Studio 1",
+        "nama": "Atha",
+        "paket": "Large Group",
+        "paketRaw": "LG 21",
+        "jmlOrang": 21,
+        "harga": 525000.0,
+        "admin": "AL",
+        "noHp": "dp 100",
+        "manual": false,
+        "color": "HIJAU",
+        "statusColor": "hijau",
+        "statusSesi": "confirmed",
+        "statusLabel": "Terjadwal",
+        "statusBadge": "prog",
+        "isDone": false,
+        "isReschedule": false,
+        "dp": 100000.0,
+        "sisaPelunasan": 425000.0,
+        "kategori": "Studio Reguler"
+      },
+      {
+        "id": "sc_bk_184",
         "tgl": "2026-12-26",
         "waktu": "15:00",
         "studio": "Studio 1",
@@ -188972,7 +189038,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_186",
+        "id": "sc_bk_185",
         "tgl": "2026-12-27",
         "waktu": "10:00",
         "studio": "Studio 1",
@@ -188997,7 +189063,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_187",
+        "id": "sc_bk_186",
         "tgl": "2026-12-28",
         "waktu": "10:30",
         "studio": "Studio 1",
@@ -189019,6 +189085,31 @@
         "isReschedule": false,
         "dp": 0.0,
         "sisaPelunasan": 675000.0,
+        "kategori": "Studio Reguler"
+      },
+      {
+        "id": "sc_bk_187",
+        "tgl": "2026-12-28",
+        "waktu": "11:30",
+        "studio": "Studio 1",
+        "studioNama": "Studio 1",
+        "nama": "Aulia",
+        "paket": "Large Group",
+        "paketRaw": "LG 27",
+        "jmlOrang": 27,
+        "harga": 675000.0,
+        "admin": "AL",
+        "noHp": "dp 100",
+        "manual": false,
+        "color": "HIJAU",
+        "statusColor": "hijau",
+        "statusSesi": "confirmed",
+        "statusLabel": "Terjadwal",
+        "statusBadge": "prog",
+        "isDone": false,
+        "isReschedule": false,
+        "dp": 100000.0,
+        "sisaPelunasan": 575000.0,
         "kategori": "Studio Reguler"
       },
       {
@@ -233299,14 +233390,14 @@
       },
       "2026": {
         "year": "2026",
-        "omzet": 988643450,
+        "omzet": 989268450,
         "cash": 303121000,
-        "transfer": 685522450,
+        "transfer": 686147450,
         "cogs": 162868000,
         "opex": 217908745,
         "outcome": 380776745,
-        "nettProfit": 607866705,
-        "margin": 61.48,
+        "nettProfit": 608491705,
+        "margin": 61.51,
         "months": [
           {
             "month": 1,
@@ -241179,14 +241270,14 @@
           {
             "month": 12,
             "name": "Desember",
-            "omzet": 87385000,
+            "omzet": 88010000,
             "cash": 13470000,
-            "transfer": 73915000,
+            "transfer": 74540000,
             "cogs": 3289500,
             "opex": 8731000,
             "outcome": 12020500,
-            "nettProfit": 75364500,
-            "margin": 86.24,
+            "nettProfit": 75989500,
+            "margin": 86.34,
             "ads": 2000000,
             "rekapItems": [],
             "pembagian": {
@@ -241349,6 +241440,13 @@
                 "cash": 2875000,
                 "transfer": 2335000,
                 "total": 5210000
+              },
+              {
+                "tgl": "2026-12-23",
+                "day": 23,
+                "cash": 0,
+                "transfer": 625000,
+                "total": 625000
               }
             ],
             "expenses": [
@@ -276817,6 +276915,71 @@
           "pembayaran": "DP",
           "admin": "INDAH",
           "fotografer": ""
+        },
+        {
+          "id": "or_391",
+          "tanggal": "2026-12-23",
+          "client": "Aulia",
+          "paket": "Large Group",
+          "tanggalFoto": "2026-12-28",
+          "cash": 0.0,
+          "transfer": 100000.0,
+          "total": 100000.0,
+          "pembayaran": "DP",
+          "admin": "AMEL",
+          "fotografer": ""
+        },
+        {
+          "id": "or_392",
+          "tanggal": "2026-12-23",
+          "client": "Isnaenira",
+          "paket": "Large Group",
+          "tanggalFoto": "2026-12-23",
+          "cash": 0.0,
+          "transfer": 100000.0,
+          "total": 100000.0,
+          "pembayaran": "Lunas",
+          "admin": "AMEL",
+          "fotografer": "SAKA"
+        },
+        {
+          "id": "or_393",
+          "tanggal": "2026-12-23",
+          "client": "Asih",
+          "paket": "Maternity",
+          "tanggalFoto": "2026-12-23",
+          "cash": 0.0,
+          "transfer": 250000.0,
+          "total": 250000.0,
+          "pembayaran": "Lunas",
+          "admin": "AMEL",
+          "fotografer": "SAKA"
+        },
+        {
+          "id": "or_394",
+          "tanggal": "2026-12-23",
+          "client": "Amilah",
+          "paket": "Large Group",
+          "tanggalFoto": "2026-12-23",
+          "cash": 0.0,
+          "transfer": 75000.0,
+          "total": 75000.0,
+          "pembayaran": "Lunas",
+          "admin": "AMEL",
+          "fotografer": "SAKA"
+        },
+        {
+          "id": "or_395",
+          "tanggal": "2026-12-23",
+          "client": "Atha",
+          "paket": "Large Group",
+          "tanggalFoto": "2026-12-26",
+          "cash": 0.0,
+          "transfer": 100000.0,
+          "total": 100000.0,
+          "pembayaran": "DP",
+          "admin": "AMEL",
+          "fotografer": ""
         }
       ],
       "shifts": [
@@ -277351,23 +277514,35 @@
         {
           "id": "sh_89",
           "tanggal": "2026-12-23",
-          "nama": "INDAH",
+          "nama": "AMEL",
           "slot": 1
         },
         {
           "id": "sh_90",
-          "tanggal": "2026-12-24",
+          "tanggal": "2026-12-23",
           "nama": "INDAH",
           "slot": 1
         },
         {
           "id": "sh_91",
+          "tanggal": "2026-12-23",
+          "nama": "SAKA",
+          "slot": 1
+        },
+        {
+          "id": "sh_92",
+          "tanggal": "2026-12-24",
+          "nama": "INDAH",
+          "slot": 1
+        },
+        {
+          "id": "sh_93",
           "tanggal": "2026-12-25",
           "nama": "INDAH",
           "slot": 1
         },
         {
-          "id": "sh_92",
+          "id": "sh_94",
           "tanggal": "2026-12-25",
           "nama": "INDAH",
           "slot": 1
@@ -277711,9 +277886,9 @@
           "id": "ld_23",
           "tanggal": "2026-12-23",
           "leads": 0.0,
-          "dp": 0.0,
-          "sesiFoto": 0.0,
-          "transaksi": 0.0
+          "dp": 2.0,
+          "sesiFoto": 3.0,
+          "transaksi": 5.0
         },
         {
           "id": "ld_24",
@@ -277809,30 +277984,32 @@
           "id": "kp_3",
           "nama": "INDAH",
           "role": "Admin 1",
-          "hariDinilai": 16,
+          "hariDinilai": 18,
           "disiplin": 5.0,
           "akurasi": 5.0,
           "sop": 5.0,
           "client": 5.0,
-          "produktivitas": 5.0,
+          "produktivitas": 4.89,
           "referral": 0
         },
         {
           "id": "kp_4",
           "nama": "SAKA",
           "role": "Fotografer 2",
-          "hariDinilai": 17,
-          "disiplin": 4.65,
-          "akurasi": 4.94,
-          "sop": 4.76,
-          "client": 4.94,
-          "produktivitas": 4.59,
+          "hariDinilai": 19,
+          "disiplin": 4.68,
+          "akurasi": 4.95,
+          "sop": 4.79,
+          "client": 4.95,
+          "produktivitas": 4.53,
           "referral": 0
         }
       ],
       "kpi_raw": {
         "INDAH": {
           "disiplin": [
+            5.0,
+            5.0,
             5.0,
             5.0,
             5.0,
@@ -277866,9 +278043,13 @@
             5.0,
             5.0,
             5.0,
+            5.0,
+            5.0,
             5.0
           ],
           "sop": [
+            5.0,
+            5.0,
             5.0,
             5.0,
             5.0,
@@ -277902,6 +278083,8 @@
             5.0,
             5.0,
             5.0,
+            5.0,
+            5.0,
             5.0
           ],
           "produktivitas": [
@@ -277920,7 +278103,9 @@
             5.0,
             5.0,
             5.0,
-            5.0
+            5.0,
+            4.0,
+            4.0
           ]
         },
         "AMEL": {
@@ -278043,7 +278228,9 @@
             5.0,
             4.0,
             4.0,
-            4.0
+            4.0,
+            5.0,
+            5.0
           ],
           "akurasi": [
             5.0,
@@ -278062,7 +278249,9 @@
             5.0,
             5.0,
             5.0,
-            4.0
+            4.0,
+            5.0,
+            5.0
           ],
           "sop": [
             5.0,
@@ -278081,7 +278270,9 @@
             5.0,
             5.0,
             5.0,
-            4.0
+            4.0,
+            5.0,
+            5.0
           ],
           "client": [
             5.0,
@@ -278100,7 +278291,9 @@
             5.0,
             5.0,
             5.0,
-            4.0
+            4.0,
+            5.0,
+            5.0
           ],
           "produktivitas": [
             5.0,
@@ -278118,6 +278311,8 @@
             4.0,
             5.0,
             5.0,
+            4.0,
+            4.0,
             4.0,
             4.0
           ]
@@ -278220,8 +278415,8 @@
           ]
         }
       },
-      "cutoff": "2026-12-22",
-      "hariBerjalan": 22
+      "cutoff": "2026-12-23",
+      "hariBerjalan": 23
     }
   },
   "pipelineByMonth": {
@@ -297861,15 +298056,15 @@
     "2026-12": {
       "bulan": "2026-12",
       "totalBookings": 218,
-      "potentialOmzet": 92400000.0,
+      "potentialOmzet": 92100000.0,
       "totalDp": 21220000.0,
-      "estimateCashIn": 7600000.0,
-      "remainingCashIn": 7600000.0,
-      "totalPipelineCashIn": 71180000.0,
+      "estimateCashIn": 7875000.0,
+      "remainingCashIn": 7875000.0,
+      "totalPipelineCashIn": 70880000.0,
       "breakdown": {
         "reguler": {
           "sesi": 191,
-          "nilai": 83225000.0,
+          "nilai": 82925000.0,
           "dp": 18470000.0
         },
         "wisudaUnsoed15Des": {
@@ -297880,21 +298075,21 @@
       },
       "statusBreakdown": {
         "done": {
-          "sesi": 192,
-          "nilai": 80900000.0,
-          "dp": 19170000.0,
-          "cashIn": 61980000.0
+          "sesi": 195,
+          "nilai": 81675000.0,
+          "dp": 19620000.0,
+          "cashIn": 62305000.0
         },
         "confirmed": {
-          "sesi": 21,
-          "nilai": 9350000.0,
-          "dp": 1750000.0,
-          "cashIn": 7600000.0
+          "sesi": 19,
+          "nilai": 9275000.0,
+          "dp": 1400000.0,
+          "cashIn": 7875000.0
         },
         "reschedule": {
-          "sesi": 5,
-          "nilai": 2150000.0,
-          "dp": 300000.0,
+          "sesi": 4,
+          "nilai": 1150000.0,
+          "dp": 200000.0,
           "cashIn": 0.0
         }
       },
@@ -300102,31 +300297,6 @@
         {
           "id": "sc_bk_89",
           "tgl": "2026-12-13",
-          "waktu": "09:30",
-          "studio": "Studio 1",
-          "studioNama": "Studio 1",
-          "nama": "Yumna",
-          "paket": "Large Group",
-          "paketRaw": "LG 40",
-          "jmlOrang": 40,
-          "harga": 1000000.0,
-          "admin": "AL",
-          "noHp": "dp 100",
-          "manual": false,
-          "color": "ORANGE",
-          "statusColor": "orange",
-          "statusSesi": "reschedule",
-          "statusLabel": "Reschedule / Kendala",
-          "statusBadge": "warn",
-          "isDone": false,
-          "isReschedule": true,
-          "dp": 100000.0,
-          "sisaPelunasan": 0.0,
-          "kategori": "Studio Reguler"
-        },
-        {
-          "id": "sc_bk_90",
-          "tgl": "2026-12-13",
           "waktu": "12:30",
           "studio": "Studio 1",
           "studioNama": "Studio 1",
@@ -300150,7 +300320,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_91",
+          "id": "sc_bk_90",
           "tgl": "2026-12-13",
           "waktu": "14:20",
           "studio": "Studio 1",
@@ -300175,7 +300345,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_92",
+          "id": "sc_bk_91",
           "tgl": "2026-12-13",
           "waktu": "15:20",
           "studio": "Studio 1",
@@ -300200,7 +300370,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_93",
+          "id": "sc_bk_92",
           "tgl": "2026-12-13",
           "waktu": "17:20",
           "studio": "Studio 1",
@@ -300225,7 +300395,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_94",
+          "id": "sc_bk_93",
           "tgl": "2026-12-13",
           "waktu": "18:00",
           "studio": "Studio 1",
@@ -300250,7 +300420,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_95",
+          "id": "sc_bk_94",
           "tgl": "2026-12-13",
           "waktu": "18:20",
           "studio": "Studio 1",
@@ -300275,7 +300445,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_96",
+          "id": "sc_bk_95",
           "tgl": "2026-12-13",
           "waktu": "18:40",
           "studio": "Studio 1",
@@ -300300,7 +300470,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_97",
+          "id": "sc_bk_96",
           "tgl": "2026-12-13",
           "waktu": "19:20",
           "studio": "Studio 1",
@@ -300325,7 +300495,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_98",
+          "id": "sc_bk_97",
           "tgl": "2026-12-14",
           "waktu": "10:00",
           "studio": "Studio 1",
@@ -300350,7 +300520,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_99",
+          "id": "sc_bk_98",
           "tgl": "2026-12-14",
           "waktu": "12:30",
           "studio": "Studio 1",
@@ -300375,7 +300545,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_100",
+          "id": "sc_bk_99",
           "tgl": "2026-12-14",
           "waktu": "14:20",
           "studio": "Studio 1",
@@ -300400,7 +300570,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_101",
+          "id": "sc_bk_100",
           "tgl": "2026-12-14",
           "waktu": "15:00",
           "studio": "Studio 1",
@@ -300425,7 +300595,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_102",
+          "id": "sc_bk_101",
           "tgl": "2026-12-14",
           "waktu": "16:00",
           "studio": "Studio 1",
@@ -300450,7 +300620,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_103",
+          "id": "sc_bk_102",
           "tgl": "2026-12-14",
           "waktu": "17:20",
           "studio": "Studio 1",
@@ -300475,7 +300645,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_104",
+          "id": "sc_bk_103",
           "tgl": "2026-12-14",
           "waktu": "18:00",
           "studio": "Studio 1",
@@ -300500,7 +300670,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_105",
+          "id": "sc_bk_104",
           "tgl": "2026-12-14",
           "waktu": "19:20",
           "studio": "Studio 1",
@@ -301227,7 +301397,7 @@
           "isReschedule": false
         },
         {
-          "id": "sc_bk_106",
+          "id": "sc_bk_105",
           "tgl": "2026-12-16",
           "waktu": "12:30",
           "studio": "Studio 1",
@@ -301252,7 +301422,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_107",
+          "id": "sc_bk_106",
           "tgl": "2026-12-16",
           "waktu": "13:20",
           "studio": "Studio 1",
@@ -301277,7 +301447,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_108",
+          "id": "sc_bk_107",
           "tgl": "2026-12-16",
           "waktu": "14:00",
           "studio": "Studio 1",
@@ -301302,7 +301472,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_109",
+          "id": "sc_bk_108",
           "tgl": "2026-12-16",
           "waktu": "15:20",
           "studio": "Studio 1",
@@ -301327,7 +301497,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_110",
+          "id": "sc_bk_109",
           "tgl": "2026-12-16",
           "waktu": "16:00",
           "studio": "Studio 1",
@@ -301352,7 +301522,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_111",
+          "id": "sc_bk_110",
           "tgl": "2026-12-16",
           "waktu": "17:00",
           "studio": "Studio 1",
@@ -301377,7 +301547,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_112",
+          "id": "sc_bk_111",
           "tgl": "2026-12-16",
           "waktu": "17:40",
           "studio": "Studio 1",
@@ -301402,7 +301572,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_113",
+          "id": "sc_bk_112",
           "tgl": "2026-12-16",
           "waktu": "18:20",
           "studio": "Studio 1",
@@ -301427,7 +301597,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_114",
+          "id": "sc_bk_113",
           "tgl": "2026-12-17",
           "waktu": "11:00",
           "studio": "Studio 1",
@@ -301452,7 +301622,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_115",
+          "id": "sc_bk_114",
           "tgl": "2026-12-17",
           "waktu": "12:00",
           "studio": "Studio 1",
@@ -301477,7 +301647,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_116",
+          "id": "sc_bk_115",
           "tgl": "2026-12-17",
           "waktu": "13:00",
           "studio": "Studio 1",
@@ -301502,7 +301672,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_117",
+          "id": "sc_bk_116",
           "tgl": "2026-12-17",
           "waktu": "14:00",
           "studio": "Studio 1",
@@ -301527,7 +301697,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_118",
+          "id": "sc_bk_117",
           "tgl": "2026-12-17",
           "waktu": "14:40",
           "studio": "Studio 1",
@@ -301552,7 +301722,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_119",
+          "id": "sc_bk_118",
           "tgl": "2026-12-17",
           "waktu": "17:40",
           "studio": "Studio 1",
@@ -301577,7 +301747,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_120",
+          "id": "sc_bk_119",
           "tgl": "2026-12-17",
           "waktu": "18:20",
           "studio": "Studio 1",
@@ -301602,7 +301772,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_121",
+          "id": "sc_bk_120",
           "tgl": "2026-12-17",
           "waktu": "19:00",
           "studio": "Studio 1",
@@ -301627,7 +301797,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_122",
+          "id": "sc_bk_121",
           "tgl": "2026-12-17",
           "waktu": "19:40",
           "studio": "Studio 1",
@@ -301652,7 +301822,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_123",
+          "id": "sc_bk_122",
           "tgl": "2026-12-18",
           "waktu": "09:30",
           "studio": "Studio 1",
@@ -301677,7 +301847,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_124",
+          "id": "sc_bk_123",
           "tgl": "2026-12-18",
           "waktu": "10:30",
           "studio": "Studio 1",
@@ -301702,7 +301872,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_125",
+          "id": "sc_bk_124",
           "tgl": "2026-12-18",
           "waktu": "13:00",
           "studio": "Studio 1",
@@ -301727,7 +301897,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_126",
+          "id": "sc_bk_125",
           "tgl": "2026-12-18",
           "waktu": "14:00",
           "studio": "Studio 1",
@@ -301752,7 +301922,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_127",
+          "id": "sc_bk_126",
           "tgl": "2026-12-18",
           "waktu": "14:40",
           "studio": "Studio 1",
@@ -301777,7 +301947,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_128",
+          "id": "sc_bk_127",
           "tgl": "2026-12-18",
           "waktu": "16:20",
           "studio": "Studio 1",
@@ -301802,7 +301972,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_129",
+          "id": "sc_bk_128",
           "tgl": "2026-12-18",
           "waktu": "17:00",
           "studio": "Studio 1",
@@ -301827,7 +301997,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_130",
+          "id": "sc_bk_129",
           "tgl": "2026-12-18",
           "waktu": "18:20",
           "studio": "Studio 1",
@@ -301852,7 +302022,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_131",
+          "id": "sc_bk_130",
           "tgl": "2026-12-18",
           "waktu": "20:00",
           "studio": "Studio 1",
@@ -301877,7 +302047,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_132",
+          "id": "sc_bk_131",
           "tgl": "2026-12-19",
           "waktu": "10:00",
           "studio": "Studio 1",
@@ -301902,7 +302072,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_133",
+          "id": "sc_bk_132",
           "tgl": "2026-12-19",
           "waktu": "12:30",
           "studio": "Studio 1",
@@ -301927,7 +302097,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_134",
+          "id": "sc_bk_133",
           "tgl": "2026-12-19",
           "waktu": "13:20",
           "studio": "Studio 1",
@@ -301952,7 +302122,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_135",
+          "id": "sc_bk_134",
           "tgl": "2026-12-19",
           "waktu": "15:00",
           "studio": "Studio 1",
@@ -301977,7 +302147,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_136",
+          "id": "sc_bk_135",
           "tgl": "2026-12-19",
           "waktu": "16:00",
           "studio": "Studio 1",
@@ -302002,7 +302172,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_137",
+          "id": "sc_bk_136",
           "tgl": "2026-12-19",
           "waktu": "17:20",
           "studio": "Studio 1",
@@ -302027,7 +302197,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_138",
+          "id": "sc_bk_137",
           "tgl": "2026-12-20",
           "waktu": "09:30",
           "studio": "Studio 1",
@@ -302052,7 +302222,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_139",
+          "id": "sc_bk_138",
           "tgl": "2026-12-20",
           "waktu": "11:00",
           "studio": "Studio 1",
@@ -302077,7 +302247,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_140",
+          "id": "sc_bk_139",
           "tgl": "2026-12-20",
           "waktu": "12:00",
           "studio": "Studio 1",
@@ -302102,7 +302272,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_141",
+          "id": "sc_bk_140",
           "tgl": "2026-12-20",
           "waktu": "13:00",
           "studio": "Studio 1",
@@ -302127,7 +302297,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_142",
+          "id": "sc_bk_141",
           "tgl": "2026-12-20",
           "waktu": "13:40",
           "studio": "Studio 1",
@@ -302152,7 +302322,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_143",
+          "id": "sc_bk_142",
           "tgl": "2026-12-20",
           "waktu": "14:20",
           "studio": "Studio 1",
@@ -302177,7 +302347,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_144",
+          "id": "sc_bk_143",
           "tgl": "2026-12-20",
           "waktu": "15:00",
           "studio": "Studio 1",
@@ -302202,7 +302372,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_145",
+          "id": "sc_bk_144",
           "tgl": "2026-12-20",
           "waktu": "15:40",
           "studio": "Studio 1",
@@ -302227,7 +302397,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_146",
+          "id": "sc_bk_145",
           "tgl": "2026-12-20",
           "waktu": "16:40",
           "studio": "Studio 1",
@@ -302252,7 +302422,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_147",
+          "id": "sc_bk_146",
           "tgl": "2026-12-20",
           "waktu": "17:20",
           "studio": "Studio 1",
@@ -302277,7 +302447,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_148",
+          "id": "sc_bk_147",
           "tgl": "2026-12-20",
           "waktu": "19:00",
           "studio": "Studio 1",
@@ -302302,7 +302472,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_149",
+          "id": "sc_bk_148",
           "tgl": "2026-12-20",
           "waktu": "20:00",
           "studio": "Studio 1",
@@ -302327,7 +302497,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_150",
+          "id": "sc_bk_149",
           "tgl": "2026-12-21",
           "waktu": "09:30",
           "studio": "Studio 1",
@@ -302352,7 +302522,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_151",
+          "id": "sc_bk_150",
           "tgl": "2026-12-21",
           "waktu": "10:30",
           "studio": "Studio 1",
@@ -302377,7 +302547,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_152",
+          "id": "sc_bk_151",
           "tgl": "2026-12-21",
           "waktu": "11:30",
           "studio": "Studio 1",
@@ -302402,7 +302572,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_153",
+          "id": "sc_bk_152",
           "tgl": "2026-12-21",
           "waktu": "12:00",
           "studio": "Studio 1",
@@ -302427,7 +302597,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_154",
+          "id": "sc_bk_153",
           "tgl": "2026-12-21",
           "waktu": "14:40",
           "studio": "Studio 1",
@@ -302452,7 +302622,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_155",
+          "id": "sc_bk_154",
           "tgl": "2026-12-21",
           "waktu": "16:00",
           "studio": "Studio 1",
@@ -302477,7 +302647,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_156",
+          "id": "sc_bk_155",
           "tgl": "2026-12-21",
           "waktu": "17:00",
           "studio": "Studio 1",
@@ -302502,7 +302672,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_157",
+          "id": "sc_bk_156",
           "tgl": "2026-12-21",
           "waktu": "17:40",
           "studio": "Studio 1",
@@ -302527,7 +302697,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_158",
+          "id": "sc_bk_157",
           "tgl": "2026-12-21",
           "waktu": "18:20",
           "studio": "Studio 1",
@@ -302552,7 +302722,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_159",
+          "id": "sc_bk_158",
           "tgl": "2026-12-21",
           "waktu": "19:00",
           "studio": "Studio 1",
@@ -302577,7 +302747,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_160",
+          "id": "sc_bk_159",
           "tgl": "2026-12-21",
           "waktu": "19:40",
           "studio": "Studio 1",
@@ -302602,7 +302772,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_161",
+          "id": "sc_bk_160",
           "tgl": "2026-12-22",
           "waktu": "10:00",
           "studio": "Studio 1",
@@ -302627,7 +302797,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_162",
+          "id": "sc_bk_161",
           "tgl": "2026-12-22",
           "waktu": "13:20",
           "studio": "Studio 1",
@@ -302652,7 +302822,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_163",
+          "id": "sc_bk_162",
           "tgl": "2026-12-22",
           "waktu": "14:20",
           "studio": "Studio 1",
@@ -302677,7 +302847,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_170",
+          "id": "sc_bk_169",
           "tgl": "2026-12-22",
           "waktu": "14:40",
           "studio": "Studio 2",
@@ -302702,7 +302872,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_164",
+          "id": "sc_bk_163",
           "tgl": "2026-12-22",
           "waktu": "15:00",
           "studio": "Studio 1",
@@ -302727,7 +302897,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_165",
+          "id": "sc_bk_164",
           "tgl": "2026-12-22",
           "waktu": "16:00",
           "studio": "Studio 1",
@@ -302752,7 +302922,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_166",
+          "id": "sc_bk_165",
           "tgl": "2026-12-22",
           "waktu": "17:00",
           "studio": "Studio 1",
@@ -302777,7 +302947,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_167",
+          "id": "sc_bk_166",
           "tgl": "2026-12-22",
           "waktu": "18:00",
           "studio": "Studio 1",
@@ -302802,7 +302972,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_168",
+          "id": "sc_bk_167",
           "tgl": "2026-12-22",
           "waktu": "18:40",
           "studio": "Studio 1",
@@ -302827,7 +302997,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_169",
+          "id": "sc_bk_168",
           "tgl": "2026-12-22",
           "waktu": "20:00",
           "studio": "Studio 1",
@@ -302852,7 +303022,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_171",
+          "id": "sc_bk_170",
           "tgl": "2026-12-23",
           "waktu": "10:00",
           "studio": "Studio 1",
@@ -302865,19 +303035,19 @@
           "admin": "IN",
           "noHp": "lunas limbo",
           "manual": false,
-          "color": "HIJAU",
-          "statusColor": "hijau",
-          "statusSesi": "confirmed",
-          "statusLabel": "Terjadwal",
-          "statusBadge": "prog",
-          "isDone": false,
+          "color": "BIRU",
+          "statusColor": "biru",
+          "statusSesi": "done",
+          "statusLabel": "Selesai / Hadir",
+          "statusBadge": "crit",
+          "isDone": true,
           "isReschedule": false,
           "dp": 250000.0,
           "sisaPelunasan": 0.0,
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_172",
+          "id": "sc_bk_171",
           "tgl": "2026-12-23",
           "waktu": "11:00",
           "studio": "Studio 1",
@@ -302890,19 +303060,19 @@
           "admin": "IN",
           "noHp": "dp 100",
           "manual": false,
-          "color": "HIJAU",
-          "statusColor": "hijau",
-          "statusSesi": "confirmed",
-          "statusLabel": "Terjadwal",
-          "statusBadge": "prog",
-          "isDone": false,
+          "color": "BIRU",
+          "statusColor": "biru",
+          "statusSesi": "done",
+          "statusLabel": "Selesai / Hadir",
+          "statusBadge": "crit",
+          "isDone": true,
           "isReschedule": false,
           "dp": 100000.0,
           "sisaPelunasan": 250000.0,
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_173",
+          "id": "sc_bk_172",
           "tgl": "2026-12-23",
           "waktu": "12:30",
           "studio": "Studio 1",
@@ -302915,44 +303085,19 @@
           "admin": "IN",
           "noHp": "dp 100 wooden",
           "manual": false,
-          "color": "HIJAU",
-          "statusColor": "hijau",
-          "statusSesi": "confirmed",
-          "statusLabel": "Terjadwal",
-          "statusBadge": "prog",
-          "isDone": false,
+          "color": "BIRU",
+          "statusColor": "biru",
+          "statusSesi": "done",
+          "statusLabel": "Selesai / Hadir",
+          "statusBadge": "crit",
+          "isDone": true,
           "isReschedule": false,
           "dp": 100000.0,
           "sisaPelunasan": 75000.0,
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_174",
-          "tgl": "2026-12-23",
-          "waktu": "13:20",
-          "studio": "Studio 1",
-          "studioNama": "Studio 1",
-          "nama": "andri",
-          "paket": "Graduation Premium",
-          "paketRaw": "Graduation Premium",
-          "jmlOrang": 1,
-          "harga": 500000.0,
-          "admin": "AL",
-          "noHp": "dp 100 wooden",
-          "manual": false,
-          "color": "HIJAU",
-          "statusColor": "hijau",
-          "statusSesi": "confirmed",
-          "statusLabel": "Terjadwal",
-          "statusBadge": "prog",
-          "isDone": false,
-          "isReschedule": false,
-          "dp": 100000.0,
-          "sisaPelunasan": 400000.0,
-          "kategori": "Studio Reguler"
-        },
-        {
-          "id": "sc_bk_175",
+          "id": "sc_bk_173",
           "tgl": "2026-12-23",
           "waktu": "15:20",
           "studio": "Studio 1",
@@ -302977,7 +303122,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_176",
+          "id": "sc_bk_174",
           "tgl": "2026-12-23",
           "waktu": "16:40",
           "studio": "Studio 1",
@@ -303002,7 +303147,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_177",
+          "id": "sc_bk_175",
           "tgl": "2026-12-23",
           "waktu": "17:20",
           "studio": "Studio 1",
@@ -303027,7 +303172,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_178",
+          "id": "sc_bk_176",
           "tgl": "2026-12-24",
           "waktu": "10:00",
           "studio": "Studio 1",
@@ -303052,7 +303197,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_179",
+          "id": "sc_bk_177",
           "tgl": "2026-12-24",
           "waktu": "11:00",
           "studio": "Studio 1",
@@ -303077,7 +303222,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_180",
+          "id": "sc_bk_178",
           "tgl": "2026-12-24",
           "waktu": "13:00",
           "studio": "Studio 1",
@@ -303102,7 +303247,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_181",
+          "id": "sc_bk_179",
           "tgl": "2026-12-25",
           "waktu": "09:30",
           "studio": "Studio 1",
@@ -303127,7 +303272,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_182",
+          "id": "sc_bk_180",
           "tgl": "2026-12-25",
           "waktu": "13:40",
           "studio": "Studio 1",
@@ -303152,7 +303297,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_183",
+          "id": "sc_bk_181",
           "tgl": "2026-12-26",
           "waktu": "09:30",
           "studio": "Studio 1",
@@ -303177,7 +303322,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_184",
+          "id": "sc_bk_182",
           "tgl": "2026-12-26",
           "waktu": "10:30",
           "studio": "Studio 1",
@@ -303202,7 +303347,32 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_185",
+          "id": "sc_bk_183",
+          "tgl": "2026-12-26",
+          "waktu": "13:00",
+          "studio": "Studio 1",
+          "studioNama": "Studio 1",
+          "nama": "Atha",
+          "paket": "Large Group",
+          "paketRaw": "LG 21",
+          "jmlOrang": 21,
+          "harga": 525000.0,
+          "admin": "AL",
+          "noHp": "dp 100",
+          "manual": false,
+          "color": "HIJAU",
+          "statusColor": "hijau",
+          "statusSesi": "confirmed",
+          "statusLabel": "Terjadwal",
+          "statusBadge": "prog",
+          "isDone": false,
+          "isReschedule": false,
+          "dp": 100000.0,
+          "sisaPelunasan": 425000.0,
+          "kategori": "Studio Reguler"
+        },
+        {
+          "id": "sc_bk_184",
           "tgl": "2026-12-26",
           "waktu": "15:00",
           "studio": "Studio 1",
@@ -303227,7 +303397,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_186",
+          "id": "sc_bk_185",
           "tgl": "2026-12-27",
           "waktu": "10:00",
           "studio": "Studio 1",
@@ -303252,7 +303422,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_187",
+          "id": "sc_bk_186",
           "tgl": "2026-12-28",
           "waktu": "10:30",
           "studio": "Studio 1",
@@ -303274,6 +303444,31 @@
           "isReschedule": false,
           "dp": 0.0,
           "sisaPelunasan": 675000.0,
+          "kategori": "Studio Reguler"
+        },
+        {
+          "id": "sc_bk_187",
+          "tgl": "2026-12-28",
+          "waktu": "11:30",
+          "studio": "Studio 1",
+          "studioNama": "Studio 1",
+          "nama": "Aulia",
+          "paket": "Large Group",
+          "paketRaw": "LG 27",
+          "jmlOrang": 27,
+          "harga": 675000.0,
+          "admin": "AL",
+          "noHp": "dp 100",
+          "manual": false,
+          "color": "HIJAU",
+          "statusColor": "hijau",
+          "statusSesi": "confirmed",
+          "statusLabel": "Terjadwal",
+          "statusBadge": "prog",
+          "isDone": false,
+          "isReschedule": false,
+          "dp": 100000.0,
+          "sisaPelunasan": 575000.0,
           "kategori": "Studio Reguler"
         },
         {
@@ -312463,6 +312658,71 @@
         "pembayaran": "DP",
         "admin": "INDAH",
         "fotografer": ""
+      },
+      {
+        "id": "or_391",
+        "tanggal": "2026-12-23",
+        "client": "Aulia",
+        "paket": "Large Group",
+        "tanggalFoto": "2026-12-28",
+        "cash": 0.0,
+        "transfer": 100000.0,
+        "total": 100000.0,
+        "pembayaran": "DP",
+        "admin": "AMEL",
+        "fotografer": ""
+      },
+      {
+        "id": "or_392",
+        "tanggal": "2026-12-23",
+        "client": "Isnaenira",
+        "paket": "Large Group",
+        "tanggalFoto": "2026-12-23",
+        "cash": 0.0,
+        "transfer": 100000.0,
+        "total": 100000.0,
+        "pembayaran": "Lunas",
+        "admin": "AMEL",
+        "fotografer": "SAKA"
+      },
+      {
+        "id": "or_393",
+        "tanggal": "2026-12-23",
+        "client": "Asih",
+        "paket": "Maternity",
+        "tanggalFoto": "2026-12-23",
+        "cash": 0.0,
+        "transfer": 250000.0,
+        "total": 250000.0,
+        "pembayaran": "Lunas",
+        "admin": "AMEL",
+        "fotografer": "SAKA"
+      },
+      {
+        "id": "or_394",
+        "tanggal": "2026-12-23",
+        "client": "Amilah",
+        "paket": "Large Group",
+        "tanggalFoto": "2026-12-23",
+        "cash": 0.0,
+        "transfer": 75000.0,
+        "total": 75000.0,
+        "pembayaran": "Lunas",
+        "admin": "AMEL",
+        "fotografer": "SAKA"
+      },
+      {
+        "id": "or_395",
+        "tanggal": "2026-12-23",
+        "client": "Atha",
+        "paket": "Large Group",
+        "tanggalFoto": "2026-12-26",
+        "cash": 0.0,
+        "transfer": 100000.0,
+        "total": 100000.0,
+        "pembayaran": "DP",
+        "admin": "AMEL",
+        "fotografer": ""
       }
     ],
     "shifts": [
@@ -312997,23 +313257,35 @@
       {
         "id": "sh_89",
         "tanggal": "2026-12-23",
-        "nama": "INDAH",
+        "nama": "AMEL",
         "slot": 1
       },
       {
         "id": "sh_90",
-        "tanggal": "2026-12-24",
+        "tanggal": "2026-12-23",
         "nama": "INDAH",
         "slot": 1
       },
       {
         "id": "sh_91",
+        "tanggal": "2026-12-23",
+        "nama": "SAKA",
+        "slot": 1
+      },
+      {
+        "id": "sh_92",
+        "tanggal": "2026-12-24",
+        "nama": "INDAH",
+        "slot": 1
+      },
+      {
+        "id": "sh_93",
         "tanggal": "2026-12-25",
         "nama": "INDAH",
         "slot": 1
       },
       {
-        "id": "sh_92",
+        "id": "sh_94",
         "tanggal": "2026-12-25",
         "nama": "INDAH",
         "slot": 1
@@ -313357,9 +313629,9 @@
         "id": "ld_23",
         "tanggal": "2026-12-23",
         "leads": 0.0,
-        "dp": 0.0,
-        "sesiFoto": 0.0,
-        "transaksi": 0.0
+        "dp": 2.0,
+        "sesiFoto": 3.0,
+        "transaksi": 5.0
       },
       {
         "id": "ld_24",
@@ -313455,30 +313727,32 @@
         "id": "kp_3",
         "nama": "INDAH",
         "role": "Admin 1",
-        "hariDinilai": 16,
+        "hariDinilai": 18,
         "disiplin": 5.0,
         "akurasi": 5.0,
         "sop": 5.0,
         "client": 5.0,
-        "produktivitas": 5.0,
+        "produktivitas": 4.89,
         "referral": 0
       },
       {
         "id": "kp_4",
         "nama": "SAKA",
         "role": "Fotografer 2",
-        "hariDinilai": 17,
-        "disiplin": 4.65,
-        "akurasi": 4.94,
-        "sop": 4.76,
-        "client": 4.94,
-        "produktivitas": 4.59,
+        "hariDinilai": 19,
+        "disiplin": 4.68,
+        "akurasi": 4.95,
+        "sop": 4.79,
+        "client": 4.95,
+        "produktivitas": 4.53,
         "referral": 0
       }
     ],
     "kpi_raw": {
       "INDAH": {
         "disiplin": [
+          5.0,
+          5.0,
           5.0,
           5.0,
           5.0,
@@ -313512,9 +313786,13 @@
           5.0,
           5.0,
           5.0,
+          5.0,
+          5.0,
           5.0
         ],
         "sop": [
+          5.0,
+          5.0,
           5.0,
           5.0,
           5.0,
@@ -313548,6 +313826,8 @@
           5.0,
           5.0,
           5.0,
+          5.0,
+          5.0,
           5.0
         ],
         "produktivitas": [
@@ -313566,7 +313846,9 @@
           5.0,
           5.0,
           5.0,
-          5.0
+          5.0,
+          4.0,
+          4.0
         ]
       },
       "AMEL": {
@@ -313689,7 +313971,9 @@
           5.0,
           4.0,
           4.0,
-          4.0
+          4.0,
+          5.0,
+          5.0
         ],
         "akurasi": [
           5.0,
@@ -313708,7 +313992,9 @@
           5.0,
           5.0,
           5.0,
-          4.0
+          4.0,
+          5.0,
+          5.0
         ],
         "sop": [
           5.0,
@@ -313727,7 +314013,9 @@
           5.0,
           5.0,
           5.0,
-          4.0
+          4.0,
+          5.0,
+          5.0
         ],
         "client": [
           5.0,
@@ -313746,7 +314034,9 @@
           5.0,
           5.0,
           5.0,
-          4.0
+          4.0,
+          5.0,
+          5.0
         ],
         "produktivitas": [
           5.0,
@@ -313764,6 +314054,8 @@
           4.0,
           5.0,
           5.0,
+          4.0,
+          4.0,
           4.0,
           4.0
         ]
@@ -313866,21 +314158,21 @@
         ]
       }
     },
-    "cutoff": "2026-12-22",
-    "hariBerjalan": 22
+    "cutoff": "2026-12-23",
+    "hariBerjalan": 23
   },
   "desemberPipeline": {
     "bulan": "2026-12",
     "totalBookings": 218,
-    "potentialOmzet": 92400000.0,
+    "potentialOmzet": 92100000.0,
     "totalDp": 21220000.0,
-    "estimateCashIn": 7600000.0,
-    "remainingCashIn": 7600000.0,
-    "totalPipelineCashIn": 71180000.0,
+    "estimateCashIn": 7875000.0,
+    "remainingCashIn": 7875000.0,
+    "totalPipelineCashIn": 70880000.0,
     "breakdown": {
       "reguler": {
         "sesi": 191,
-        "nilai": 83225000.0,
+        "nilai": 82925000.0,
         "dp": 18470000.0
       },
       "wisudaUnsoed15Des": {
@@ -313891,21 +314183,21 @@
     },
     "statusBreakdown": {
       "done": {
-        "sesi": 192,
-        "nilai": 80900000.0,
-        "dp": 19170000.0,
-        "cashIn": 61980000.0
+        "sesi": 195,
+        "nilai": 81675000.0,
+        "dp": 19620000.0,
+        "cashIn": 62305000.0
       },
       "confirmed": {
-        "sesi": 21,
-        "nilai": 9350000.0,
-        "dp": 1750000.0,
-        "cashIn": 7600000.0
+        "sesi": 19,
+        "nilai": 9275000.0,
+        "dp": 1400000.0,
+        "cashIn": 7875000.0
       },
       "reschedule": {
-        "sesi": 5,
-        "nilai": 2150000.0,
-        "dp": 300000.0,
+        "sesi": 4,
+        "nilai": 1150000.0,
+        "dp": 200000.0,
         "cashIn": 0.0
       }
     },
@@ -316113,31 +316405,6 @@
       {
         "id": "sc_bk_89",
         "tgl": "2026-12-13",
-        "waktu": "09:30",
-        "studio": "Studio 1",
-        "studioNama": "Studio 1",
-        "nama": "Yumna",
-        "paket": "Large Group",
-        "paketRaw": "LG 40",
-        "jmlOrang": 40,
-        "harga": 1000000.0,
-        "admin": "AL",
-        "noHp": "dp 100",
-        "manual": false,
-        "color": "ORANGE",
-        "statusColor": "orange",
-        "statusSesi": "reschedule",
-        "statusLabel": "Reschedule / Kendala",
-        "statusBadge": "warn",
-        "isDone": false,
-        "isReschedule": true,
-        "dp": 100000.0,
-        "sisaPelunasan": 0.0,
-        "kategori": "Studio Reguler"
-      },
-      {
-        "id": "sc_bk_90",
-        "tgl": "2026-12-13",
         "waktu": "12:30",
         "studio": "Studio 1",
         "studioNama": "Studio 1",
@@ -316161,7 +316428,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_91",
+        "id": "sc_bk_90",
         "tgl": "2026-12-13",
         "waktu": "14:20",
         "studio": "Studio 1",
@@ -316186,7 +316453,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_92",
+        "id": "sc_bk_91",
         "tgl": "2026-12-13",
         "waktu": "15:20",
         "studio": "Studio 1",
@@ -316211,7 +316478,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_93",
+        "id": "sc_bk_92",
         "tgl": "2026-12-13",
         "waktu": "17:20",
         "studio": "Studio 1",
@@ -316236,7 +316503,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_94",
+        "id": "sc_bk_93",
         "tgl": "2026-12-13",
         "waktu": "18:00",
         "studio": "Studio 1",
@@ -316261,7 +316528,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_95",
+        "id": "sc_bk_94",
         "tgl": "2026-12-13",
         "waktu": "18:20",
         "studio": "Studio 1",
@@ -316286,7 +316553,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_96",
+        "id": "sc_bk_95",
         "tgl": "2026-12-13",
         "waktu": "18:40",
         "studio": "Studio 1",
@@ -316311,7 +316578,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_97",
+        "id": "sc_bk_96",
         "tgl": "2026-12-13",
         "waktu": "19:20",
         "studio": "Studio 1",
@@ -316336,7 +316603,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_98",
+        "id": "sc_bk_97",
         "tgl": "2026-12-14",
         "waktu": "10:00",
         "studio": "Studio 1",
@@ -316361,7 +316628,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_99",
+        "id": "sc_bk_98",
         "tgl": "2026-12-14",
         "waktu": "12:30",
         "studio": "Studio 1",
@@ -316386,7 +316653,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_100",
+        "id": "sc_bk_99",
         "tgl": "2026-12-14",
         "waktu": "14:20",
         "studio": "Studio 1",
@@ -316411,7 +316678,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_101",
+        "id": "sc_bk_100",
         "tgl": "2026-12-14",
         "waktu": "15:00",
         "studio": "Studio 1",
@@ -316436,7 +316703,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_102",
+        "id": "sc_bk_101",
         "tgl": "2026-12-14",
         "waktu": "16:00",
         "studio": "Studio 1",
@@ -316461,7 +316728,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_103",
+        "id": "sc_bk_102",
         "tgl": "2026-12-14",
         "waktu": "17:20",
         "studio": "Studio 1",
@@ -316486,7 +316753,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_104",
+        "id": "sc_bk_103",
         "tgl": "2026-12-14",
         "waktu": "18:00",
         "studio": "Studio 1",
@@ -316511,7 +316778,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_105",
+        "id": "sc_bk_104",
         "tgl": "2026-12-14",
         "waktu": "19:20",
         "studio": "Studio 1",
@@ -317238,7 +317505,7 @@
         "isReschedule": false
       },
       {
-        "id": "sc_bk_106",
+        "id": "sc_bk_105",
         "tgl": "2026-12-16",
         "waktu": "12:30",
         "studio": "Studio 1",
@@ -317263,7 +317530,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_107",
+        "id": "sc_bk_106",
         "tgl": "2026-12-16",
         "waktu": "13:20",
         "studio": "Studio 1",
@@ -317288,7 +317555,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_108",
+        "id": "sc_bk_107",
         "tgl": "2026-12-16",
         "waktu": "14:00",
         "studio": "Studio 1",
@@ -317313,7 +317580,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_109",
+        "id": "sc_bk_108",
         "tgl": "2026-12-16",
         "waktu": "15:20",
         "studio": "Studio 1",
@@ -317338,7 +317605,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_110",
+        "id": "sc_bk_109",
         "tgl": "2026-12-16",
         "waktu": "16:00",
         "studio": "Studio 1",
@@ -317363,7 +317630,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_111",
+        "id": "sc_bk_110",
         "tgl": "2026-12-16",
         "waktu": "17:00",
         "studio": "Studio 1",
@@ -317388,7 +317655,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_112",
+        "id": "sc_bk_111",
         "tgl": "2026-12-16",
         "waktu": "17:40",
         "studio": "Studio 1",
@@ -317413,7 +317680,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_113",
+        "id": "sc_bk_112",
         "tgl": "2026-12-16",
         "waktu": "18:20",
         "studio": "Studio 1",
@@ -317438,7 +317705,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_114",
+        "id": "sc_bk_113",
         "tgl": "2026-12-17",
         "waktu": "11:00",
         "studio": "Studio 1",
@@ -317463,7 +317730,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_115",
+        "id": "sc_bk_114",
         "tgl": "2026-12-17",
         "waktu": "12:00",
         "studio": "Studio 1",
@@ -317488,7 +317755,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_116",
+        "id": "sc_bk_115",
         "tgl": "2026-12-17",
         "waktu": "13:00",
         "studio": "Studio 1",
@@ -317513,7 +317780,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_117",
+        "id": "sc_bk_116",
         "tgl": "2026-12-17",
         "waktu": "14:00",
         "studio": "Studio 1",
@@ -317538,7 +317805,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_118",
+        "id": "sc_bk_117",
         "tgl": "2026-12-17",
         "waktu": "14:40",
         "studio": "Studio 1",
@@ -317563,7 +317830,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_119",
+        "id": "sc_bk_118",
         "tgl": "2026-12-17",
         "waktu": "17:40",
         "studio": "Studio 1",
@@ -317588,7 +317855,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_120",
+        "id": "sc_bk_119",
         "tgl": "2026-12-17",
         "waktu": "18:20",
         "studio": "Studio 1",
@@ -317613,7 +317880,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_121",
+        "id": "sc_bk_120",
         "tgl": "2026-12-17",
         "waktu": "19:00",
         "studio": "Studio 1",
@@ -317638,7 +317905,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_122",
+        "id": "sc_bk_121",
         "tgl": "2026-12-17",
         "waktu": "19:40",
         "studio": "Studio 1",
@@ -317663,7 +317930,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_123",
+        "id": "sc_bk_122",
         "tgl": "2026-12-18",
         "waktu": "09:30",
         "studio": "Studio 1",
@@ -317688,7 +317955,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_124",
+        "id": "sc_bk_123",
         "tgl": "2026-12-18",
         "waktu": "10:30",
         "studio": "Studio 1",
@@ -317713,7 +317980,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_125",
+        "id": "sc_bk_124",
         "tgl": "2026-12-18",
         "waktu": "13:00",
         "studio": "Studio 1",
@@ -317738,7 +318005,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_126",
+        "id": "sc_bk_125",
         "tgl": "2026-12-18",
         "waktu": "14:00",
         "studio": "Studio 1",
@@ -317763,7 +318030,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_127",
+        "id": "sc_bk_126",
         "tgl": "2026-12-18",
         "waktu": "14:40",
         "studio": "Studio 1",
@@ -317788,7 +318055,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_128",
+        "id": "sc_bk_127",
         "tgl": "2026-12-18",
         "waktu": "16:20",
         "studio": "Studio 1",
@@ -317813,7 +318080,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_129",
+        "id": "sc_bk_128",
         "tgl": "2026-12-18",
         "waktu": "17:00",
         "studio": "Studio 1",
@@ -317838,7 +318105,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_130",
+        "id": "sc_bk_129",
         "tgl": "2026-12-18",
         "waktu": "18:20",
         "studio": "Studio 1",
@@ -317863,7 +318130,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_131",
+        "id": "sc_bk_130",
         "tgl": "2026-12-18",
         "waktu": "20:00",
         "studio": "Studio 1",
@@ -317888,7 +318155,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_132",
+        "id": "sc_bk_131",
         "tgl": "2026-12-19",
         "waktu": "10:00",
         "studio": "Studio 1",
@@ -317913,7 +318180,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_133",
+        "id": "sc_bk_132",
         "tgl": "2026-12-19",
         "waktu": "12:30",
         "studio": "Studio 1",
@@ -317938,7 +318205,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_134",
+        "id": "sc_bk_133",
         "tgl": "2026-12-19",
         "waktu": "13:20",
         "studio": "Studio 1",
@@ -317963,7 +318230,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_135",
+        "id": "sc_bk_134",
         "tgl": "2026-12-19",
         "waktu": "15:00",
         "studio": "Studio 1",
@@ -317988,7 +318255,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_136",
+        "id": "sc_bk_135",
         "tgl": "2026-12-19",
         "waktu": "16:00",
         "studio": "Studio 1",
@@ -318013,7 +318280,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_137",
+        "id": "sc_bk_136",
         "tgl": "2026-12-19",
         "waktu": "17:20",
         "studio": "Studio 1",
@@ -318038,7 +318305,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_138",
+        "id": "sc_bk_137",
         "tgl": "2026-12-20",
         "waktu": "09:30",
         "studio": "Studio 1",
@@ -318063,7 +318330,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_139",
+        "id": "sc_bk_138",
         "tgl": "2026-12-20",
         "waktu": "11:00",
         "studio": "Studio 1",
@@ -318088,7 +318355,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_140",
+        "id": "sc_bk_139",
         "tgl": "2026-12-20",
         "waktu": "12:00",
         "studio": "Studio 1",
@@ -318113,7 +318380,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_141",
+        "id": "sc_bk_140",
         "tgl": "2026-12-20",
         "waktu": "13:00",
         "studio": "Studio 1",
@@ -318138,7 +318405,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_142",
+        "id": "sc_bk_141",
         "tgl": "2026-12-20",
         "waktu": "13:40",
         "studio": "Studio 1",
@@ -318163,7 +318430,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_143",
+        "id": "sc_bk_142",
         "tgl": "2026-12-20",
         "waktu": "14:20",
         "studio": "Studio 1",
@@ -318188,7 +318455,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_144",
+        "id": "sc_bk_143",
         "tgl": "2026-12-20",
         "waktu": "15:00",
         "studio": "Studio 1",
@@ -318213,7 +318480,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_145",
+        "id": "sc_bk_144",
         "tgl": "2026-12-20",
         "waktu": "15:40",
         "studio": "Studio 1",
@@ -318238,7 +318505,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_146",
+        "id": "sc_bk_145",
         "tgl": "2026-12-20",
         "waktu": "16:40",
         "studio": "Studio 1",
@@ -318263,7 +318530,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_147",
+        "id": "sc_bk_146",
         "tgl": "2026-12-20",
         "waktu": "17:20",
         "studio": "Studio 1",
@@ -318288,7 +318555,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_148",
+        "id": "sc_bk_147",
         "tgl": "2026-12-20",
         "waktu": "19:00",
         "studio": "Studio 1",
@@ -318313,7 +318580,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_149",
+        "id": "sc_bk_148",
         "tgl": "2026-12-20",
         "waktu": "20:00",
         "studio": "Studio 1",
@@ -318338,7 +318605,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_150",
+        "id": "sc_bk_149",
         "tgl": "2026-12-21",
         "waktu": "09:30",
         "studio": "Studio 1",
@@ -318363,7 +318630,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_151",
+        "id": "sc_bk_150",
         "tgl": "2026-12-21",
         "waktu": "10:30",
         "studio": "Studio 1",
@@ -318388,7 +318655,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_152",
+        "id": "sc_bk_151",
         "tgl": "2026-12-21",
         "waktu": "11:30",
         "studio": "Studio 1",
@@ -318413,7 +318680,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_153",
+        "id": "sc_bk_152",
         "tgl": "2026-12-21",
         "waktu": "12:00",
         "studio": "Studio 1",
@@ -318438,7 +318705,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_154",
+        "id": "sc_bk_153",
         "tgl": "2026-12-21",
         "waktu": "14:40",
         "studio": "Studio 1",
@@ -318463,7 +318730,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_155",
+        "id": "sc_bk_154",
         "tgl": "2026-12-21",
         "waktu": "16:00",
         "studio": "Studio 1",
@@ -318488,7 +318755,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_156",
+        "id": "sc_bk_155",
         "tgl": "2026-12-21",
         "waktu": "17:00",
         "studio": "Studio 1",
@@ -318513,7 +318780,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_157",
+        "id": "sc_bk_156",
         "tgl": "2026-12-21",
         "waktu": "17:40",
         "studio": "Studio 1",
@@ -318538,7 +318805,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_158",
+        "id": "sc_bk_157",
         "tgl": "2026-12-21",
         "waktu": "18:20",
         "studio": "Studio 1",
@@ -318563,7 +318830,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_159",
+        "id": "sc_bk_158",
         "tgl": "2026-12-21",
         "waktu": "19:00",
         "studio": "Studio 1",
@@ -318588,7 +318855,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_160",
+        "id": "sc_bk_159",
         "tgl": "2026-12-21",
         "waktu": "19:40",
         "studio": "Studio 1",
@@ -318613,7 +318880,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_161",
+        "id": "sc_bk_160",
         "tgl": "2026-12-22",
         "waktu": "10:00",
         "studio": "Studio 1",
@@ -318638,7 +318905,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_162",
+        "id": "sc_bk_161",
         "tgl": "2026-12-22",
         "waktu": "13:20",
         "studio": "Studio 1",
@@ -318663,7 +318930,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_163",
+        "id": "sc_bk_162",
         "tgl": "2026-12-22",
         "waktu": "14:20",
         "studio": "Studio 1",
@@ -318688,7 +318955,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_170",
+        "id": "sc_bk_169",
         "tgl": "2026-12-22",
         "waktu": "14:40",
         "studio": "Studio 2",
@@ -318713,7 +318980,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_164",
+        "id": "sc_bk_163",
         "tgl": "2026-12-22",
         "waktu": "15:00",
         "studio": "Studio 1",
@@ -318738,7 +319005,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_165",
+        "id": "sc_bk_164",
         "tgl": "2026-12-22",
         "waktu": "16:00",
         "studio": "Studio 1",
@@ -318763,7 +319030,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_166",
+        "id": "sc_bk_165",
         "tgl": "2026-12-22",
         "waktu": "17:00",
         "studio": "Studio 1",
@@ -318788,7 +319055,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_167",
+        "id": "sc_bk_166",
         "tgl": "2026-12-22",
         "waktu": "18:00",
         "studio": "Studio 1",
@@ -318813,7 +319080,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_168",
+        "id": "sc_bk_167",
         "tgl": "2026-12-22",
         "waktu": "18:40",
         "studio": "Studio 1",
@@ -318838,7 +319105,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_169",
+        "id": "sc_bk_168",
         "tgl": "2026-12-22",
         "waktu": "20:00",
         "studio": "Studio 1",
@@ -318863,7 +319130,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_171",
+        "id": "sc_bk_170",
         "tgl": "2026-12-23",
         "waktu": "10:00",
         "studio": "Studio 1",
@@ -318876,19 +319143,19 @@
         "admin": "IN",
         "noHp": "lunas limbo",
         "manual": false,
-        "color": "HIJAU",
-        "statusColor": "hijau",
-        "statusSesi": "confirmed",
-        "statusLabel": "Terjadwal",
-        "statusBadge": "prog",
-        "isDone": false,
+        "color": "BIRU",
+        "statusColor": "biru",
+        "statusSesi": "done",
+        "statusLabel": "Selesai / Hadir",
+        "statusBadge": "crit",
+        "isDone": true,
         "isReschedule": false,
         "dp": 250000.0,
         "sisaPelunasan": 0.0,
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_172",
+        "id": "sc_bk_171",
         "tgl": "2026-12-23",
         "waktu": "11:00",
         "studio": "Studio 1",
@@ -318901,19 +319168,19 @@
         "admin": "IN",
         "noHp": "dp 100",
         "manual": false,
-        "color": "HIJAU",
-        "statusColor": "hijau",
-        "statusSesi": "confirmed",
-        "statusLabel": "Terjadwal",
-        "statusBadge": "prog",
-        "isDone": false,
+        "color": "BIRU",
+        "statusColor": "biru",
+        "statusSesi": "done",
+        "statusLabel": "Selesai / Hadir",
+        "statusBadge": "crit",
+        "isDone": true,
         "isReschedule": false,
         "dp": 100000.0,
         "sisaPelunasan": 250000.0,
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_173",
+        "id": "sc_bk_172",
         "tgl": "2026-12-23",
         "waktu": "12:30",
         "studio": "Studio 1",
@@ -318926,44 +319193,19 @@
         "admin": "IN",
         "noHp": "dp 100 wooden",
         "manual": false,
-        "color": "HIJAU",
-        "statusColor": "hijau",
-        "statusSesi": "confirmed",
-        "statusLabel": "Terjadwal",
-        "statusBadge": "prog",
-        "isDone": false,
+        "color": "BIRU",
+        "statusColor": "biru",
+        "statusSesi": "done",
+        "statusLabel": "Selesai / Hadir",
+        "statusBadge": "crit",
+        "isDone": true,
         "isReschedule": false,
         "dp": 100000.0,
         "sisaPelunasan": 75000.0,
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_174",
-        "tgl": "2026-12-23",
-        "waktu": "13:20",
-        "studio": "Studio 1",
-        "studioNama": "Studio 1",
-        "nama": "andri",
-        "paket": "Graduation Premium",
-        "paketRaw": "Graduation Premium",
-        "jmlOrang": 1,
-        "harga": 500000.0,
-        "admin": "AL",
-        "noHp": "dp 100 wooden",
-        "manual": false,
-        "color": "HIJAU",
-        "statusColor": "hijau",
-        "statusSesi": "confirmed",
-        "statusLabel": "Terjadwal",
-        "statusBadge": "prog",
-        "isDone": false,
-        "isReschedule": false,
-        "dp": 100000.0,
-        "sisaPelunasan": 400000.0,
-        "kategori": "Studio Reguler"
-      },
-      {
-        "id": "sc_bk_175",
+        "id": "sc_bk_173",
         "tgl": "2026-12-23",
         "waktu": "15:20",
         "studio": "Studio 1",
@@ -318988,7 +319230,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_176",
+        "id": "sc_bk_174",
         "tgl": "2026-12-23",
         "waktu": "16:40",
         "studio": "Studio 1",
@@ -319013,7 +319255,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_177",
+        "id": "sc_bk_175",
         "tgl": "2026-12-23",
         "waktu": "17:20",
         "studio": "Studio 1",
@@ -319038,7 +319280,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_178",
+        "id": "sc_bk_176",
         "tgl": "2026-12-24",
         "waktu": "10:00",
         "studio": "Studio 1",
@@ -319063,7 +319305,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_179",
+        "id": "sc_bk_177",
         "tgl": "2026-12-24",
         "waktu": "11:00",
         "studio": "Studio 1",
@@ -319088,7 +319330,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_180",
+        "id": "sc_bk_178",
         "tgl": "2026-12-24",
         "waktu": "13:00",
         "studio": "Studio 1",
@@ -319113,7 +319355,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_181",
+        "id": "sc_bk_179",
         "tgl": "2026-12-25",
         "waktu": "09:30",
         "studio": "Studio 1",
@@ -319138,7 +319380,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_182",
+        "id": "sc_bk_180",
         "tgl": "2026-12-25",
         "waktu": "13:40",
         "studio": "Studio 1",
@@ -319163,7 +319405,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_183",
+        "id": "sc_bk_181",
         "tgl": "2026-12-26",
         "waktu": "09:30",
         "studio": "Studio 1",
@@ -319188,7 +319430,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_184",
+        "id": "sc_bk_182",
         "tgl": "2026-12-26",
         "waktu": "10:30",
         "studio": "Studio 1",
@@ -319213,7 +319455,32 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_185",
+        "id": "sc_bk_183",
+        "tgl": "2026-12-26",
+        "waktu": "13:00",
+        "studio": "Studio 1",
+        "studioNama": "Studio 1",
+        "nama": "Atha",
+        "paket": "Large Group",
+        "paketRaw": "LG 21",
+        "jmlOrang": 21,
+        "harga": 525000.0,
+        "admin": "AL",
+        "noHp": "dp 100",
+        "manual": false,
+        "color": "HIJAU",
+        "statusColor": "hijau",
+        "statusSesi": "confirmed",
+        "statusLabel": "Terjadwal",
+        "statusBadge": "prog",
+        "isDone": false,
+        "isReschedule": false,
+        "dp": 100000.0,
+        "sisaPelunasan": 425000.0,
+        "kategori": "Studio Reguler"
+      },
+      {
+        "id": "sc_bk_184",
         "tgl": "2026-12-26",
         "waktu": "15:00",
         "studio": "Studio 1",
@@ -319238,7 +319505,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_186",
+        "id": "sc_bk_185",
         "tgl": "2026-12-27",
         "waktu": "10:00",
         "studio": "Studio 1",
@@ -319263,7 +319530,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_187",
+        "id": "sc_bk_186",
         "tgl": "2026-12-28",
         "waktu": "10:30",
         "studio": "Studio 1",
@@ -319285,6 +319552,31 @@
         "isReschedule": false,
         "dp": 0.0,
         "sisaPelunasan": 675000.0,
+        "kategori": "Studio Reguler"
+      },
+      {
+        "id": "sc_bk_187",
+        "tgl": "2026-12-28",
+        "waktu": "11:30",
+        "studio": "Studio 1",
+        "studioNama": "Studio 1",
+        "nama": "Aulia",
+        "paket": "Large Group",
+        "paketRaw": "LG 27",
+        "jmlOrang": 27,
+        "harga": 675000.0,
+        "admin": "AL",
+        "noHp": "dp 100",
+        "manual": false,
+        "color": "HIJAU",
+        "statusColor": "hijau",
+        "statusSesi": "confirmed",
+        "statusLabel": "Terjadwal",
+        "statusBadge": "prog",
+        "isDone": false,
+        "isReschedule": false,
+        "dp": 100000.0,
+        "sisaPelunasan": 575000.0,
         "kategori": "Studio Reguler"
       },
       {
@@ -319403,6 +319695,6 @@
       "2026-11"
     ],
     "graceWindowDays": 7,
-    "evaluatedAtWib": "2026-12-23T03:29:00.810645+07:00"
+    "evaluatedAtWib": "2026-12-23T13:59:10.590780+07:00"
   }
 }
