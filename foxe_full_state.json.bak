@@ -93575,10 +93575,16 @@
   ],
   "sync": [
     {
-      "id": "sy_20261222-2029",
-      "mulai": "2026-12-22T20:29:00.487229+00:00",
+      "id": "sy_20261223-0659",
+      "mulai": "2026-12-23T06:59:10.236905+00:00",
       "status": "berjalan",
       "ringkas": "Sinkronisasi Smart Lifecycle sedang berlangsung..."
+    },
+    {
+      "id": "sy_20261222-2029",
+      "mulai": "2026-12-22T20:29:00.487229+00:00",
+      "status": "sukses",
+      "ringkas": "Smart Sync OK [2026-12]: 390 order aktif (cutoff 2026-12-22), 218 pipeline Des, 3 bulan frozen dari cache (3 file live diunduh)."
     },
     {
       "id": "sy_20261222-1600",
@@ -95362,7 +95368,7 @@
     "file1_des_id": "1H2KsFGwYojpSuxaw3zzxZ6UZKhMAemdo",
     "file2_des_id": "1ce_o0xCIMfMl4V0tP2R3eQO93fIPR5uOH14RVX4JbgE",
     "wisuda_15des_id": "1dhwxpLiBdJxknLkSUE-RjNTAX-n8gB_P",
-    "last_sync": "2026-12-22T16:00:42.401247+00:00"
+    "last_sync": "2026-12-22T20:29:00.810645+00:00"
   },
   "neracaDetail": [
     {
@@ -319397,6 +319403,6 @@
       "2026-11"
     ],
     "graceWindowDays": 7,
-    "evaluatedAtWib": "2026-12-22T23:00:42.401247+07:00"
+    "evaluatedAtWib": "2026-12-23T03:29:00.810645+07:00"
   }
 }
