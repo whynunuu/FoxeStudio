@@ -44143,11 +44143,11 @@
       "omzet": 990743450,
       "cash": 303121000,
       "transfer": 687622450,
-      "cogs": 162868000,
-      "opex": 217908745,
-      "outcome": 380776745,
-      "nettProfit": 609966705,
-      "margin": 61.57,
+      "cogs": 164259500,
+      "opex": 218741745,
+      "outcome": 383001245,
+      "nettProfit": 607742205,
+      "margin": 61.34,
       "months": [
         {
           "month": 1,
@@ -52023,11 +52023,11 @@
           "omzet": 89485000,
           "cash": 13470000,
           "transfer": 76015000,
-          "cogs": 3289500,
-          "opex": 8731000,
-          "outcome": 12020500,
-          "nettProfit": 77464500,
-          "margin": 86.57,
+          "cogs": 4681000,
+          "opex": 9564000,
+          "outcome": 14245000,
+          "nettProfit": 75240000,
+          "margin": 84.08,
           "ads": 2000000,
           "rekapItems": [],
           "pembagian": {
@@ -52337,6 +52337,14 @@
               "nilai": 950000
             },
             {
+              "tgl": "2026-12-09",
+              "day": 9,
+              "desc": "Batrei A2",
+              "jenis": "COGS",
+              "kategori": "Properti / Consumable Sesi",
+              "nilai": 45000
+            },
+            {
               "tgl": "2026-12-10",
               "day": 10,
               "desc": "Sofa Kulit",
@@ -52345,12 +52353,36 @@
               "nilai": 850000
             },
             {
+              "tgl": "2026-12-10",
+              "day": 10,
+              "desc": "Batrei A3",
+              "jenis": "COGS",
+              "kategori": "Properti / Consumable Sesi",
+              "nilai": 48500
+            },
+            {
+              "tgl": "2026-12-10",
+              "day": 10,
+              "desc": "Galon",
+              "jenis": "OPEX",
+              "kategori": "Office & Cleaning Supplies",
+              "nilai": 8000
+            },
+            {
               "tgl": "2026-12-11",
               "day": 11,
               "desc": "Frame",
               "jenis": "COGS",
               "kategori": "Frame / Album / Packaging",
               "nilai": 950000
+            },
+            {
+              "tgl": "2026-12-11",
+              "day": 11,
+              "desc": "Lensa",
+              "jenis": "OPEX",
+              "kategori": "OPEX Lainnya",
+              "nilai": 126000
             },
             {
               "tgl": "2026-12-12",
@@ -52399,6 +52431,54 @@
               "jenis": "OPEX",
               "kategori": "Maintenance Studio & Equipment",
               "nilai": 154000
+            },
+            {
+              "tgl": "2026-12-14",
+              "day": 14,
+              "desc": "Cetakan",
+              "jenis": "COGS",
+              "kategori": "Cetak Foto & Photo Paper",
+              "nilai": 1298000
+            },
+            {
+              "tgl": "2026-12-14",
+              "day": 14,
+              "desc": "Tukang",
+              "jenis": "OPEX",
+              "kategori": "OPEX Lainnya",
+              "nilai": 72000
+            },
+            {
+              "tgl": "2026-12-15",
+              "day": 15,
+              "desc": "Makan Malem Wisuda",
+              "jenis": "OPEX",
+              "kategori": "Konsumsi Crew",
+              "nilai": 108000
+            },
+            {
+              "tgl": "2026-12-17",
+              "day": 17,
+              "desc": "Galon",
+              "jenis": "OPEX",
+              "kategori": "Office & Cleaning Supplies",
+              "nilai": 8000
+            },
+            {
+              "tgl": "2026-12-20",
+              "day": 20,
+              "desc": "Listrik",
+              "jenis": "OPEX",
+              "kategori": "Listrik & Air",
+              "nilai": 503000
+            },
+            {
+              "tgl": "2026-12-21",
+              "day": 21,
+              "desc": "Galon",
+              "jenis": "OPEX",
+              "kategori": "Office & Cleaning Supplies",
+              "nilai": 8000
             }
           ],
           "sheetName": null

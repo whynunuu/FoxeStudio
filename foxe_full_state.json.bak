@@ -65554,6 +65554,19 @@
       "pembayaran": "Lunas",
       "admin": "INDAH",
       "fotografer": "ADIF"
+    },
+    {
+      "id": "or_402",
+      "tanggal": "2026-12-23",
+      "client": "Moza",
+      "paket": "Large Group",
+      "tanggalFoto": "2026-12-23",
+      "cash": 0.0,
+      "transfer": 150000.0,
+      "total": 150000.0,
+      "pembayaran": "Lunas",
+      "admin": "INDAH",
+      "fotografer": "ADIF"
     }
   ],
   "shifts": [
@@ -81066,10 +81079,10 @@
     {
       "id": "ld_23",
       "tanggal": "2026-12-23",
-      "leads": 0.0,
+      "leads": 24.0,
       "dp": 5.0,
-      "sesiFoto": 6.0,
-      "transaksi": 11.0
+      "sesiFoto": 7.0,
+      "transaksi": 12.0
     }
   ],
   "kpi": [
@@ -93395,7 +93408,7 @@
       {
         "tahun": 2026,
         "no": 12,
-        "omzet": 89335000.0
+        "omzet": 89485000.0
       }
     ]
   },
@@ -93744,10 +93757,16 @@
   ],
   "sync": [
     {
-      "id": "sy_20261223-1555",
-      "mulai": "2026-12-23T15:55:00.082964+00:00",
+      "id": "sy_20261223-2003",
+      "mulai": "2026-12-23T20:03:32.313718+00:00",
       "status": "berjalan",
       "ringkas": "Sinkronisasi Smart Lifecycle sedang berlangsung..."
+    },
+    {
+      "id": "sy_20261223-1555",
+      "mulai": "2026-12-23T15:55:00.082964+00:00",
+      "status": "sukses",
+      "ringkas": "Smart Sync OK [2026-12]: 402 order aktif (cutoff 2026-12-23), 221 pipeline Des, 3 bulan frozen dari cache (3 file live diunduh)."
     },
     {
       "id": "sy_20261223-1147",
@@ -95555,7 +95574,7 @@
     "file1_des_id": "1H2KsFGwYojpSuxaw3zzxZ6UZKhMAemdo",
     "file2_des_id": "1ce_o0xCIMfMl4V0tP2R3eQO93fIPR5uOH14RVX4JbgE",
     "wisuda_15des_id": "1dhwxpLiBdJxknLkSUE-RjNTAX-n8gB_P",
-    "last_sync": "2026-12-23T11:47:27.052326+00:00"
+    "last_sync": "2026-12-23T15:55:00.457777+00:00"
   },
   "neracaDetail": [
     {
@@ -189021,12 +189040,12 @@
         "admin": "IN",
         "noHp": "dp 100",
         "manual": false,
-        "color": "HIJAU",
-        "statusColor": "hijau",
-        "statusSesi": "confirmed",
-        "statusLabel": "Terjadwal",
-        "statusBadge": "prog",
-        "isDone": false,
+        "color": "BIRU",
+        "statusColor": "biru",
+        "statusSesi": "done",
+        "statusLabel": "Selesai / Hadir",
+        "statusBadge": "crit",
+        "isDone": true,
         "isReschedule": false,
         "dp": 100000.0,
         "sisaPelunasan": 150000.0,
@@ -233660,14 +233679,14 @@
       },
       "2026": {
         "year": "2026",
-        "omzet": 990593450,
+        "omzet": 990743450,
         "cash": 303121000,
-        "transfer": 687472450,
+        "transfer": 687622450,
         "cogs": 162868000,
         "opex": 217908745,
         "outcome": 380776745,
-        "nettProfit": 609816705,
-        "margin": 61.56,
+        "nettProfit": 609966705,
+        "margin": 61.57,
         "months": [
           {
             "month": 1,
@@ -241540,14 +241559,14 @@
           {
             "month": 12,
             "name": "Desember",
-            "omzet": 89335000,
+            "omzet": 89485000,
             "cash": 13470000,
-            "transfer": 75865000,
+            "transfer": 76015000,
             "cogs": 3289500,
             "opex": 8731000,
             "outcome": 12020500,
-            "nettProfit": 77314500,
-            "margin": 86.54,
+            "nettProfit": 77464500,
+            "margin": 86.57,
             "ads": 2000000,
             "rekapItems": [],
             "pembagian": {
@@ -241715,8 +241734,8 @@
                 "tgl": "2026-12-23",
                 "day": 23,
                 "cash": 0,
-                "transfer": 1950000,
-                "total": 1950000
+                "transfer": 2100000,
+                "total": 2100000
               }
             ],
             "expenses": [
@@ -277328,6 +277347,19 @@
           "pembayaran": "Lunas",
           "admin": "INDAH",
           "fotografer": "ADIF"
+        },
+        {
+          "id": "or_402",
+          "tanggal": "2026-12-23",
+          "client": "Moza",
+          "paket": "Large Group",
+          "tanggalFoto": "2026-12-23",
+          "cash": 0.0,
+          "transfer": 150000.0,
+          "total": 150000.0,
+          "pembayaran": "Lunas",
+          "admin": "INDAH",
+          "fotografer": "ADIF"
         }
       ],
       "shifts": [
@@ -278239,10 +278271,10 @@
         {
           "id": "ld_23",
           "tanggal": "2026-12-23",
-          "leads": 0.0,
+          "leads": 24.0,
           "dp": 5.0,
-          "sesiFoto": 6.0,
-          "transaksi": 11.0
+          "sesiFoto": 7.0,
+          "transaksi": 12.0
         },
         {
           "id": "ld_24",
@@ -298412,8 +298444,8 @@
       "totalBookings": 221,
       "potentialOmzet": 92800000.0,
       "totalDp": 21520000.0,
-      "estimateCashIn": 6125000.0,
-      "remainingCashIn": 6125000.0,
+      "estimateCashIn": 5975000.0,
+      "remainingCashIn": 5975000.0,
       "totalPipelineCashIn": 71280000.0,
       "breakdown": {
         "reguler": {
@@ -298429,16 +298461,16 @@
       },
       "statusBreakdown": {
         "done": {
-          "sesi": 198,
-          "nilai": 84125000.0,
-          "dp": 19920000.0,
-          "cashIn": 64455000.0
+          "sesi": 199,
+          "nilai": 84375000.0,
+          "dp": 20020000.0,
+          "cashIn": 64605000.0
         },
         "confirmed": {
-          "sesi": 19,
-          "nilai": 7525000.0,
-          "dp": 1400000.0,
-          "cashIn": 6125000.0
+          "sesi": 18,
+          "nilai": 7275000.0,
+          "dp": 1300000.0,
+          "cashIn": 5975000.0
         },
         "reschedule": {
           "sesi": 4,
@@ -303539,12 +303571,12 @@
           "admin": "IN",
           "noHp": "dp 100",
           "manual": false,
-          "color": "HIJAU",
-          "statusColor": "hijau",
-          "statusSesi": "confirmed",
-          "statusLabel": "Terjadwal",
-          "statusBadge": "prog",
-          "isDone": false,
+          "color": "BIRU",
+          "statusColor": "biru",
+          "statusSesi": "done",
+          "statusLabel": "Selesai / Hadir",
+          "statusBadge": "crit",
+          "isDone": true,
           "isReschedule": false,
           "dp": 100000.0,
           "sisaPelunasan": 150000.0,
@@ -313230,6 +313262,19 @@
         "pembayaran": "Lunas",
         "admin": "INDAH",
         "fotografer": "ADIF"
+      },
+      {
+        "id": "or_402",
+        "tanggal": "2026-12-23",
+        "client": "Moza",
+        "paket": "Large Group",
+        "tanggalFoto": "2026-12-23",
+        "cash": 0.0,
+        "transfer": 150000.0,
+        "total": 150000.0,
+        "pembayaran": "Lunas",
+        "admin": "INDAH",
+        "fotografer": "ADIF"
       }
     ],
     "shifts": [
@@ -314141,10 +314186,10 @@
       {
         "id": "ld_23",
         "tanggal": "2026-12-23",
-        "leads": 0.0,
+        "leads": 24.0,
         "dp": 5.0,
-        "sesiFoto": 6.0,
-        "transaksi": 11.0
+        "sesiFoto": 7.0,
+        "transaksi": 12.0
       },
       {
         "id": "ld_24",
@@ -314679,8 +314724,8 @@
     "totalBookings": 221,
     "potentialOmzet": 92800000.0,
     "totalDp": 21520000.0,
-    "estimateCashIn": 6125000.0,
-    "remainingCashIn": 6125000.0,
+    "estimateCashIn": 5975000.0,
+    "remainingCashIn": 5975000.0,
     "totalPipelineCashIn": 71280000.0,
     "breakdown": {
       "reguler": {
@@ -314696,16 +314741,16 @@
     },
     "statusBreakdown": {
       "done": {
-        "sesi": 198,
-        "nilai": 84125000.0,
-        "dp": 19920000.0,
-        "cashIn": 64455000.0
+        "sesi": 199,
+        "nilai": 84375000.0,
+        "dp": 20020000.0,
+        "cashIn": 64605000.0
       },
       "confirmed": {
-        "sesi": 19,
-        "nilai": 7525000.0,
-        "dp": 1400000.0,
-        "cashIn": 6125000.0
+        "sesi": 18,
+        "nilai": 7275000.0,
+        "dp": 1300000.0,
+        "cashIn": 5975000.0
       },
       "reschedule": {
         "sesi": 4,
@@ -319806,12 +319851,12 @@
         "admin": "IN",
         "noHp": "dp 100",
         "manual": false,
-        "color": "HIJAU",
-        "statusColor": "hijau",
-        "statusSesi": "confirmed",
-        "statusLabel": "Terjadwal",
-        "statusBadge": "prog",
-        "isDone": false,
+        "color": "BIRU",
+        "statusColor": "biru",
+        "statusSesi": "done",
+        "statusLabel": "Selesai / Hadir",
+        "statusBadge": "crit",
+        "isDone": true,
         "isReschedule": false,
         "dp": 100000.0,
         "sisaPelunasan": 150000.0,
@@ -320283,6 +320328,6 @@
       "2026-11"
     ],
     "graceWindowDays": 7,
-    "evaluatedAtWib": "2026-12-23T18:47:27.052326+07:00"
+    "evaluatedAtWib": "2026-12-23T22:55:00.457777+07:00"
   }
 }
