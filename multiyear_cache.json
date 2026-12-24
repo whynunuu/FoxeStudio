@@ -44140,14 +44140,14 @@
     },
     "2026": {
       "year": "2026",
-      "omzet": 992828450,
+      "omzet": 993428450,
       "cash": 303121000,
-      "transfer": 689707450,
-      "cogs": 164259500,
-      "opex": 218741745,
-      "outcome": 383001245,
-      "nettProfit": 609827205,
-      "margin": 61.42,
+      "transfer": 690307450,
+      "cogs": 165209500,
+      "opex": 220231745,
+      "outcome": 385441245,
+      "nettProfit": 607987205,
+      "margin": 61.2,
       "months": [
         {
           "month": 1,
@@ -52020,15 +52020,15 @@
         {
           "month": 12,
           "name": "Desember",
-          "omzet": 91570000,
+          "omzet": 92170000,
           "cash": 13470000,
-          "transfer": 78100000,
-          "cogs": 4681000,
-          "opex": 9564000,
-          "outcome": 14245000,
-          "nettProfit": 77325000,
-          "margin": 84.44,
-          "ads": 2000000,
+          "transfer": 78700000,
+          "cogs": 5631000,
+          "opex": 11054000,
+          "outcome": 16685000,
+          "nettProfit": 75485000,
+          "margin": 81.9,
+          "ads": 3000000,
           "rekapItems": [],
           "pembagian": {
             "investor": 0,
@@ -52174,8 +52174,8 @@
               "tgl": "2026-12-20",
               "day": 20,
               "cash": 1100000,
-              "transfer": 2635000,
-              "total": 3735000
+              "transfer": 2535000,
+              "total": 3635000
             },
             {
               "tgl": "2026-12-21",
@@ -52202,8 +52202,8 @@
               "tgl": "2026-12-24",
               "day": 24,
               "cash": 0,
-              "transfer": 2085000,
-              "total": 2085000
+              "transfer": 2785000,
+              "total": 2785000
             }
           ],
           "expenses": [
@@ -52472,6 +52472,22 @@
               "nilai": 8000
             },
             {
+              "tgl": "2026-12-18",
+              "day": 18,
+              "desc": "Ads",
+              "jenis": "OPEX",
+              "kategori": "Marketing / Ads / KOL",
+              "nilai": 500000
+            },
+            {
+              "tgl": "2026-12-18",
+              "day": 18,
+              "desc": "Sewa Alas Wisuda",
+              "jenis": "OPEX",
+              "kategori": "OPEX Lainnya",
+              "nilai": 490000
+            },
+            {
               "tgl": "2026-12-20",
               "day": 20,
               "desc": "Listrik",
@@ -52486,6 +52502,22 @@
               "jenis": "OPEX",
               "kategori": "Office & Cleaning Supplies",
               "nilai": 8000
+            },
+            {
+              "tgl": "2026-12-21",
+              "day": 21,
+              "desc": "Frame",
+              "jenis": "COGS",
+              "kategori": "Frame / Album / Packaging",
+              "nilai": 950000
+            },
+            {
+              "tgl": "2026-12-21",
+              "day": 21,
+              "desc": "Ads",
+              "jenis": "OPEX",
+              "kategori": "Marketing / Ads / KOL",
+              "nilai": 500000
             }
           ],
           "sheetName": null
