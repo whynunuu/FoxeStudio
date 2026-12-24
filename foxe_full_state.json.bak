@@ -79470,6 +79470,15 @@
     },
     {
       "id": "ex_nrc_18",
+      "tanggal": "2026-12-09",
+      "bulan": "2026-12",
+      "jenis": "COGS",
+      "kategori": "Properti / Consumable Sesi",
+      "deskripsi": "Batrei A2",
+      "nilai": 45000.0
+    },
+    {
+      "id": "ex_nrc_19",
       "tanggal": "2026-12-10",
       "bulan": "2026-12",
       "jenis": "OPEX",
@@ -79478,7 +79487,25 @@
       "nilai": 850000.0
     },
     {
-      "id": "ex_nrc_19",
+      "id": "ex_nrc_20",
+      "tanggal": "2026-12-10",
+      "bulan": "2026-12",
+      "jenis": "COGS",
+      "kategori": "Properti / Consumable Sesi",
+      "deskripsi": "Batrei A3",
+      "nilai": 48500.0
+    },
+    {
+      "id": "ex_nrc_21",
+      "tanggal": "2026-12-10",
+      "bulan": "2026-12",
+      "jenis": "OPEX",
+      "kategori": "Office & Cleaning Supplies",
+      "deskripsi": "Galon",
+      "nilai": 8000.0
+    },
+    {
+      "id": "ex_nrc_22",
       "tanggal": "2026-12-11",
       "bulan": "2026-12",
       "jenis": "COGS",
@@ -79487,7 +79514,16 @@
       "nilai": 950000.0
     },
     {
-      "id": "ex_nrc_20",
+      "id": "ex_nrc_23",
+      "tanggal": "2026-12-11",
+      "bulan": "2026-12",
+      "jenis": "OPEX",
+      "kategori": "OPEX Lainnya",
+      "deskripsi": "Lensa",
+      "nilai": 126000.0
+    },
+    {
+      "id": "ex_nrc_24",
       "tanggal": "2026-12-12",
       "bulan": "2026-12",
       "jenis": "OPEX",
@@ -79496,7 +79532,7 @@
       "nilai": 375000.0
     },
     {
-      "id": "ex_nrc_21",
+      "id": "ex_nrc_25",
       "tanggal": "2026-12-12",
       "bulan": "2026-12",
       "jenis": "OPEX",
@@ -79505,7 +79541,7 @@
       "nilai": 325000.0
     },
     {
-      "id": "ex_nrc_22",
+      "id": "ex_nrc_26",
       "tanggal": "2026-12-12",
       "bulan": "2026-12",
       "jenis": "OPEX",
@@ -79514,7 +79550,7 @@
       "nilai": 750000.0
     },
     {
-      "id": "ex_nrc_23",
+      "id": "ex_nrc_27",
       "tanggal": "2026-12-13",
       "bulan": "2026-12",
       "jenis": "OPEX",
@@ -79523,7 +79559,7 @@
       "nilai": 500000.0
     },
     {
-      "id": "ex_nrc_24",
+      "id": "ex_nrc_28",
       "tanggal": "2026-12-13",
       "bulan": "2026-12",
       "jenis": "OPEX",
@@ -79532,13 +79568,67 @@
       "nilai": 503000.0
     },
     {
-      "id": "ex_nrc_25",
+      "id": "ex_nrc_29",
       "tanggal": "2026-12-13",
       "bulan": "2026-12",
       "jenis": "OPEX",
       "kategori": "Maintenance Studio & Equipment",
       "deskripsi": "Cat Limbo",
       "nilai": 154000.0
+    },
+    {
+      "id": "ex_nrc_30",
+      "tanggal": "2026-12-14",
+      "bulan": "2026-12",
+      "jenis": "COGS",
+      "kategori": "Cetak Foto & Photo Paper",
+      "deskripsi": "Cetakan",
+      "nilai": 1298000.0
+    },
+    {
+      "id": "ex_nrc_31",
+      "tanggal": "2026-12-14",
+      "bulan": "2026-12",
+      "jenis": "OPEX",
+      "kategori": "OPEX Lainnya",
+      "deskripsi": "Tukang",
+      "nilai": 72000.0
+    },
+    {
+      "id": "ex_nrc_32",
+      "tanggal": "2026-12-15",
+      "bulan": "2026-12",
+      "jenis": "OPEX",
+      "kategori": "Konsumsi Crew",
+      "deskripsi": "Makan Malem Wisuda",
+      "nilai": 108000.0
+    },
+    {
+      "id": "ex_nrc_33",
+      "tanggal": "2026-12-17",
+      "bulan": "2026-12",
+      "jenis": "OPEX",
+      "kategori": "Office & Cleaning Supplies",
+      "deskripsi": "Galon",
+      "nilai": 8000.0
+    },
+    {
+      "id": "ex_nrc_34",
+      "tanggal": "2026-12-20",
+      "bulan": "2026-12",
+      "jenis": "OPEX",
+      "kategori": "Listrik & Air",
+      "deskripsi": "Listrik",
+      "nilai": 503000.0
+    },
+    {
+      "id": "ex_nrc_35",
+      "tanggal": "2026-12-21",
+      "bulan": "2026-12",
+      "jenis": "OPEX",
+      "kategori": "Office & Cleaning Supplies",
+      "deskripsi": "Galon",
+      "nilai": 8000.0
     }
   ],
   "cashControl": [
@@ -93757,10 +93847,16 @@
   ],
   "sync": [
     {
-      "id": "sy_20261223-2003",
-      "mulai": "2026-12-23T20:03:32.313718+00:00",
+      "id": "sy_20261224-0714",
+      "mulai": "2026-12-24T07:14:22.269642+00:00",
       "status": "berjalan",
       "ringkas": "Sinkronisasi Smart Lifecycle sedang berlangsung..."
+    },
+    {
+      "id": "sy_20261223-2003",
+      "mulai": "2026-12-23T20:03:32.313718+00:00",
+      "status": "sukses",
+      "ringkas": "Smart Sync OK [2026-12]: 402 order aktif (cutoff 2026-12-23), 221 pipeline Des, 3 bulan frozen dari cache (3 file live diunduh)."
     },
     {
       "id": "sy_20261223-1555",
@@ -95574,7 +95670,7 @@
     "file1_des_id": "1H2KsFGwYojpSuxaw3zzxZ6UZKhMAemdo",
     "file2_des_id": "1ce_o0xCIMfMl4V0tP2R3eQO93fIPR5uOH14RVX4JbgE",
     "wisuda_15des_id": "1dhwxpLiBdJxknLkSUE-RjNTAX-n8gB_P",
-    "last_sync": "2026-12-23T15:55:00.457777+00:00"
+    "last_sync": "2026-12-23T20:03:32.691197+00:00"
   },
   "neracaDetail": [
     {
@@ -126604,6 +126700,15 @@
         },
         {
           "id": "ex_nrc_18",
+          "tanggal": "2026-12-09",
+          "bulan": "2026-12",
+          "jenis": "COGS",
+          "kategori": "Properti / Consumable Sesi",
+          "deskripsi": "Batrei A2",
+          "nilai": 45000.0
+        },
+        {
+          "id": "ex_nrc_19",
           "tanggal": "2026-12-10",
           "bulan": "2026-12",
           "jenis": "OPEX",
@@ -126612,7 +126717,25 @@
           "nilai": 850000.0
         },
         {
-          "id": "ex_nrc_19",
+          "id": "ex_nrc_20",
+          "tanggal": "2026-12-10",
+          "bulan": "2026-12",
+          "jenis": "COGS",
+          "kategori": "Properti / Consumable Sesi",
+          "deskripsi": "Batrei A3",
+          "nilai": 48500.0
+        },
+        {
+          "id": "ex_nrc_21",
+          "tanggal": "2026-12-10",
+          "bulan": "2026-12",
+          "jenis": "OPEX",
+          "kategori": "Office & Cleaning Supplies",
+          "deskripsi": "Galon",
+          "nilai": 8000.0
+        },
+        {
+          "id": "ex_nrc_22",
           "tanggal": "2026-12-11",
           "bulan": "2026-12",
           "jenis": "COGS",
@@ -126621,7 +126744,16 @@
           "nilai": 950000.0
         },
         {
-          "id": "ex_nrc_20",
+          "id": "ex_nrc_23",
+          "tanggal": "2026-12-11",
+          "bulan": "2026-12",
+          "jenis": "OPEX",
+          "kategori": "OPEX Lainnya",
+          "deskripsi": "Lensa",
+          "nilai": 126000.0
+        },
+        {
+          "id": "ex_nrc_24",
           "tanggal": "2026-12-12",
           "bulan": "2026-12",
           "jenis": "OPEX",
@@ -126630,7 +126762,7 @@
           "nilai": 375000.0
         },
         {
-          "id": "ex_nrc_21",
+          "id": "ex_nrc_25",
           "tanggal": "2026-12-12",
           "bulan": "2026-12",
           "jenis": "OPEX",
@@ -126639,7 +126771,7 @@
           "nilai": 325000.0
         },
         {
-          "id": "ex_nrc_22",
+          "id": "ex_nrc_26",
           "tanggal": "2026-12-12",
           "bulan": "2026-12",
           "jenis": "OPEX",
@@ -126648,7 +126780,7 @@
           "nilai": 750000.0
         },
         {
-          "id": "ex_nrc_23",
+          "id": "ex_nrc_27",
           "tanggal": "2026-12-13",
           "bulan": "2026-12",
           "jenis": "OPEX",
@@ -126657,7 +126789,7 @@
           "nilai": 500000.0
         },
         {
-          "id": "ex_nrc_24",
+          "id": "ex_nrc_28",
           "tanggal": "2026-12-13",
           "bulan": "2026-12",
           "jenis": "OPEX",
@@ -126666,13 +126798,67 @@
           "nilai": 503000.0
         },
         {
-          "id": "ex_nrc_25",
+          "id": "ex_nrc_29",
           "tanggal": "2026-12-13",
           "bulan": "2026-12",
           "jenis": "OPEX",
           "kategori": "Maintenance Studio & Equipment",
           "deskripsi": "Cat Limbo",
           "nilai": 154000.0
+        },
+        {
+          "id": "ex_nrc_30",
+          "tanggal": "2026-12-14",
+          "bulan": "2026-12",
+          "jenis": "COGS",
+          "kategori": "Cetak Foto & Photo Paper",
+          "deskripsi": "Cetakan",
+          "nilai": 1298000.0
+        },
+        {
+          "id": "ex_nrc_31",
+          "tanggal": "2026-12-14",
+          "bulan": "2026-12",
+          "jenis": "OPEX",
+          "kategori": "OPEX Lainnya",
+          "deskripsi": "Tukang",
+          "nilai": 72000.0
+        },
+        {
+          "id": "ex_nrc_32",
+          "tanggal": "2026-12-15",
+          "bulan": "2026-12",
+          "jenis": "OPEX",
+          "kategori": "Konsumsi Crew",
+          "deskripsi": "Makan Malem Wisuda",
+          "nilai": 108000.0
+        },
+        {
+          "id": "ex_nrc_33",
+          "tanggal": "2026-12-17",
+          "bulan": "2026-12",
+          "jenis": "OPEX",
+          "kategori": "Office & Cleaning Supplies",
+          "deskripsi": "Galon",
+          "nilai": 8000.0
+        },
+        {
+          "id": "ex_nrc_34",
+          "tanggal": "2026-12-20",
+          "bulan": "2026-12",
+          "jenis": "OPEX",
+          "kategori": "Listrik & Air",
+          "deskripsi": "Listrik",
+          "nilai": 503000.0
+        },
+        {
+          "id": "ex_nrc_35",
+          "tanggal": "2026-12-21",
+          "bulan": "2026-12",
+          "jenis": "OPEX",
+          "kategori": "Office & Cleaning Supplies",
+          "deskripsi": "Galon",
+          "nilai": 8000.0
         }
       ],
       "detail": [
@@ -126909,100 +127095,100 @@
         },
         {
           "id": "det_nrc_22",
-          "tgl": 10,
-          "tanggal_iso": "2026-12-10",
-          "first_of_day": true,
-          "masuk": 2945000.0,
-          "keluar": 850000.0,
-          "balance": 20776500.0,
-          "ket_masuk": "Transfer",
-          "ket_keluar": "Sofa Kulit"
+          "tgl": 9,
+          "tanggal_iso": "2026-12-09",
+          "first_of_day": false,
+          "masuk": 0.0,
+          "keluar": 45000.0,
+          "balance": 18636500.0,
+          "ket_masuk": "Cash",
+          "ket_keluar": "Batrei A2"
         },
         {
           "id": "det_nrc_23",
           "tgl": 10,
           "tanggal_iso": "2026-12-10",
-          "first_of_day": false,
-          "masuk": 400000.0,
-          "keluar": 0.0,
-          "balance": 21176500.0,
-          "ket_masuk": "",
-          "ket_keluar": ""
+          "first_of_day": true,
+          "masuk": 2945000.0,
+          "keluar": 850000.0,
+          "balance": 20731500.0,
+          "ket_masuk": "Transfer",
+          "ket_keluar": "Sofa Kulit"
         },
         {
           "id": "det_nrc_24",
+          "tgl": 10,
+          "tanggal_iso": "2026-12-10",
+          "first_of_day": false,
+          "masuk": 400000.0,
+          "keluar": 48500.0,
+          "balance": 21083000.0,
+          "ket_masuk": "Cash",
+          "ket_keluar": "Batrei A3"
+        },
+        {
+          "id": "det_nrc_25",
+          "tgl": 10,
+          "tanggal_iso": "2026-12-10",
+          "first_of_day": false,
+          "masuk": 0.0,
+          "keluar": 8000.0,
+          "balance": 21075000.0,
+          "ket_masuk": "Cash",
+          "ket_keluar": "Galon"
+        },
+        {
+          "id": "det_nrc_26",
           "tgl": 11,
           "tanggal_iso": "2026-12-11",
           "first_of_day": true,
           "masuk": 2850000.0,
           "keluar": 950000.0,
-          "balance": 23076500.0,
+          "balance": 22975000.0,
           "ket_masuk": "Transfer",
           "ket_keluar": "Frame"
         },
         {
-          "id": "det_nrc_25",
+          "id": "det_nrc_27",
           "tgl": 11,
           "tanggal_iso": "2026-12-11",
           "first_of_day": false,
           "masuk": 800000.0,
-          "keluar": 0.0,
-          "balance": 23876500.0,
-          "ket_masuk": "",
-          "ket_keluar": ""
-        },
-        {
-          "id": "det_nrc_26",
-          "tgl": 12,
-          "tanggal_iso": "2026-12-12",
-          "first_of_day": true,
-          "masuk": 5650000.0,
-          "keluar": 375000.0,
-          "balance": 29151500.0,
-          "ket_masuk": "Transfer",
-          "ket_keluar": "Ac Servis"
-        },
-        {
-          "id": "det_nrc_27",
-          "tgl": 12,
-          "tanggal_iso": "2026-12-12",
-          "first_of_day": false,
-          "masuk": 1110000.0,
-          "keluar": 325000.0,
-          "balance": 29936500.0,
-          "ket_masuk": "Transfer",
-          "ket_keluar": "Ac Servis"
+          "keluar": 126000.0,
+          "balance": 23649000.0,
+          "ket_masuk": "Cash",
+          "ket_keluar": "Lensa"
         },
         {
           "id": "det_nrc_28",
           "tgl": 12,
           "tanggal_iso": "2026-12-12",
-          "first_of_day": false,
-          "masuk": 0.0,
-          "keluar": 750000.0,
-          "balance": 29186500.0,
+          "first_of_day": true,
+          "masuk": 5650000.0,
+          "keluar": 375000.0,
+          "balance": 28924000.0,
           "ket_masuk": "Transfer",
-          "ket_keluar": "Listrik"
+          "ket_keluar": "Ac Servis"
         },
         {
           "id": "det_nrc_29",
-          "tgl": 13,
-          "tanggal_iso": "2026-12-13",
-          "first_of_day": true,
-          "masuk": 4225000.0,
-          "keluar": 500000.0,
-          "balance": 32911500.0,
+          "tgl": 12,
+          "tanggal_iso": "2026-12-12",
+          "first_of_day": false,
+          "masuk": 1110000.0,
+          "keluar": 325000.0,
+          "balance": 29709000.0,
           "ket_masuk": "Transfer",
-          "ket_keluar": "Ads"
+          "ket_keluar": "Ac Servis"
         },
         {
           "id": "det_nrc_30",
-          "tgl": 13,
-          "tanggal_iso": "2026-12-13",
+          "tgl": 12,
+          "tanggal_iso": "2026-12-12",
           "first_of_day": false,
-          "masuk": 1400000.0,
-          "keluar": 503000.0,
-          "balance": 33808500.0,
+          "masuk": 0.0,
+          "keluar": 750000.0,
+          "balance": 28959000.0,
           "ket_masuk": "Transfer",
           "ket_keluar": "Listrik"
         },
@@ -127010,118 +127196,206 @@
           "id": "det_nrc_31",
           "tgl": 13,
           "tanggal_iso": "2026-12-13",
+          "first_of_day": true,
+          "masuk": 4225000.0,
+          "keluar": 500000.0,
+          "balance": 32684000.0,
+          "ket_masuk": "Transfer",
+          "ket_keluar": "Ads"
+        },
+        {
+          "id": "det_nrc_32",
+          "tgl": 13,
+          "tanggal_iso": "2026-12-13",
+          "first_of_day": false,
+          "masuk": 1400000.0,
+          "keluar": 503000.0,
+          "balance": 33581000.0,
+          "ket_masuk": "Transfer",
+          "ket_keluar": "Listrik"
+        },
+        {
+          "id": "det_nrc_33",
+          "tgl": 13,
+          "tanggal_iso": "2026-12-13",
           "first_of_day": false,
           "masuk": 0.0,
           "keluar": 154000.0,
-          "balance": 33654500.0,
+          "balance": 33427000.0,
           "ket_masuk": "Transfer",
           "ket_keluar": "Cat Limbo"
         },
         {
-          "id": "det_nrc_32",
+          "id": "det_nrc_34",
           "tgl": 14,
           "tanggal_iso": "2026-12-14",
           "first_of_day": true,
           "masuk": 3050000.0,
-          "keluar": 0.0,
-          "balance": 36704500.0,
-          "ket_masuk": "",
-          "ket_keluar": ""
+          "keluar": 1298000.0,
+          "balance": 35179000.0,
+          "ket_masuk": "Transfer",
+          "ket_keluar": "Cetakan"
         },
         {
-          "id": "det_nrc_33",
+          "id": "det_nrc_35",
           "tgl": 14,
           "tanggal_iso": "2026-12-14",
           "first_of_day": false,
           "masuk": 450000.0,
-          "keluar": 0.0,
-          "balance": 37154500.0,
-          "ket_masuk": "",
-          "ket_keluar": ""
+          "keluar": 72000.0,
+          "balance": 35557000.0,
+          "ket_masuk": "Cash",
+          "ket_keluar": "Tukang"
         },
         {
-          "id": "det_nrc_34",
+          "id": "det_nrc_36",
           "tgl": 15,
           "tanggal_iso": "2026-12-15",
           "first_of_day": true,
           "masuk": 6390000.0,
-          "keluar": 0.0,
-          "balance": 43544500.0,
-          "ket_masuk": "",
-          "ket_keluar": ""
+          "keluar": 108000.0,
+          "balance": 41839000.0,
+          "ket_masuk": "Transfer",
+          "ket_keluar": "Makan Malem Wisuda"
         },
         {
-          "id": "det_nrc_35",
+          "id": "det_nrc_37",
           "tgl": 15,
           "tanggal_iso": "2026-12-15",
           "first_of_day": false,
           "masuk": 1510000.0,
           "keluar": 0.0,
-          "balance": 45054500.0,
-          "ket_masuk": "",
-          "ket_keluar": ""
-        },
-        {
-          "id": "det_nrc_36",
-          "tgl": 16,
-          "tanggal_iso": "2026-12-16",
-          "first_of_day": true,
-          "masuk": 5050000.0,
-          "keluar": 0.0,
-          "balance": 50104500.0,
-          "ket_masuk": "",
-          "ket_keluar": ""
-        },
-        {
-          "id": "det_nrc_37",
-          "tgl": 16,
-          "tanggal_iso": "2026-12-16",
-          "first_of_day": false,
-          "masuk": 300000.0,
-          "keluar": 0.0,
-          "balance": 50404500.0,
+          "balance": 43349000.0,
           "ket_masuk": "",
           "ket_keluar": ""
         },
         {
           "id": "det_nrc_38",
-          "tgl": 17,
-          "tanggal_iso": "2026-12-17",
+          "tgl": 16,
+          "tanggal_iso": "2026-12-16",
           "first_of_day": true,
-          "masuk": 2825000.0,
+          "masuk": 5050000.0,
           "keluar": 0.0,
-          "balance": 53229500.0,
+          "balance": 48399000.0,
           "ket_masuk": "",
           "ket_keluar": ""
         },
         {
           "id": "det_nrc_39",
-          "tgl": 17,
-          "tanggal_iso": "2026-12-17",
+          "tgl": 16,
+          "tanggal_iso": "2026-12-16",
           "first_of_day": false,
-          "masuk": 100000.0,
+          "masuk": 300000.0,
           "keluar": 0.0,
-          "balance": 53329500.0,
+          "balance": 48699000.0,
           "ket_masuk": "",
           "ket_keluar": ""
         },
         {
           "id": "det_nrc_40",
+          "tgl": 17,
+          "tanggal_iso": "2026-12-17",
+          "first_of_day": true,
+          "masuk": 2825000.0,
+          "keluar": 8000.0,
+          "balance": 51516000.0,
+          "ket_masuk": "Cash",
+          "ket_keluar": "Galon"
+        },
+        {
+          "id": "det_nrc_41",
+          "tgl": 17,
+          "tanggal_iso": "2026-12-17",
+          "first_of_day": false,
+          "masuk": 100000.0,
+          "keluar": 0.0,
+          "balance": 51616000.0,
+          "ket_masuk": "",
+          "ket_keluar": ""
+        },
+        {
+          "id": "det_nrc_42",
           "tgl": 18,
           "tanggal_iso": "2026-12-18",
           "first_of_day": true,
           "masuk": 3455000.0,
           "keluar": 0.0,
-          "balance": 56784500.0,
+          "balance": 55071000.0,
+          "ket_masuk": "",
+          "ket_keluar": ""
+        },
+        {
+          "id": "det_nrc_43",
+          "tgl": 18,
+          "tanggal_iso": "2026-12-18",
+          "first_of_day": false,
+          "masuk": 250000.0,
+          "keluar": 0.0,
+          "balance": 55321000.0,
+          "ket_masuk": "",
+          "ket_keluar": ""
+        },
+        {
+          "id": "det_nrc_44",
+          "tgl": 19,
+          "tanggal_iso": "2026-12-19",
+          "first_of_day": true,
+          "masuk": 3075000.0,
+          "keluar": 0.0,
+          "balance": 58396000.0,
+          "ket_masuk": "",
+          "ket_keluar": ""
+        },
+        {
+          "id": "det_nrc_45",
+          "tgl": 20,
+          "tanggal_iso": "2026-12-20",
+          "first_of_day": true,
+          "masuk": 2635000.0,
+          "keluar": 503000.0,
+          "balance": 60528000.0,
+          "ket_masuk": "Transfer",
+          "ket_keluar": "Listrik"
+        },
+        {
+          "id": "det_nrc_46",
+          "tgl": 20,
+          "tanggal_iso": "2026-12-20",
+          "first_of_day": false,
+          "masuk": 1100000.0,
+          "keluar": 0.0,
+          "balance": 61628000.0,
+          "ket_masuk": "",
+          "ket_keluar": ""
+        },
+        {
+          "id": "det_nrc_47",
+          "tgl": 21,
+          "tanggal_iso": "2026-12-21",
+          "first_of_day": true,
+          "masuk": 5510000.0,
+          "keluar": 8000.0,
+          "balance": 67130000.0,
+          "ket_masuk": "Cash",
+          "ket_keluar": "Galon"
+        },
+        {
+          "id": "det_nrc_48",
+          "tgl": 21,
+          "tanggal_iso": "2026-12-21",
+          "first_of_day": false,
+          "masuk": 800000.0,
+          "keluar": 0.0,
+          "balance": 67930000.0,
           "ket_masuk": "",
           "ket_keluar": ""
         }
       ],
       "summary": {
-        "total_masuk": 68805000.0,
-        "total_keluar": 12020500.0,
-        "ending_balance": 56784500.0,
-        "total_rows": 40
+        "total_masuk": 82175000.0,
+        "total_keluar": 14245000.0,
+        "ending_balance": 67930000.0,
+        "total_rows": 48
       },
       "rosterGaji": [
         {
@@ -233682,11 +233956,11 @@
         "omzet": 990743450,
         "cash": 303121000,
         "transfer": 687622450,
-        "cogs": 162868000,
-        "opex": 217908745,
-        "outcome": 380776745,
-        "nettProfit": 609966705,
-        "margin": 61.57,
+        "cogs": 164259500,
+        "opex": 218741745,
+        "outcome": 383001245,
+        "nettProfit": 607742205,
+        "margin": 61.34,
         "months": [
           {
             "month": 1,
@@ -241562,11 +241836,11 @@
             "omzet": 89485000,
             "cash": 13470000,
             "transfer": 76015000,
-            "cogs": 3289500,
-            "opex": 8731000,
-            "outcome": 12020500,
-            "nettProfit": 77464500,
-            "margin": 86.57,
+            "cogs": 4681000,
+            "opex": 9564000,
+            "outcome": 14245000,
+            "nettProfit": 75240000,
+            "margin": 84.08,
             "ads": 2000000,
             "rekapItems": [],
             "pembagian": {
@@ -241876,6 +242150,14 @@
                 "nilai": 950000
               },
               {
+                "tgl": "2026-12-09",
+                "day": 9,
+                "desc": "Batrei A2",
+                "jenis": "COGS",
+                "kategori": "Properti / Consumable Sesi",
+                "nilai": 45000
+              },
+              {
                 "tgl": "2026-12-10",
                 "day": 10,
                 "desc": "Sofa Kulit",
@@ -241884,12 +242166,36 @@
                 "nilai": 850000
               },
               {
+                "tgl": "2026-12-10",
+                "day": 10,
+                "desc": "Batrei A3",
+                "jenis": "COGS",
+                "kategori": "Properti / Consumable Sesi",
+                "nilai": 48500
+              },
+              {
+                "tgl": "2026-12-10",
+                "day": 10,
+                "desc": "Galon",
+                "jenis": "OPEX",
+                "kategori": "Office & Cleaning Supplies",
+                "nilai": 8000
+              },
+              {
                 "tgl": "2026-12-11",
                 "day": 11,
                 "desc": "Frame",
                 "jenis": "COGS",
                 "kategori": "Frame / Album / Packaging",
                 "nilai": 950000
+              },
+              {
+                "tgl": "2026-12-11",
+                "day": 11,
+                "desc": "Lensa",
+                "jenis": "OPEX",
+                "kategori": "OPEX Lainnya",
+                "nilai": 126000
               },
               {
                 "tgl": "2026-12-12",
@@ -241938,6 +242244,54 @@
                 "jenis": "OPEX",
                 "kategori": "Maintenance Studio & Equipment",
                 "nilai": 154000
+              },
+              {
+                "tgl": "2026-12-14",
+                "day": 14,
+                "desc": "Cetakan",
+                "jenis": "COGS",
+                "kategori": "Cetak Foto & Photo Paper",
+                "nilai": 1298000
+              },
+              {
+                "tgl": "2026-12-14",
+                "day": 14,
+                "desc": "Tukang",
+                "jenis": "OPEX",
+                "kategori": "OPEX Lainnya",
+                "nilai": 72000
+              },
+              {
+                "tgl": "2026-12-15",
+                "day": 15,
+                "desc": "Makan Malem Wisuda",
+                "jenis": "OPEX",
+                "kategori": "Konsumsi Crew",
+                "nilai": 108000
+              },
+              {
+                "tgl": "2026-12-17",
+                "day": 17,
+                "desc": "Galon",
+                "jenis": "OPEX",
+                "kategori": "Office & Cleaning Supplies",
+                "nilai": 8000
+              },
+              {
+                "tgl": "2026-12-20",
+                "day": 20,
+                "desc": "Listrik",
+                "jenis": "OPEX",
+                "kategori": "Listrik & Air",
+                "nilai": 503000
+              },
+              {
+                "tgl": "2026-12-21",
+                "day": 21,
+                "desc": "Galon",
+                "jenis": "OPEX",
+                "kategori": "Office & Cleaning Supplies",
+                "nilai": 8000
               }
             ],
             "sheetName": null
@@ -320328,6 +320682,6 @@
       "2026-11"
     ],
     "graceWindowDays": 7,
-    "evaluatedAtWib": "2026-12-23T22:55:00.457777+07:00"
+    "evaluatedAtWib": "2026-12-24T03:03:32.691197+07:00"
   }
 }
