@@ -64730,8 +64730,8 @@
       "paket": "Large Group",
       "tanggalFoto": "2026-12-23",
       "cash": 0.0,
-      "transfer": 250000.0,
-      "total": 250000.0,
+      "transfer": 150000.0,
+      "total": 150000.0,
       "pembayaran": "Lunas",
       "admin": "INDAH",
       "fotografer": ""
@@ -65618,7 +65618,7 @@
       "total": 100000.0,
       "pembayaran": "DP",
       "admin": "INDAH",
-      "fotografer": ""
+      "fotografer": "ADIF"
     },
     {
       "id": "or_407",
@@ -65658,6 +65658,84 @@
       "pembayaran": "Lunas",
       "admin": "INDAH",
       "fotografer": "ADIF"
+    },
+    {
+      "id": "or_410",
+      "tanggal": "2026-12-24",
+      "client": "azfa",
+      "paket": "Large Group",
+      "tanggalFoto": "2026-12-25",
+      "cash": 0.0,
+      "transfer": 100000.0,
+      "total": 100000.0,
+      "pembayaran": "DP",
+      "admin": "INDAH",
+      "fotografer": ""
+    },
+    {
+      "id": "or_411",
+      "tanggal": "2026-12-24",
+      "client": "Rosalia",
+      "paket": "Large Group",
+      "tanggalFoto": "2026-12-24",
+      "cash": 0.0,
+      "transfer": 175000.0,
+      "total": 175000.0,
+      "pembayaran": "Lunas",
+      "admin": "INDAH",
+      "fotografer": "ADIF"
+    },
+    {
+      "id": "or_412",
+      "tanggal": "2026-12-24",
+      "client": "Raihan Marzo",
+      "paket": "Large Group",
+      "tanggalFoto": "2026-12-24",
+      "cash": 0.0,
+      "transfer": 100000.0,
+      "total": 100000.0,
+      "pembayaran": "DP",
+      "admin": "INDAH",
+      "fotografer": ""
+    },
+    {
+      "id": "or_413",
+      "tanggal": "2026-12-24",
+      "client": "Raihan Marzo",
+      "paket": "Large Group",
+      "tanggalFoto": "2026-12-24",
+      "cash": 0.0,
+      "transfer": 125000.0,
+      "total": 125000.0,
+      "pembayaran": "Lunas",
+      "admin": "AMEL",
+      "fotografer": "ADIF"
+    },
+    {
+      "id": "or_414",
+      "tanggal": "2026-12-24",
+      "client": "Tami",
+      "paket": "Photofox",
+      "tanggalFoto": "2026-12-25",
+      "cash": 0.0,
+      "transfer": 100000.0,
+      "total": 100000.0,
+      "pembayaran": "DP",
+      "admin": "AMEL",
+      "fotografer": ""
+    },
+    {
+      "id": "or_415",
+      "tanggal": "2026-12-24",
+      "client": "Tri hayati kamilah",
+      "paket": "Large Group",
+      "tanggalFoto": "2026-12-30",
+      "cash": 0.0,
+      "transfer": 100000.0,
+      "total": 100000.0,
+      "pembayaran": "DP",
+      "admin": "AMEL",
+      "fotografer": ""
     }
   ],
   "shifts": [
@@ -73986,17 +74064,29 @@
     {
       "id": "sh_94",
       "tanggal": "2026-12-24",
-      "nama": "ADIF",
+      "nama": "AMEL",
       "slot": 1
     },
     {
       "id": "sh_95",
+      "tanggal": "2026-12-24",
+      "nama": "ADIF",
+      "slot": 1
+    },
+    {
+      "id": "sh_96",
+      "tanggal": "2026-12-24",
+      "nama": "ADIF",
+      "slot": 1
+    },
+    {
+      "id": "sh_97",
       "tanggal": "2026-12-25",
       "nama": "INDAH",
       "slot": 1
     },
     {
-      "id": "sh_96",
+      "id": "sh_98",
       "tanggal": "2026-12-25",
       "nama": "INDAH",
       "slot": 1
@@ -79711,6 +79801,24 @@
     },
     {
       "id": "ex_nrc_34",
+      "tanggal": "2026-12-18",
+      "bulan": "2026-12",
+      "jenis": "OPEX",
+      "kategori": "Marketing / Ads / KOL",
+      "deskripsi": "Ads",
+      "nilai": 500000.0
+    },
+    {
+      "id": "ex_nrc_35",
+      "tanggal": "2026-12-18",
+      "bulan": "2026-12",
+      "jenis": "OPEX",
+      "kategori": "OPEX Lainnya",
+      "deskripsi": "Sewa Alas Wisuda",
+      "nilai": 490000.0
+    },
+    {
+      "id": "ex_nrc_36",
       "tanggal": "2026-12-20",
       "bulan": "2026-12",
       "jenis": "OPEX",
@@ -79719,13 +79827,31 @@
       "nilai": 503000.0
     },
     {
-      "id": "ex_nrc_35",
+      "id": "ex_nrc_37",
       "tanggal": "2026-12-21",
       "bulan": "2026-12",
       "jenis": "OPEX",
       "kategori": "Office & Cleaning Supplies",
       "deskripsi": "Galon",
       "nilai": 8000.0
+    },
+    {
+      "id": "ex_nrc_38",
+      "tanggal": "2026-12-21",
+      "bulan": "2026-12",
+      "jenis": "COGS",
+      "kategori": "Frame / Album / Packaging",
+      "deskripsi": "Frame",
+      "nilai": 950000.0
+    },
+    {
+      "id": "ex_nrc_39",
+      "tanggal": "2026-12-21",
+      "bulan": "2026-12",
+      "jenis": "OPEX",
+      "kategori": "Marketing / Ads / KOL",
+      "deskripsi": "Ads",
+      "nilai": 500000.0
     }
   ],
   "cashControl": [
@@ -81274,10 +81400,10 @@
     {
       "id": "ld_24",
       "tanggal": "2026-12-24",
-      "leads": 0.0,
-      "dp": 3.0,
-      "sesiFoto": 4.0,
-      "transaksi": 7.0
+      "leads": 30.0,
+      "dp": 7.0,
+      "sesiFoto": 6.0,
+      "transaksi": 13.0
     }
   ],
   "kpi": [
@@ -93603,7 +93729,7 @@
       {
         "tahun": 2026,
         "no": 12,
-        "omzet": 91570000.0
+        "omzet": 92170000.0
       }
     ]
   },
@@ -93952,10 +94078,16 @@
   ],
   "sync": [
     {
-      "id": "sy_20261224-1548",
-      "mulai": "2026-12-24T15:48:44.295482+00:00",
+      "id": "sy_20261224-1758",
+      "mulai": "2026-12-24T17:58:11.728622+00:00",
       "status": "berjalan",
       "ringkas": "Sinkronisasi Smart Lifecycle sedang berlangsung..."
+    },
+    {
+      "id": "sy_20261224-1548",
+      "mulai": "2026-12-24T15:48:44.295482+00:00",
+      "status": "sukses",
+      "ringkas": "Smart Sync OK [2026-12]: 415 order aktif (cutoff 2026-12-24), 232 pipeline Des, 3 bulan frozen dari cache (3 file live diunduh)."
     },
     {
       "id": "sy_20261224-0714",
@@ -95781,7 +95913,7 @@
     "file1_des_id": "1H2KsFGwYojpSuxaw3zzxZ6UZKhMAemdo",
     "file2_des_id": "1ce_o0xCIMfMl4V0tP2R3eQO93fIPR5uOH14RVX4JbgE",
     "wisuda_15des_id": "1dhwxpLiBdJxknLkSUE-RjNTAX-n8gB_P",
-    "last_sync": "2026-12-24T07:14:22.536567+00:00"
+    "last_sync": "2026-12-24T15:48:44.654420+00:00"
   },
   "neracaDetail": [
     {
@@ -126955,6 +127087,24 @@
         },
         {
           "id": "ex_nrc_34",
+          "tanggal": "2026-12-18",
+          "bulan": "2026-12",
+          "jenis": "OPEX",
+          "kategori": "Marketing / Ads / KOL",
+          "deskripsi": "Ads",
+          "nilai": 500000.0
+        },
+        {
+          "id": "ex_nrc_35",
+          "tanggal": "2026-12-18",
+          "bulan": "2026-12",
+          "jenis": "OPEX",
+          "kategori": "OPEX Lainnya",
+          "deskripsi": "Sewa Alas Wisuda",
+          "nilai": 490000.0
+        },
+        {
+          "id": "ex_nrc_36",
           "tanggal": "2026-12-20",
           "bulan": "2026-12",
           "jenis": "OPEX",
@@ -126963,13 +127113,31 @@
           "nilai": 503000.0
         },
         {
-          "id": "ex_nrc_35",
+          "id": "ex_nrc_37",
           "tanggal": "2026-12-21",
           "bulan": "2026-12",
           "jenis": "OPEX",
           "kategori": "Office & Cleaning Supplies",
           "deskripsi": "Galon",
           "nilai": 8000.0
+        },
+        {
+          "id": "ex_nrc_38",
+          "tanggal": "2026-12-21",
+          "bulan": "2026-12",
+          "jenis": "COGS",
+          "kategori": "Frame / Album / Packaging",
+          "deskripsi": "Frame",
+          "nilai": 950000.0
+        },
+        {
+          "id": "ex_nrc_39",
+          "tanggal": "2026-12-21",
+          "bulan": "2026-12",
+          "jenis": "OPEX",
+          "kategori": "Marketing / Ads / KOL",
+          "deskripsi": "Ads",
+          "nilai": 500000.0
         }
       ],
       "detail": [
@@ -127430,10 +127598,10 @@
           "tanggal_iso": "2026-12-18",
           "first_of_day": true,
           "masuk": 3455000.0,
-          "keluar": 0.0,
-          "balance": 55071000.0,
-          "ket_masuk": "",
-          "ket_keluar": ""
+          "keluar": 500000.0,
+          "balance": 54571000.0,
+          "ket_masuk": "Transfer",
+          "ket_keluar": "Ads"
         },
         {
           "id": "det_nrc_43",
@@ -127441,10 +127609,10 @@
           "tanggal_iso": "2026-12-18",
           "first_of_day": false,
           "masuk": 250000.0,
-          "keluar": 0.0,
-          "balance": 55321000.0,
-          "ket_masuk": "",
-          "ket_keluar": ""
+          "keluar": 490000.0,
+          "balance": 54331000.0,
+          "ket_masuk": "Transfer",
+          "ket_keluar": "Sewa Alas Wisuda"
         },
         {
           "id": "det_nrc_44",
@@ -127453,7 +127621,7 @@
           "first_of_day": true,
           "masuk": 3075000.0,
           "keluar": 0.0,
-          "balance": 58396000.0,
+          "balance": 57406000.0,
           "ket_masuk": "",
           "ket_keluar": ""
         },
@@ -127464,7 +127632,7 @@
           "first_of_day": true,
           "masuk": 2635000.0,
           "keluar": 503000.0,
-          "balance": 60528000.0,
+          "balance": 59538000.0,
           "ket_masuk": "Transfer",
           "ket_keluar": "Listrik"
         },
@@ -127475,7 +127643,7 @@
           "first_of_day": false,
           "masuk": 1100000.0,
           "keluar": 0.0,
-          "balance": 61628000.0,
+          "balance": 60638000.0,
           "ket_masuk": "",
           "ket_keluar": ""
         },
@@ -127486,7 +127654,7 @@
           "first_of_day": true,
           "masuk": 5510000.0,
           "keluar": 8000.0,
-          "balance": 67130000.0,
+          "balance": 66140000.0,
           "ket_masuk": "Cash",
           "ket_keluar": "Galon"
         },
@@ -127496,17 +127664,28 @@
           "tanggal_iso": "2026-12-21",
           "first_of_day": false,
           "masuk": 800000.0,
-          "keluar": 0.0,
-          "balance": 67930000.0,
-          "ket_masuk": "",
-          "ket_keluar": ""
+          "keluar": 950000.0,
+          "balance": 65990000.0,
+          "ket_masuk": "Transfer",
+          "ket_keluar": "Frame"
+        },
+        {
+          "id": "det_nrc_49",
+          "tgl": 21,
+          "tanggal_iso": "2026-12-21",
+          "first_of_day": false,
+          "masuk": 0.0,
+          "keluar": 500000.0,
+          "balance": 65490000.0,
+          "ket_masuk": "Transfer",
+          "ket_keluar": "Ads"
         }
       ],
       "summary": {
         "total_masuk": 82175000.0,
-        "total_keluar": 14245000.0,
-        "ending_balance": 67930000.0,
-        "total_rows": 48
+        "total_keluar": 16685000.0,
+        "ending_balance": 65490000.0,
+        "total_rows": 49
       },
       "rosterGaji": [
         {
@@ -127514,18 +127693,18 @@
           "row_idx": 10,
           "nama": "Adif",
           "job": "Fotografer",
-          "q": 23.0,
+          "q": 24.0,
           "q_raw": 0.0,
-          "actual_shift": 23,
+          "actual_shift": 24,
           "cost": 40000.0,
           "is_fixed": false,
-          "total_gaji": 920000.0,
+          "total_gaji": 960000.0,
           "bonus_kpi": 347375.0,
           "additional": 0.0,
           "bonus": 0.0,
           "hukuman": 0.0,
           "bon": 0.0,
-          "thp": 1267375.0,
+          "thp": 1307375.0,
           "status": "Draft"
         },
         {
@@ -127552,18 +127731,18 @@
           "row_idx": 14,
           "nama": "Amel",
           "job": "Admin",
-          "q": 23.0,
+          "q": 24.0,
           "q_raw": 0.0,
-          "actual_shift": 23,
+          "actual_shift": 24,
           "cost": 40000.0,
           "is_fixed": false,
-          "total_gaji": 920000.0,
+          "total_gaji": 960000.0,
           "bonus_kpi": 315394.0,
           "additional": 0.0,
           "bonus": 0.0,
           "hukuman": 0.0,
           "bon": 0.0,
-          "thp": 1235394.0,
+          "thp": 1275394.0,
           "status": "Draft"
         },
         {
@@ -127739,13 +127918,13 @@
         }
       ],
       "rosterSummary": {
-        "total_gaji": 12490000.0,
+        "total_gaji": 12570000.0,
         "total_bonus_kpi": 0.0,
         "total_additional": 0.0,
         "total_bonus": 0.0,
         "total_hukuman": 0.0,
         "total_bon": 0.0,
-        "grand_total_thp": 12490000.0,
+        "grand_total_thp": 12570000.0,
         "total_karyawan": 12
       }
     }
@@ -130401,18 +130580,18 @@
         "row_idx": 10,
         "nama": "Adif",
         "job": "Fotografer",
-        "q": 23.0,
+        "q": 24.0,
         "q_raw": 0.0,
-        "actual_shift": 23,
+        "actual_shift": 24,
         "cost": 40000.0,
         "is_fixed": false,
-        "total_gaji": 920000.0,
+        "total_gaji": 960000.0,
         "bonus_kpi": 347375.0,
         "additional": 0.0,
         "bonus": 0.0,
         "hukuman": 0.0,
         "bon": 0.0,
-        "thp": 1267375.0,
+        "thp": 1307375.0,
         "status": "Draft"
       },
       {
@@ -130439,18 +130618,18 @@
         "row_idx": 14,
         "nama": "Amel",
         "job": "Admin",
-        "q": 23.0,
+        "q": 24.0,
         "q_raw": 0.0,
-        "actual_shift": 23,
+        "actual_shift": 24,
         "cost": 40000.0,
         "is_fixed": false,
-        "total_gaji": 920000.0,
+        "total_gaji": 960000.0,
         "bonus_kpi": 315394.0,
         "additional": 0.0,
         "bonus": 0.0,
         "hukuman": 0.0,
         "bon": 0.0,
-        "thp": 1235394.0,
+        "thp": 1275394.0,
         "status": "Draft"
       },
       {
@@ -189525,12 +189704,12 @@
         "admin": "IN",
         "noHp": "",
         "manual": false,
-        "color": "HIJAU",
-        "statusColor": "hijau",
-        "statusSesi": "confirmed",
-        "statusLabel": "Terjadwal",
-        "statusBadge": "prog",
-        "isDone": false,
+        "color": "BIRU",
+        "statusColor": "biru",
+        "statusSesi": "done",
+        "statusLabel": "Selesai / Hadir",
+        "statusBadge": "crit",
+        "isDone": true,
         "isReschedule": false,
         "dp": 0.0,
         "sisaPelunasan": 175000.0,
@@ -189550,12 +189729,12 @@
         "admin": "IN",
         "noHp": "lunas limbo",
         "manual": false,
-        "color": "HIJAU",
-        "statusColor": "hijau",
-        "statusSesi": "confirmed",
-        "statusLabel": "Terjadwal",
-        "statusBadge": "prog",
-        "isDone": false,
+        "color": "BIRU",
+        "statusColor": "biru",
+        "statusSesi": "done",
+        "statusLabel": "Selesai / Hadir",
+        "statusBadge": "crit",
+        "isDone": true,
         "isReschedule": false,
         "dp": 100000.0,
         "sisaPelunasan": 0.0,
@@ -189563,6 +189742,56 @@
       },
       {
         "id": "sc_bk_182",
+        "tgl": "2026-12-24",
+        "waktu": "16:20",
+        "studio": "Studio 1",
+        "studioNama": "Studio 1",
+        "nama": "Raihan Marzo",
+        "paket": "Large Group",
+        "paketRaw": "LG 9",
+        "jmlOrang": 9,
+        "harga": 225000.0,
+        "admin": "IN",
+        "noHp": "dp 100",
+        "manual": false,
+        "color": "BIRU",
+        "statusColor": "biru",
+        "statusSesi": "done",
+        "statusLabel": "Selesai / Hadir",
+        "statusBadge": "crit",
+        "isDone": true,
+        "isReschedule": false,
+        "dp": 100000.0,
+        "sisaPelunasan": 125000.0,
+        "kategori": "Studio Reguler"
+      },
+      {
+        "id": "sc_bk_183",
+        "tgl": "2026-12-24",
+        "waktu": "17:00",
+        "studio": "Studio 1",
+        "studioNama": "Studio 1",
+        "nama": "Agung Wira Yuda",
+        "paket": "Single",
+        "paketRaw": "Single",
+        "jmlOrang": 1,
+        "harga": 100000.0,
+        "admin": "IN",
+        "noHp": "",
+        "manual": false,
+        "color": "ORANGE",
+        "statusColor": "orange",
+        "statusSesi": "reschedule",
+        "statusLabel": "Reschedule / Kendala",
+        "statusBadge": "warn",
+        "isDone": false,
+        "isReschedule": true,
+        "dp": 0.0,
+        "sisaPelunasan": 0.0,
+        "kategori": "Studio Reguler"
+      },
+      {
+        "id": "sc_bk_184",
         "tgl": "2026-12-25",
         "waktu": "09:30",
         "studio": "Studio 1",
@@ -189587,7 +189816,32 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_183",
+        "id": "sc_bk_185",
+        "tgl": "2026-12-25",
+        "waktu": "12:30",
+        "studio": "Studio 1",
+        "studioNama": "Studio 1",
+        "nama": "Tami",
+        "paket": "Photofox",
+        "paketRaw": "Photofox",
+        "jmlOrang": 1,
+        "harga": 200000.0,
+        "admin": "AL",
+        "noHp": "limbo",
+        "manual": false,
+        "color": "HIJAU",
+        "statusColor": "hijau",
+        "statusSesi": "confirmed",
+        "statusLabel": "Terjadwal",
+        "statusBadge": "prog",
+        "isDone": false,
+        "isReschedule": false,
+        "dp": 0.0,
+        "sisaPelunasan": 200000.0,
+        "kategori": "Studio Reguler"
+      },
+      {
+        "id": "sc_bk_186",
         "tgl": "2026-12-25",
         "waktu": "13:40",
         "studio": "Studio 1",
@@ -189612,7 +189866,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_184",
+        "id": "sc_bk_187",
         "tgl": "2026-12-25",
         "waktu": "14:20",
         "studio": "Studio 1",
@@ -189637,9 +189891,9 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_185",
+        "id": "sc_bk_188",
         "tgl": "2026-12-25",
-        "waktu": "16:00",
+        "waktu": "17:00",
         "studio": "Studio 1",
         "studioNama": "Studio 1",
         "nama": "Tya",
@@ -189662,7 +189916,57 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_186",
+        "id": "sc_bk_189",
+        "tgl": "2026-12-25",
+        "waktu": "19:00",
+        "studio": "Studio 1",
+        "studioNama": "Studio 1",
+        "nama": "azfa",
+        "paket": "Large Group",
+        "paketRaw": "LG 40",
+        "jmlOrang": 40,
+        "harga": 1000000.0,
+        "admin": "IN",
+        "noHp": "dp 100",
+        "manual": false,
+        "color": "HIJAU",
+        "statusColor": "hijau",
+        "statusSesi": "confirmed",
+        "statusLabel": "Terjadwal",
+        "statusBadge": "prog",
+        "isDone": false,
+        "isReschedule": false,
+        "dp": 100000.0,
+        "sisaPelunasan": 900000.0,
+        "kategori": "Studio Reguler"
+      },
+      {
+        "id": "sc_bk_190",
+        "tgl": "2026-12-25",
+        "waktu": "20:00",
+        "studio": "Studio 1",
+        "studioNama": "Studio 1",
+        "nama": "ilham musadad",
+        "paket": "Graduation",
+        "paketRaw": "Graduation",
+        "jmlOrang": 1,
+        "harga": 350000.0,
+        "admin": "AL",
+        "noHp": "Wooden",
+        "manual": false,
+        "color": "HIJAU",
+        "statusColor": "hijau",
+        "statusSesi": "confirmed",
+        "statusLabel": "Terjadwal",
+        "statusBadge": "prog",
+        "isDone": false,
+        "isReschedule": false,
+        "dp": 0.0,
+        "sisaPelunasan": 350000.0,
+        "kategori": "Studio Reguler"
+      },
+      {
+        "id": "sc_bk_191",
         "tgl": "2026-12-26",
         "waktu": "09:30",
         "studio": "Studio 1",
@@ -189687,7 +189991,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_187",
+        "id": "sc_bk_192",
         "tgl": "2026-12-26",
         "waktu": "10:30",
         "studio": "Studio 1",
@@ -189712,7 +190016,32 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_188",
+        "id": "sc_bk_193",
+        "tgl": "2026-12-26",
+        "waktu": "11:30",
+        "studio": "Studio 1",
+        "studioNama": "Studio 1",
+        "nama": "aya",
+        "paket": "Family A",
+        "paketRaw": "Family A",
+        "jmlOrang": 1,
+        "harga": 350000.0,
+        "admin": "IN",
+        "noHp": "concrete",
+        "manual": false,
+        "color": "HIJAU",
+        "statusColor": "hijau",
+        "statusSesi": "confirmed",
+        "statusLabel": "Terjadwal",
+        "statusBadge": "prog",
+        "isDone": false,
+        "isReschedule": false,
+        "dp": 0.0,
+        "sisaPelunasan": 350000.0,
+        "kategori": "Studio Reguler"
+      },
+      {
+        "id": "sc_bk_194",
         "tgl": "2026-12-26",
         "waktu": "13:00",
         "studio": "Studio 1",
@@ -189737,7 +190066,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_189",
+        "id": "sc_bk_195",
         "tgl": "2026-12-26",
         "waktu": "15:00",
         "studio": "Studio 1",
@@ -189762,7 +190091,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_190",
+        "id": "sc_bk_196",
         "tgl": "2026-12-27",
         "waktu": "10:00",
         "studio": "Studio 1",
@@ -189787,7 +190116,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_191",
+        "id": "sc_bk_197",
         "tgl": "2026-12-27",
         "waktu": "12:30",
         "studio": "Studio 1",
@@ -189812,7 +190141,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_192",
+        "id": "sc_bk_198",
         "tgl": "2026-12-28",
         "waktu": "10:30",
         "studio": "Studio 1",
@@ -189837,7 +190166,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_193",
+        "id": "sc_bk_199",
         "tgl": "2026-12-28",
         "waktu": "11:30",
         "studio": "Studio 1",
@@ -189862,7 +190191,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_194",
+        "id": "sc_bk_200",
         "tgl": "2026-12-29",
         "waktu": "10:00",
         "studio": "Studio 1",
@@ -189887,7 +190216,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_195",
+        "id": "sc_bk_201",
         "tgl": "2026-12-29",
         "waktu": "19:00",
         "studio": "Studio 1",
@@ -189912,7 +190241,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_196",
+        "id": "sc_bk_202",
         "tgl": "2026-12-30",
         "waktu": "10:00",
         "studio": "Studio 1",
@@ -189937,7 +190266,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_197",
+        "id": "sc_bk_203",
         "tgl": "2026-12-30",
         "waktu": "11:00",
         "studio": "Studio 1",
@@ -189962,7 +190291,32 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_198",
+        "id": "sc_bk_204",
+        "tgl": "2026-12-30",
+        "waktu": "12:00",
+        "studio": "Studio 1",
+        "studioNama": "Studio 1",
+        "nama": "Tri hayati kamilah",
+        "paket": "Large Group",
+        "paketRaw": "LG 37",
+        "jmlOrang": 37,
+        "harga": 925000.0,
+        "admin": "AL",
+        "noHp": "dp 100",
+        "manual": false,
+        "color": "HIJAU",
+        "statusColor": "hijau",
+        "statusSesi": "confirmed",
+        "statusLabel": "Terjadwal",
+        "statusBadge": "prog",
+        "isDone": false,
+        "isReschedule": false,
+        "dp": 100000.0,
+        "sisaPelunasan": 825000.0,
+        "kategori": "Studio Reguler"
+      },
+      {
+        "id": "sc_bk_205",
         "tgl": "2026-12-30",
         "waktu": "16:00",
         "studio": "Studio 1",
@@ -234164,14 +234518,14 @@
       },
       "2026": {
         "year": "2026",
-        "omzet": 992828450,
+        "omzet": 993428450,
         "cash": 303121000,
-        "transfer": 689707450,
-        "cogs": 164259500,
-        "opex": 218741745,
-        "outcome": 383001245,
-        "nettProfit": 609827205,
-        "margin": 61.42,
+        "transfer": 690307450,
+        "cogs": 165209500,
+        "opex": 220231745,
+        "outcome": 385441245,
+        "nettProfit": 607987205,
+        "margin": 61.2,
         "months": [
           {
             "month": 1,
@@ -242044,15 +242398,15 @@
           {
             "month": 12,
             "name": "Desember",
-            "omzet": 91570000,
+            "omzet": 92170000,
             "cash": 13470000,
-            "transfer": 78100000,
-            "cogs": 4681000,
-            "opex": 9564000,
-            "outcome": 14245000,
-            "nettProfit": 77325000,
-            "margin": 84.44,
-            "ads": 2000000,
+            "transfer": 78700000,
+            "cogs": 5631000,
+            "opex": 11054000,
+            "outcome": 16685000,
+            "nettProfit": 75485000,
+            "margin": 81.9,
+            "ads": 3000000,
             "rekapItems": [],
             "pembagian": {
               "investor": 0,
@@ -242198,8 +242552,8 @@
                 "tgl": "2026-12-20",
                 "day": 20,
                 "cash": 1100000,
-                "transfer": 2635000,
-                "total": 3735000
+                "transfer": 2535000,
+                "total": 3635000
               },
               {
                 "tgl": "2026-12-21",
@@ -242226,8 +242580,8 @@
                 "tgl": "2026-12-24",
                 "day": 24,
                 "cash": 0,
-                "transfer": 2085000,
-                "total": 2085000
+                "transfer": 2785000,
+                "total": 2785000
               }
             ],
             "expenses": [
@@ -242496,6 +242850,22 @@
                 "nilai": 8000
               },
               {
+                "tgl": "2026-12-18",
+                "day": 18,
+                "desc": "Ads",
+                "jenis": "OPEX",
+                "kategori": "Marketing / Ads / KOL",
+                "nilai": 500000
+              },
+              {
+                "tgl": "2026-12-18",
+                "day": 18,
+                "desc": "Sewa Alas Wisuda",
+                "jenis": "OPEX",
+                "kategori": "OPEX Lainnya",
+                "nilai": 490000
+              },
+              {
                 "tgl": "2026-12-20",
                 "day": 20,
                 "desc": "Listrik",
@@ -242510,6 +242880,22 @@
                 "jenis": "OPEX",
                 "kategori": "Office & Cleaning Supplies",
                 "nilai": 8000
+              },
+              {
+                "tgl": "2026-12-21",
+                "day": 21,
+                "desc": "Frame",
+                "jenis": "COGS",
+                "kategori": "Frame / Album / Packaging",
+                "nilai": 950000
+              },
+              {
+                "tgl": "2026-12-21",
+                "day": 21,
+                "desc": "Ads",
+                "jenis": "OPEX",
+                "kategori": "Marketing / Ads / KOL",
+                "nilai": 500000
               }
             ],
             "sheetName": null
@@ -277095,8 +277481,8 @@
           "paket": "Large Group",
           "tanggalFoto": "2026-12-23",
           "cash": 0.0,
-          "transfer": 250000.0,
-          "total": 250000.0,
+          "transfer": 150000.0,
+          "total": 150000.0,
           "pembayaran": "Lunas",
           "admin": "INDAH",
           "fotografer": ""
@@ -277983,7 +278369,7 @@
           "total": 100000.0,
           "pembayaran": "DP",
           "admin": "INDAH",
-          "fotografer": ""
+          "fotografer": "ADIF"
         },
         {
           "id": "or_407",
@@ -278023,6 +278409,84 @@
           "pembayaran": "Lunas",
           "admin": "INDAH",
           "fotografer": "ADIF"
+        },
+        {
+          "id": "or_410",
+          "tanggal": "2026-12-24",
+          "client": "azfa",
+          "paket": "Large Group",
+          "tanggalFoto": "2026-12-25",
+          "cash": 0.0,
+          "transfer": 100000.0,
+          "total": 100000.0,
+          "pembayaran": "DP",
+          "admin": "INDAH",
+          "fotografer": ""
+        },
+        {
+          "id": "or_411",
+          "tanggal": "2026-12-24",
+          "client": "Rosalia",
+          "paket": "Large Group",
+          "tanggalFoto": "2026-12-24",
+          "cash": 0.0,
+          "transfer": 175000.0,
+          "total": 175000.0,
+          "pembayaran": "Lunas",
+          "admin": "INDAH",
+          "fotografer": "ADIF"
+        },
+        {
+          "id": "or_412",
+          "tanggal": "2026-12-24",
+          "client": "Raihan Marzo",
+          "paket": "Large Group",
+          "tanggalFoto": "2026-12-24",
+          "cash": 0.0,
+          "transfer": 100000.0,
+          "total": 100000.0,
+          "pembayaran": "DP",
+          "admin": "INDAH",
+          "fotografer": ""
+        },
+        {
+          "id": "or_413",
+          "tanggal": "2026-12-24",
+          "client": "Raihan Marzo",
+          "paket": "Large Group",
+          "tanggalFoto": "2026-12-24",
+          "cash": 0.0,
+          "transfer": 125000.0,
+          "total": 125000.0,
+          "pembayaran": "Lunas",
+          "admin": "AMEL",
+          "fotografer": "ADIF"
+        },
+        {
+          "id": "or_414",
+          "tanggal": "2026-12-24",
+          "client": "Tami",
+          "paket": "Photofox",
+          "tanggalFoto": "2026-12-25",
+          "cash": 0.0,
+          "transfer": 100000.0,
+          "total": 100000.0,
+          "pembayaran": "DP",
+          "admin": "AMEL",
+          "fotografer": ""
+        },
+        {
+          "id": "or_415",
+          "tanggal": "2026-12-24",
+          "client": "Tri hayati kamilah",
+          "paket": "Large Group",
+          "tanggalFoto": "2026-12-30",
+          "cash": 0.0,
+          "transfer": 100000.0,
+          "total": 100000.0,
+          "pembayaran": "DP",
+          "admin": "AMEL",
+          "fotografer": ""
         }
       ],
       "shifts": [
@@ -278587,17 +279051,29 @@
         {
           "id": "sh_94",
           "tanggal": "2026-12-24",
-          "nama": "ADIF",
+          "nama": "AMEL",
           "slot": 1
         },
         {
           "id": "sh_95",
+          "tanggal": "2026-12-24",
+          "nama": "ADIF",
+          "slot": 1
+        },
+        {
+          "id": "sh_96",
+          "tanggal": "2026-12-24",
+          "nama": "ADIF",
+          "slot": 1
+        },
+        {
+          "id": "sh_97",
           "tanggal": "2026-12-25",
           "nama": "INDAH",
           "slot": 1
         },
         {
-          "id": "sh_96",
+          "id": "sh_98",
           "tanggal": "2026-12-25",
           "nama": "INDAH",
           "slot": 1
@@ -278948,10 +279424,10 @@
         {
           "id": "ld_24",
           "tanggal": "2026-12-24",
-          "leads": 0.0,
-          "dp": 3.0,
-          "sesiFoto": 4.0,
-          "transaksi": 7.0
+          "leads": 30.0,
+          "dp": 7.0,
+          "sesiFoto": 6.0,
+          "transaksi": 13.0
         },
         {
           "id": "ld_25",
@@ -299110,17 +299586,17 @@
     },
     "2026-12": {
       "bulan": "2026-12",
-      "totalBookings": 225,
-      "potentialOmzet": 93575000.0,
-      "totalDp": 21820000.0,
-      "estimateCashIn": 5400000.0,
-      "remainingCashIn": 5400000.0,
-      "totalPipelineCashIn": 71755000.0,
+      "totalBookings": 232,
+      "potentialOmzet": 96725000.0,
+      "totalDp": 22120000.0,
+      "estimateCashIn": 7850000.0,
+      "remainingCashIn": 7850000.0,
+      "totalPipelineCashIn": 74605000.0,
       "breakdown": {
         "reguler": {
-          "sesi": 198,
-          "nilai": 84400000.0,
-          "dp": 19070000.0
+          "sesi": 205,
+          "nilai": 87550000.0,
+          "dp": 19370000.0
         },
         "wisudaUnsoed15Des": {
           "sesi": 27,
@@ -299130,20 +299606,20 @@
       },
       "statusBreakdown": {
         "done": {
-          "sesi": 202,
-          "nilai": 85625000.0,
-          "dp": 20220000.0,
-          "cashIn": 65655000.0
+          "sesi": 205,
+          "nilai": 86125000.0,
+          "dp": 20420000.0,
+          "cashIn": 65955000.0
         },
         "confirmed": {
-          "sesi": 19,
-          "nilai": 6800000.0,
-          "dp": 1400000.0,
-          "cashIn": 5400000.0
+          "sesi": 22,
+          "nilai": 9350000.0,
+          "dp": 1500000.0,
+          "cashIn": 7850000.0
         },
         "reschedule": {
-          "sesi": 4,
-          "nilai": 1150000.0,
+          "sesi": 5,
+          "nilai": 1250000.0,
           "dp": 200000.0,
           "cashIn": 0.0
         }
@@ -304340,12 +304816,12 @@
           "admin": "IN",
           "noHp": "",
           "manual": false,
-          "color": "HIJAU",
-          "statusColor": "hijau",
-          "statusSesi": "confirmed",
-          "statusLabel": "Terjadwal",
-          "statusBadge": "prog",
-          "isDone": false,
+          "color": "BIRU",
+          "statusColor": "biru",
+          "statusSesi": "done",
+          "statusLabel": "Selesai / Hadir",
+          "statusBadge": "crit",
+          "isDone": true,
           "isReschedule": false,
           "dp": 0.0,
           "sisaPelunasan": 175000.0,
@@ -304365,12 +304841,12 @@
           "admin": "IN",
           "noHp": "lunas limbo",
           "manual": false,
-          "color": "HIJAU",
-          "statusColor": "hijau",
-          "statusSesi": "confirmed",
-          "statusLabel": "Terjadwal",
-          "statusBadge": "prog",
-          "isDone": false,
+          "color": "BIRU",
+          "statusColor": "biru",
+          "statusSesi": "done",
+          "statusLabel": "Selesai / Hadir",
+          "statusBadge": "crit",
+          "isDone": true,
           "isReschedule": false,
           "dp": 100000.0,
           "sisaPelunasan": 0.0,
@@ -304378,6 +304854,56 @@
         },
         {
           "id": "sc_bk_182",
+          "tgl": "2026-12-24",
+          "waktu": "16:20",
+          "studio": "Studio 1",
+          "studioNama": "Studio 1",
+          "nama": "Raihan Marzo",
+          "paket": "Large Group",
+          "paketRaw": "LG 9",
+          "jmlOrang": 9,
+          "harga": 225000.0,
+          "admin": "IN",
+          "noHp": "dp 100",
+          "manual": false,
+          "color": "BIRU",
+          "statusColor": "biru",
+          "statusSesi": "done",
+          "statusLabel": "Selesai / Hadir",
+          "statusBadge": "crit",
+          "isDone": true,
+          "isReschedule": false,
+          "dp": 100000.0,
+          "sisaPelunasan": 125000.0,
+          "kategori": "Studio Reguler"
+        },
+        {
+          "id": "sc_bk_183",
+          "tgl": "2026-12-24",
+          "waktu": "17:00",
+          "studio": "Studio 1",
+          "studioNama": "Studio 1",
+          "nama": "Agung Wira Yuda",
+          "paket": "Single",
+          "paketRaw": "Single",
+          "jmlOrang": 1,
+          "harga": 100000.0,
+          "admin": "IN",
+          "noHp": "",
+          "manual": false,
+          "color": "ORANGE",
+          "statusColor": "orange",
+          "statusSesi": "reschedule",
+          "statusLabel": "Reschedule / Kendala",
+          "statusBadge": "warn",
+          "isDone": false,
+          "isReschedule": true,
+          "dp": 0.0,
+          "sisaPelunasan": 0.0,
+          "kategori": "Studio Reguler"
+        },
+        {
+          "id": "sc_bk_184",
           "tgl": "2026-12-25",
           "waktu": "09:30",
           "studio": "Studio 1",
@@ -304402,7 +304928,32 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_183",
+          "id": "sc_bk_185",
+          "tgl": "2026-12-25",
+          "waktu": "12:30",
+          "studio": "Studio 1",
+          "studioNama": "Studio 1",
+          "nama": "Tami",
+          "paket": "Photofox",
+          "paketRaw": "Photofox",
+          "jmlOrang": 1,
+          "harga": 200000.0,
+          "admin": "AL",
+          "noHp": "limbo",
+          "manual": false,
+          "color": "HIJAU",
+          "statusColor": "hijau",
+          "statusSesi": "confirmed",
+          "statusLabel": "Terjadwal",
+          "statusBadge": "prog",
+          "isDone": false,
+          "isReschedule": false,
+          "dp": 0.0,
+          "sisaPelunasan": 200000.0,
+          "kategori": "Studio Reguler"
+        },
+        {
+          "id": "sc_bk_186",
           "tgl": "2026-12-25",
           "waktu": "13:40",
           "studio": "Studio 1",
@@ -304427,7 +304978,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_184",
+          "id": "sc_bk_187",
           "tgl": "2026-12-25",
           "waktu": "14:20",
           "studio": "Studio 1",
@@ -304452,9 +305003,9 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_185",
+          "id": "sc_bk_188",
           "tgl": "2026-12-25",
-          "waktu": "16:00",
+          "waktu": "17:00",
           "studio": "Studio 1",
           "studioNama": "Studio 1",
           "nama": "Tya",
@@ -304477,7 +305028,57 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_186",
+          "id": "sc_bk_189",
+          "tgl": "2026-12-25",
+          "waktu": "19:00",
+          "studio": "Studio 1",
+          "studioNama": "Studio 1",
+          "nama": "azfa",
+          "paket": "Large Group",
+          "paketRaw": "LG 40",
+          "jmlOrang": 40,
+          "harga": 1000000.0,
+          "admin": "IN",
+          "noHp": "dp 100",
+          "manual": false,
+          "color": "HIJAU",
+          "statusColor": "hijau",
+          "statusSesi": "confirmed",
+          "statusLabel": "Terjadwal",
+          "statusBadge": "prog",
+          "isDone": false,
+          "isReschedule": false,
+          "dp": 100000.0,
+          "sisaPelunasan": 900000.0,
+          "kategori": "Studio Reguler"
+        },
+        {
+          "id": "sc_bk_190",
+          "tgl": "2026-12-25",
+          "waktu": "20:00",
+          "studio": "Studio 1",
+          "studioNama": "Studio 1",
+          "nama": "ilham musadad",
+          "paket": "Graduation",
+          "paketRaw": "Graduation",
+          "jmlOrang": 1,
+          "harga": 350000.0,
+          "admin": "AL",
+          "noHp": "Wooden",
+          "manual": false,
+          "color": "HIJAU",
+          "statusColor": "hijau",
+          "statusSesi": "confirmed",
+          "statusLabel": "Terjadwal",
+          "statusBadge": "prog",
+          "isDone": false,
+          "isReschedule": false,
+          "dp": 0.0,
+          "sisaPelunasan": 350000.0,
+          "kategori": "Studio Reguler"
+        },
+        {
+          "id": "sc_bk_191",
           "tgl": "2026-12-26",
           "waktu": "09:30",
           "studio": "Studio 1",
@@ -304502,7 +305103,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_187",
+          "id": "sc_bk_192",
           "tgl": "2026-12-26",
           "waktu": "10:30",
           "studio": "Studio 1",
@@ -304527,7 +305128,32 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_188",
+          "id": "sc_bk_193",
+          "tgl": "2026-12-26",
+          "waktu": "11:30",
+          "studio": "Studio 1",
+          "studioNama": "Studio 1",
+          "nama": "aya",
+          "paket": "Family A",
+          "paketRaw": "Family A",
+          "jmlOrang": 1,
+          "harga": 350000.0,
+          "admin": "IN",
+          "noHp": "concrete",
+          "manual": false,
+          "color": "HIJAU",
+          "statusColor": "hijau",
+          "statusSesi": "confirmed",
+          "statusLabel": "Terjadwal",
+          "statusBadge": "prog",
+          "isDone": false,
+          "isReschedule": false,
+          "dp": 0.0,
+          "sisaPelunasan": 350000.0,
+          "kategori": "Studio Reguler"
+        },
+        {
+          "id": "sc_bk_194",
           "tgl": "2026-12-26",
           "waktu": "13:00",
           "studio": "Studio 1",
@@ -304552,7 +305178,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_189",
+          "id": "sc_bk_195",
           "tgl": "2026-12-26",
           "waktu": "15:00",
           "studio": "Studio 1",
@@ -304577,7 +305203,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_190",
+          "id": "sc_bk_196",
           "tgl": "2026-12-27",
           "waktu": "10:00",
           "studio": "Studio 1",
@@ -304602,7 +305228,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_191",
+          "id": "sc_bk_197",
           "tgl": "2026-12-27",
           "waktu": "12:30",
           "studio": "Studio 1",
@@ -304627,7 +305253,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_192",
+          "id": "sc_bk_198",
           "tgl": "2026-12-28",
           "waktu": "10:30",
           "studio": "Studio 1",
@@ -304652,7 +305278,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_193",
+          "id": "sc_bk_199",
           "tgl": "2026-12-28",
           "waktu": "11:30",
           "studio": "Studio 1",
@@ -304677,7 +305303,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_194",
+          "id": "sc_bk_200",
           "tgl": "2026-12-29",
           "waktu": "10:00",
           "studio": "Studio 1",
@@ -304702,7 +305328,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_195",
+          "id": "sc_bk_201",
           "tgl": "2026-12-29",
           "waktu": "19:00",
           "studio": "Studio 1",
@@ -304727,7 +305353,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_196",
+          "id": "sc_bk_202",
           "tgl": "2026-12-30",
           "waktu": "10:00",
           "studio": "Studio 1",
@@ -304752,7 +305378,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_197",
+          "id": "sc_bk_203",
           "tgl": "2026-12-30",
           "waktu": "11:00",
           "studio": "Studio 1",
@@ -304777,7 +305403,32 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_198",
+          "id": "sc_bk_204",
+          "tgl": "2026-12-30",
+          "waktu": "12:00",
+          "studio": "Studio 1",
+          "studioNama": "Studio 1",
+          "nama": "Tri hayati kamilah",
+          "paket": "Large Group",
+          "paketRaw": "LG 37",
+          "jmlOrang": 37,
+          "harga": 925000.0,
+          "admin": "AL",
+          "noHp": "dp 100",
+          "manual": false,
+          "color": "HIJAU",
+          "statusColor": "hijau",
+          "statusSesi": "confirmed",
+          "statusLabel": "Terjadwal",
+          "statusBadge": "prog",
+          "isDone": false,
+          "isReschedule": false,
+          "dp": 100000.0,
+          "sisaPelunasan": 825000.0,
+          "kategori": "Studio Reguler"
+        },
+        {
+          "id": "sc_bk_205",
           "tgl": "2026-12-30",
           "waktu": "16:00",
           "studio": "Studio 1",
@@ -313207,8 +313858,8 @@
         "paket": "Large Group",
         "tanggalFoto": "2026-12-23",
         "cash": 0.0,
-        "transfer": 250000.0,
-        "total": 250000.0,
+        "transfer": 150000.0,
+        "total": 150000.0,
         "pembayaran": "Lunas",
         "admin": "INDAH",
         "fotografer": ""
@@ -314095,7 +314746,7 @@
         "total": 100000.0,
         "pembayaran": "DP",
         "admin": "INDAH",
-        "fotografer": ""
+        "fotografer": "ADIF"
       },
       {
         "id": "or_407",
@@ -314135,6 +314786,84 @@
         "pembayaran": "Lunas",
         "admin": "INDAH",
         "fotografer": "ADIF"
+      },
+      {
+        "id": "or_410",
+        "tanggal": "2026-12-24",
+        "client": "azfa",
+        "paket": "Large Group",
+        "tanggalFoto": "2026-12-25",
+        "cash": 0.0,
+        "transfer": 100000.0,
+        "total": 100000.0,
+        "pembayaran": "DP",
+        "admin": "INDAH",
+        "fotografer": ""
+      },
+      {
+        "id": "or_411",
+        "tanggal": "2026-12-24",
+        "client": "Rosalia",
+        "paket": "Large Group",
+        "tanggalFoto": "2026-12-24",
+        "cash": 0.0,
+        "transfer": 175000.0,
+        "total": 175000.0,
+        "pembayaran": "Lunas",
+        "admin": "INDAH",
+        "fotografer": "ADIF"
+      },
+      {
+        "id": "or_412",
+        "tanggal": "2026-12-24",
+        "client": "Raihan Marzo",
+        "paket": "Large Group",
+        "tanggalFoto": "2026-12-24",
+        "cash": 0.0,
+        "transfer": 100000.0,
+        "total": 100000.0,
+        "pembayaran": "DP",
+        "admin": "INDAH",
+        "fotografer": ""
+      },
+      {
+        "id": "or_413",
+        "tanggal": "2026-12-24",
+        "client": "Raihan Marzo",
+        "paket": "Large Group",
+        "tanggalFoto": "2026-12-24",
+        "cash": 0.0,
+        "transfer": 125000.0,
+        "total": 125000.0,
+        "pembayaran": "Lunas",
+        "admin": "AMEL",
+        "fotografer": "ADIF"
+      },
+      {
+        "id": "or_414",
+        "tanggal": "2026-12-24",
+        "client": "Tami",
+        "paket": "Photofox",
+        "tanggalFoto": "2026-12-25",
+        "cash": 0.0,
+        "transfer": 100000.0,
+        "total": 100000.0,
+        "pembayaran": "DP",
+        "admin": "AMEL",
+        "fotografer": ""
+      },
+      {
+        "id": "or_415",
+        "tanggal": "2026-12-24",
+        "client": "Tri hayati kamilah",
+        "paket": "Large Group",
+        "tanggalFoto": "2026-12-30",
+        "cash": 0.0,
+        "transfer": 100000.0,
+        "total": 100000.0,
+        "pembayaran": "DP",
+        "admin": "AMEL",
+        "fotografer": ""
       }
     ],
     "shifts": [
@@ -314699,17 +315428,29 @@
       {
         "id": "sh_94",
         "tanggal": "2026-12-24",
-        "nama": "ADIF",
+        "nama": "AMEL",
         "slot": 1
       },
       {
         "id": "sh_95",
+        "tanggal": "2026-12-24",
+        "nama": "ADIF",
+        "slot": 1
+      },
+      {
+        "id": "sh_96",
+        "tanggal": "2026-12-24",
+        "nama": "ADIF",
+        "slot": 1
+      },
+      {
+        "id": "sh_97",
         "tanggal": "2026-12-25",
         "nama": "INDAH",
         "slot": 1
       },
       {
-        "id": "sh_96",
+        "id": "sh_98",
         "tanggal": "2026-12-25",
         "nama": "INDAH",
         "slot": 1
@@ -315060,10 +315801,10 @@
       {
         "id": "ld_24",
         "tanggal": "2026-12-24",
-        "leads": 0.0,
-        "dp": 3.0,
-        "sesiFoto": 4.0,
-        "transaksi": 7.0
+        "leads": 30.0,
+        "dp": 7.0,
+        "sesiFoto": 6.0,
+        "transaksi": 13.0
       },
       {
         "id": "ld_25",
@@ -315587,17 +316328,17 @@
   },
   "desemberPipeline": {
     "bulan": "2026-12",
-    "totalBookings": 225,
-    "potentialOmzet": 93575000.0,
-    "totalDp": 21820000.0,
-    "estimateCashIn": 5400000.0,
-    "remainingCashIn": 5400000.0,
-    "totalPipelineCashIn": 71755000.0,
+    "totalBookings": 232,
+    "potentialOmzet": 96725000.0,
+    "totalDp": 22120000.0,
+    "estimateCashIn": 7850000.0,
+    "remainingCashIn": 7850000.0,
+    "totalPipelineCashIn": 74605000.0,
     "breakdown": {
       "reguler": {
-        "sesi": 198,
-        "nilai": 84400000.0,
-        "dp": 19070000.0
+        "sesi": 205,
+        "nilai": 87550000.0,
+        "dp": 19370000.0
       },
       "wisudaUnsoed15Des": {
         "sesi": 27,
@@ -315607,20 +316348,20 @@
     },
     "statusBreakdown": {
       "done": {
-        "sesi": 202,
-        "nilai": 85625000.0,
-        "dp": 20220000.0,
-        "cashIn": 65655000.0
+        "sesi": 205,
+        "nilai": 86125000.0,
+        "dp": 20420000.0,
+        "cashIn": 65955000.0
       },
       "confirmed": {
-        "sesi": 19,
-        "nilai": 6800000.0,
-        "dp": 1400000.0,
-        "cashIn": 5400000.0
+        "sesi": 22,
+        "nilai": 9350000.0,
+        "dp": 1500000.0,
+        "cashIn": 7850000.0
       },
       "reschedule": {
-        "sesi": 4,
-        "nilai": 1150000.0,
+        "sesi": 5,
+        "nilai": 1250000.0,
         "dp": 200000.0,
         "cashIn": 0.0
       }
@@ -320817,12 +321558,12 @@
         "admin": "IN",
         "noHp": "",
         "manual": false,
-        "color": "HIJAU",
-        "statusColor": "hijau",
-        "statusSesi": "confirmed",
-        "statusLabel": "Terjadwal",
-        "statusBadge": "prog",
-        "isDone": false,
+        "color": "BIRU",
+        "statusColor": "biru",
+        "statusSesi": "done",
+        "statusLabel": "Selesai / Hadir",
+        "statusBadge": "crit",
+        "isDone": true,
         "isReschedule": false,
         "dp": 0.0,
         "sisaPelunasan": 175000.0,
@@ -320842,12 +321583,12 @@
         "admin": "IN",
         "noHp": "lunas limbo",
         "manual": false,
-        "color": "HIJAU",
-        "statusColor": "hijau",
-        "statusSesi": "confirmed",
-        "statusLabel": "Terjadwal",
-        "statusBadge": "prog",
-        "isDone": false,
+        "color": "BIRU",
+        "statusColor": "biru",
+        "statusSesi": "done",
+        "statusLabel": "Selesai / Hadir",
+        "statusBadge": "crit",
+        "isDone": true,
         "isReschedule": false,
         "dp": 100000.0,
         "sisaPelunasan": 0.0,
@@ -320855,6 +321596,56 @@
       },
       {
         "id": "sc_bk_182",
+        "tgl": "2026-12-24",
+        "waktu": "16:20",
+        "studio": "Studio 1",
+        "studioNama": "Studio 1",
+        "nama": "Raihan Marzo",
+        "paket": "Large Group",
+        "paketRaw": "LG 9",
+        "jmlOrang": 9,
+        "harga": 225000.0,
+        "admin": "IN",
+        "noHp": "dp 100",
+        "manual": false,
+        "color": "BIRU",
+        "statusColor": "biru",
+        "statusSesi": "done",
+        "statusLabel": "Selesai / Hadir",
+        "statusBadge": "crit",
+        "isDone": true,
+        "isReschedule": false,
+        "dp": 100000.0,
+        "sisaPelunasan": 125000.0,
+        "kategori": "Studio Reguler"
+      },
+      {
+        "id": "sc_bk_183",
+        "tgl": "2026-12-24",
+        "waktu": "17:00",
+        "studio": "Studio 1",
+        "studioNama": "Studio 1",
+        "nama": "Agung Wira Yuda",
+        "paket": "Single",
+        "paketRaw": "Single",
+        "jmlOrang": 1,
+        "harga": 100000.0,
+        "admin": "IN",
+        "noHp": "",
+        "manual": false,
+        "color": "ORANGE",
+        "statusColor": "orange",
+        "statusSesi": "reschedule",
+        "statusLabel": "Reschedule / Kendala",
+        "statusBadge": "warn",
+        "isDone": false,
+        "isReschedule": true,
+        "dp": 0.0,
+        "sisaPelunasan": 0.0,
+        "kategori": "Studio Reguler"
+      },
+      {
+        "id": "sc_bk_184",
         "tgl": "2026-12-25",
         "waktu": "09:30",
         "studio": "Studio 1",
@@ -320879,7 +321670,32 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_183",
+        "id": "sc_bk_185",
+        "tgl": "2026-12-25",
+        "waktu": "12:30",
+        "studio": "Studio 1",
+        "studioNama": "Studio 1",
+        "nama": "Tami",
+        "paket": "Photofox",
+        "paketRaw": "Photofox",
+        "jmlOrang": 1,
+        "harga": 200000.0,
+        "admin": "AL",
+        "noHp": "limbo",
+        "manual": false,
+        "color": "HIJAU",
+        "statusColor": "hijau",
+        "statusSesi": "confirmed",
+        "statusLabel": "Terjadwal",
+        "statusBadge": "prog",
+        "isDone": false,
+        "isReschedule": false,
+        "dp": 0.0,
+        "sisaPelunasan": 200000.0,
+        "kategori": "Studio Reguler"
+      },
+      {
+        "id": "sc_bk_186",
         "tgl": "2026-12-25",
         "waktu": "13:40",
         "studio": "Studio 1",
@@ -320904,7 +321720,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_184",
+        "id": "sc_bk_187",
         "tgl": "2026-12-25",
         "waktu": "14:20",
         "studio": "Studio 1",
@@ -320929,9 +321745,9 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_185",
+        "id": "sc_bk_188",
         "tgl": "2026-12-25",
-        "waktu": "16:00",
+        "waktu": "17:00",
         "studio": "Studio 1",
         "studioNama": "Studio 1",
         "nama": "Tya",
@@ -320954,7 +321770,57 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_186",
+        "id": "sc_bk_189",
+        "tgl": "2026-12-25",
+        "waktu": "19:00",
+        "studio": "Studio 1",
+        "studioNama": "Studio 1",
+        "nama": "azfa",
+        "paket": "Large Group",
+        "paketRaw": "LG 40",
+        "jmlOrang": 40,
+        "harga": 1000000.0,
+        "admin": "IN",
+        "noHp": "dp 100",
+        "manual": false,
+        "color": "HIJAU",
+        "statusColor": "hijau",
+        "statusSesi": "confirmed",
+        "statusLabel": "Terjadwal",
+        "statusBadge": "prog",
+        "isDone": false,
+        "isReschedule": false,
+        "dp": 100000.0,
+        "sisaPelunasan": 900000.0,
+        "kategori": "Studio Reguler"
+      },
+      {
+        "id": "sc_bk_190",
+        "tgl": "2026-12-25",
+        "waktu": "20:00",
+        "studio": "Studio 1",
+        "studioNama": "Studio 1",
+        "nama": "ilham musadad",
+        "paket": "Graduation",
+        "paketRaw": "Graduation",
+        "jmlOrang": 1,
+        "harga": 350000.0,
+        "admin": "AL",
+        "noHp": "Wooden",
+        "manual": false,
+        "color": "HIJAU",
+        "statusColor": "hijau",
+        "statusSesi": "confirmed",
+        "statusLabel": "Terjadwal",
+        "statusBadge": "prog",
+        "isDone": false,
+        "isReschedule": false,
+        "dp": 0.0,
+        "sisaPelunasan": 350000.0,
+        "kategori": "Studio Reguler"
+      },
+      {
+        "id": "sc_bk_191",
         "tgl": "2026-12-26",
         "waktu": "09:30",
         "studio": "Studio 1",
@@ -320979,7 +321845,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_187",
+        "id": "sc_bk_192",
         "tgl": "2026-12-26",
         "waktu": "10:30",
         "studio": "Studio 1",
@@ -321004,7 +321870,32 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_188",
+        "id": "sc_bk_193",
+        "tgl": "2026-12-26",
+        "waktu": "11:30",
+        "studio": "Studio 1",
+        "studioNama": "Studio 1",
+        "nama": "aya",
+        "paket": "Family A",
+        "paketRaw": "Family A",
+        "jmlOrang": 1,
+        "harga": 350000.0,
+        "admin": "IN",
+        "noHp": "concrete",
+        "manual": false,
+        "color": "HIJAU",
+        "statusColor": "hijau",
+        "statusSesi": "confirmed",
+        "statusLabel": "Terjadwal",
+        "statusBadge": "prog",
+        "isDone": false,
+        "isReschedule": false,
+        "dp": 0.0,
+        "sisaPelunasan": 350000.0,
+        "kategori": "Studio Reguler"
+      },
+      {
+        "id": "sc_bk_194",
         "tgl": "2026-12-26",
         "waktu": "13:00",
         "studio": "Studio 1",
@@ -321029,7 +321920,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_189",
+        "id": "sc_bk_195",
         "tgl": "2026-12-26",
         "waktu": "15:00",
         "studio": "Studio 1",
@@ -321054,7 +321945,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_190",
+        "id": "sc_bk_196",
         "tgl": "2026-12-27",
         "waktu": "10:00",
         "studio": "Studio 1",
@@ -321079,7 +321970,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_191",
+        "id": "sc_bk_197",
         "tgl": "2026-12-27",
         "waktu": "12:30",
         "studio": "Studio 1",
@@ -321104,7 +321995,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_192",
+        "id": "sc_bk_198",
         "tgl": "2026-12-28",
         "waktu": "10:30",
         "studio": "Studio 1",
@@ -321129,7 +322020,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_193",
+        "id": "sc_bk_199",
         "tgl": "2026-12-28",
         "waktu": "11:30",
         "studio": "Studio 1",
@@ -321154,7 +322045,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_194",
+        "id": "sc_bk_200",
         "tgl": "2026-12-29",
         "waktu": "10:00",
         "studio": "Studio 1",
@@ -321179,7 +322070,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_195",
+        "id": "sc_bk_201",
         "tgl": "2026-12-29",
         "waktu": "19:00",
         "studio": "Studio 1",
@@ -321204,7 +322095,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_196",
+        "id": "sc_bk_202",
         "tgl": "2026-12-30",
         "waktu": "10:00",
         "studio": "Studio 1",
@@ -321229,7 +322120,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_197",
+        "id": "sc_bk_203",
         "tgl": "2026-12-30",
         "waktu": "11:00",
         "studio": "Studio 1",
@@ -321254,7 +322145,32 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_198",
+        "id": "sc_bk_204",
+        "tgl": "2026-12-30",
+        "waktu": "12:00",
+        "studio": "Studio 1",
+        "studioNama": "Studio 1",
+        "nama": "Tri hayati kamilah",
+        "paket": "Large Group",
+        "paketRaw": "LG 37",
+        "jmlOrang": 37,
+        "harga": 925000.0,
+        "admin": "AL",
+        "noHp": "dp 100",
+        "manual": false,
+        "color": "HIJAU",
+        "statusColor": "hijau",
+        "statusSesi": "confirmed",
+        "statusLabel": "Terjadwal",
+        "statusBadge": "prog",
+        "isDone": false,
+        "isReschedule": false,
+        "dp": 100000.0,
+        "sisaPelunasan": 825000.0,
+        "kategori": "Studio Reguler"
+      },
+      {
+        "id": "sc_bk_205",
         "tgl": "2026-12-30",
         "waktu": "16:00",
         "studio": "Studio 1",
@@ -321294,6 +322210,6 @@
       "2026-11"
     ],
     "graceWindowDays": 7,
-    "evaluatedAtWib": "2026-12-24T14:14:22.536567+07:00"
+    "evaluatedAtWib": "2026-12-24T22:48:44.654420+07:00"
   }
 }

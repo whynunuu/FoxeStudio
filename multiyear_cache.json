@@ -44143,11 +44143,11 @@
       "omzet": 993428450,
       "cash": 303121000,
       "transfer": 690307450,
-      "cogs": 165209500,
-      "opex": 220231745,
-      "outcome": 385441245,
-      "nettProfit": 607987205,
-      "margin": 61.2,
+      "cogs": 167126500,
+      "opex": 221881745,
+      "outcome": 389008245,
+      "nettProfit": 604420205,
+      "margin": 60.84,
       "months": [
         {
           "month": 1,
@@ -52023,11 +52023,11 @@
           "omzet": 92170000,
           "cash": 13470000,
           "transfer": 78700000,
-          "cogs": 5631000,
-          "opex": 11054000,
-          "outcome": 16685000,
-          "nettProfit": 75485000,
-          "margin": 81.9,
+          "cogs": 7548000,
+          "opex": 12704000,
+          "outcome": 20252000,
+          "nettProfit": 71918000,
+          "margin": 78.03,
           "ads": 3000000,
           "rekapItems": [],
           "pembagian": {
@@ -52496,6 +52496,14 @@
               "nilai": 503000
             },
             {
+              "tgl": "2026-12-20",
+              "day": 20,
+              "desc": "Cetakan",
+              "jenis": "COGS",
+              "kategori": "Cetak Foto & Photo Paper",
+              "nilai": 1847000
+            },
+            {
               "tgl": "2026-12-21",
               "day": 21,
               "desc": "Galon",
@@ -52514,10 +52522,34 @@
             {
               "tgl": "2026-12-21",
               "day": 21,
+              "desc": "Kabel Printer",
+              "jenis": "COGS",
+              "kategori": "Cetak Foto & Photo Paper",
+              "nilai": 70000
+            },
+            {
+              "tgl": "2026-12-21",
+              "day": 21,
               "desc": "Ads",
               "jenis": "OPEX",
               "kategori": "Marketing / Ads / KOL",
               "nilai": 500000
+            },
+            {
+              "tgl": "2026-12-21",
+              "day": 21,
+              "desc": "Bundling Lia",
+              "jenis": "OPEX",
+              "kategori": "OPEX Lainnya",
+              "nilai": 450000
+            },
+            {
+              "tgl": "2026-12-21",
+              "day": 21,
+              "desc": "Tiang Rel Photoboth",
+              "jenis": "OPEX",
+              "kategori": "OPEX Lainnya",
+              "nilai": 1200000
             }
           ],
           "sheetName": null
