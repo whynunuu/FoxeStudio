@@ -79828,6 +79828,15 @@
     },
     {
       "id": "ex_nrc_37",
+      "tanggal": "2026-12-20",
+      "bulan": "2026-12",
+      "jenis": "COGS",
+      "kategori": "Cetak Foto & Photo Paper",
+      "deskripsi": "Cetakan",
+      "nilai": 1847000.0
+    },
+    {
+      "id": "ex_nrc_38",
       "tanggal": "2026-12-21",
       "bulan": "2026-12",
       "jenis": "OPEX",
@@ -79836,7 +79845,7 @@
       "nilai": 8000.0
     },
     {
-      "id": "ex_nrc_38",
+      "id": "ex_nrc_39",
       "tanggal": "2026-12-21",
       "bulan": "2026-12",
       "jenis": "COGS",
@@ -79845,13 +79854,40 @@
       "nilai": 950000.0
     },
     {
-      "id": "ex_nrc_39",
+      "id": "ex_nrc_40",
+      "tanggal": "2026-12-21",
+      "bulan": "2026-12",
+      "jenis": "COGS",
+      "kategori": "Cetak Foto & Photo Paper",
+      "deskripsi": "Kabel Printer",
+      "nilai": 70000.0
+    },
+    {
+      "id": "ex_nrc_41",
       "tanggal": "2026-12-21",
       "bulan": "2026-12",
       "jenis": "OPEX",
       "kategori": "Marketing / Ads / KOL",
       "deskripsi": "Ads",
       "nilai": 500000.0
+    },
+    {
+      "id": "ex_nrc_42",
+      "tanggal": "2026-12-21",
+      "bulan": "2026-12",
+      "jenis": "OPEX",
+      "kategori": "OPEX Lainnya",
+      "deskripsi": "Bundling Lia",
+      "nilai": 450000.0
+    },
+    {
+      "id": "ex_nrc_43",
+      "tanggal": "2026-12-21",
+      "bulan": "2026-12",
+      "jenis": "OPEX",
+      "kategori": "OPEX Lainnya",
+      "deskripsi": "Tiang Rel Photoboth",
+      "nilai": 1200000.0
     }
   ],
   "cashControl": [
@@ -94078,10 +94114,16 @@
   ],
   "sync": [
     {
-      "id": "sy_20261224-1758",
-      "mulai": "2026-12-24T17:58:11.728622+00:00",
+      "id": "sy_20261224-2006",
+      "mulai": "2026-12-24T20:06:07.414146+00:00",
       "status": "berjalan",
       "ringkas": "Sinkronisasi Smart Lifecycle sedang berlangsung..."
+    },
+    {
+      "id": "sy_20261224-1758",
+      "mulai": "2026-12-24T17:58:11.728622+00:00",
+      "status": "sukses",
+      "ringkas": "Smart Sync OK [2026-12]: 415 order aktif (cutoff 2026-12-24), 232 pipeline Des, 3 bulan frozen dari cache (3 file live diunduh)."
     },
     {
       "id": "sy_20261224-1548",
@@ -95913,7 +95955,7 @@
     "file1_des_id": "1H2KsFGwYojpSuxaw3zzxZ6UZKhMAemdo",
     "file2_des_id": "1ce_o0xCIMfMl4V0tP2R3eQO93fIPR5uOH14RVX4JbgE",
     "wisuda_15des_id": "1dhwxpLiBdJxknLkSUE-RjNTAX-n8gB_P",
-    "last_sync": "2026-12-24T15:48:44.654420+00:00"
+    "last_sync": "2026-12-24T17:58:12.095109+00:00"
   },
   "neracaDetail": [
     {
@@ -127114,6 +127156,15 @@
         },
         {
           "id": "ex_nrc_37",
+          "tanggal": "2026-12-20",
+          "bulan": "2026-12",
+          "jenis": "COGS",
+          "kategori": "Cetak Foto & Photo Paper",
+          "deskripsi": "Cetakan",
+          "nilai": 1847000.0
+        },
+        {
+          "id": "ex_nrc_38",
           "tanggal": "2026-12-21",
           "bulan": "2026-12",
           "jenis": "OPEX",
@@ -127122,7 +127173,7 @@
           "nilai": 8000.0
         },
         {
-          "id": "ex_nrc_38",
+          "id": "ex_nrc_39",
           "tanggal": "2026-12-21",
           "bulan": "2026-12",
           "jenis": "COGS",
@@ -127131,13 +127182,40 @@
           "nilai": 950000.0
         },
         {
-          "id": "ex_nrc_39",
+          "id": "ex_nrc_40",
+          "tanggal": "2026-12-21",
+          "bulan": "2026-12",
+          "jenis": "COGS",
+          "kategori": "Cetak Foto & Photo Paper",
+          "deskripsi": "Kabel Printer",
+          "nilai": 70000.0
+        },
+        {
+          "id": "ex_nrc_41",
           "tanggal": "2026-12-21",
           "bulan": "2026-12",
           "jenis": "OPEX",
           "kategori": "Marketing / Ads / KOL",
           "deskripsi": "Ads",
           "nilai": 500000.0
+        },
+        {
+          "id": "ex_nrc_42",
+          "tanggal": "2026-12-21",
+          "bulan": "2026-12",
+          "jenis": "OPEX",
+          "kategori": "OPEX Lainnya",
+          "deskripsi": "Bundling Lia",
+          "nilai": 450000.0
+        },
+        {
+          "id": "ex_nrc_43",
+          "tanggal": "2026-12-21",
+          "bulan": "2026-12",
+          "jenis": "OPEX",
+          "kategori": "OPEX Lainnya",
+          "deskripsi": "Tiang Rel Photoboth",
+          "nilai": 1200000.0
         }
       ],
       "detail": [
@@ -127642,10 +127720,10 @@
           "tanggal_iso": "2026-12-20",
           "first_of_day": false,
           "masuk": 1100000.0,
-          "keluar": 0.0,
-          "balance": 60638000.0,
-          "ket_masuk": "",
-          "ket_keluar": ""
+          "keluar": 1847000.0,
+          "balance": 58791000.0,
+          "ket_masuk": "Transfer",
+          "ket_keluar": "Cetakan"
         },
         {
           "id": "det_nrc_47",
@@ -127654,7 +127732,7 @@
           "first_of_day": true,
           "masuk": 5510000.0,
           "keluar": 8000.0,
-          "balance": 66140000.0,
+          "balance": 64293000.0,
           "ket_masuk": "Cash",
           "ket_keluar": "Galon"
         },
@@ -127665,7 +127743,7 @@
           "first_of_day": false,
           "masuk": 800000.0,
           "keluar": 950000.0,
-          "balance": 65990000.0,
+          "balance": 64143000.0,
           "ket_masuk": "Transfer",
           "ket_keluar": "Frame"
         },
@@ -127675,17 +127753,50 @@
           "tanggal_iso": "2026-12-21",
           "first_of_day": false,
           "masuk": 0.0,
+          "keluar": 70000.0,
+          "balance": 64073000.0,
+          "ket_masuk": "Transfer",
+          "ket_keluar": "Kabel Printer"
+        },
+        {
+          "id": "det_nrc_50",
+          "tgl": 21,
+          "tanggal_iso": "2026-12-21",
+          "first_of_day": false,
+          "masuk": 0.0,
           "keluar": 500000.0,
-          "balance": 65490000.0,
+          "balance": 63573000.0,
           "ket_masuk": "Transfer",
           "ket_keluar": "Ads"
+        },
+        {
+          "id": "det_nrc_51",
+          "tgl": 21,
+          "tanggal_iso": "2026-12-21",
+          "first_of_day": false,
+          "masuk": 0.0,
+          "keluar": 450000.0,
+          "balance": 63123000.0,
+          "ket_masuk": "Transfer",
+          "ket_keluar": "Bundling Lia"
+        },
+        {
+          "id": "det_nrc_52",
+          "tgl": 21,
+          "tanggal_iso": "2026-12-21",
+          "first_of_day": false,
+          "masuk": 0.0,
+          "keluar": 1200000.0,
+          "balance": 61923000.0,
+          "ket_masuk": "Transfer",
+          "ket_keluar": "Tiang Rel Photoboth"
         }
       ],
       "summary": {
         "total_masuk": 82175000.0,
-        "total_keluar": 16685000.0,
-        "ending_balance": 65490000.0,
-        "total_rows": 49
+        "total_keluar": 20252000.0,
+        "ending_balance": 61923000.0,
+        "total_rows": 52
       },
       "rosterGaji": [
         {
@@ -234521,11 +234632,11 @@
         "omzet": 993428450,
         "cash": 303121000,
         "transfer": 690307450,
-        "cogs": 165209500,
-        "opex": 220231745,
-        "outcome": 385441245,
-        "nettProfit": 607987205,
-        "margin": 61.2,
+        "cogs": 167126500,
+        "opex": 221881745,
+        "outcome": 389008245,
+        "nettProfit": 604420205,
+        "margin": 60.84,
         "months": [
           {
             "month": 1,
@@ -242401,11 +242512,11 @@
             "omzet": 92170000,
             "cash": 13470000,
             "transfer": 78700000,
-            "cogs": 5631000,
-            "opex": 11054000,
-            "outcome": 16685000,
-            "nettProfit": 75485000,
-            "margin": 81.9,
+            "cogs": 7548000,
+            "opex": 12704000,
+            "outcome": 20252000,
+            "nettProfit": 71918000,
+            "margin": 78.03,
             "ads": 3000000,
             "rekapItems": [],
             "pembagian": {
@@ -242874,6 +242985,14 @@
                 "nilai": 503000
               },
               {
+                "tgl": "2026-12-20",
+                "day": 20,
+                "desc": "Cetakan",
+                "jenis": "COGS",
+                "kategori": "Cetak Foto & Photo Paper",
+                "nilai": 1847000
+              },
+              {
                 "tgl": "2026-12-21",
                 "day": 21,
                 "desc": "Galon",
@@ -242892,10 +243011,34 @@
               {
                 "tgl": "2026-12-21",
                 "day": 21,
+                "desc": "Kabel Printer",
+                "jenis": "COGS",
+                "kategori": "Cetak Foto & Photo Paper",
+                "nilai": 70000
+              },
+              {
+                "tgl": "2026-12-21",
+                "day": 21,
                 "desc": "Ads",
                 "jenis": "OPEX",
                 "kategori": "Marketing / Ads / KOL",
                 "nilai": 500000
+              },
+              {
+                "tgl": "2026-12-21",
+                "day": 21,
+                "desc": "Bundling Lia",
+                "jenis": "OPEX",
+                "kategori": "OPEX Lainnya",
+                "nilai": 450000
+              },
+              {
+                "tgl": "2026-12-21",
+                "day": 21,
+                "desc": "Tiang Rel Photoboth",
+                "jenis": "OPEX",
+                "kategori": "OPEX Lainnya",
+                "nilai": 1200000
               }
             ],
             "sheetName": null
@@ -322210,6 +322353,6 @@
       "2026-11"
     ],
     "graceWindowDays": 7,
-    "evaluatedAtWib": "2026-12-24T22:48:44.654420+07:00"
+    "evaluatedAtWib": "2026-12-25T00:58:12.095109+07:00"
   }
 }

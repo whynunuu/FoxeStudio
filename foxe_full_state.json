@@ -81447,48 +81447,48 @@
       "id": "kp_1",
       "nama": "ADIF",
       "role": "Fotografer 1",
-      "hariDinilai": 17,
-      "disiplin": 4.94,
+      "hariDinilai": 20,
+      "disiplin": 4.95,
       "akurasi": 5.0,
-      "sop": 4.94,
+      "sop": 4.95,
       "client": 5.0,
-      "produktivitas": 4.94,
+      "produktivitas": 4.95,
       "referral": 0
     },
     {
       "id": "kp_2",
       "nama": "AMEL",
       "role": "Admin 2",
-      "hariDinilai": 18,
-      "disiplin": 4.44,
-      "akurasi": 4.83,
-      "sop": 4.44,
-      "client": 4.78,
-      "produktivitas": 4.06,
+      "hariDinilai": 21,
+      "disiplin": 4.48,
+      "akurasi": 4.86,
+      "sop": 4.48,
+      "client": 4.81,
+      "produktivitas": 4.14,
       "referral": 0
     },
     {
       "id": "kp_3",
       "nama": "INDAH",
       "role": "Admin 1",
-      "hariDinilai": 18,
+      "hariDinilai": 21,
       "disiplin": 5.0,
       "akurasi": 5.0,
       "sop": 5.0,
       "client": 5.0,
-      "produktivitas": 4.89,
+      "produktivitas": 4.9,
       "referral": 0
     },
     {
       "id": "kp_4",
       "nama": "SAKA",
       "role": "Fotografer 2",
-      "hariDinilai": 19,
+      "hariDinilai": 22,
       "disiplin": 4.68,
       "akurasi": 4.95,
-      "sop": 4.79,
+      "sop": 4.82,
       "client": 4.95,
-      "produktivitas": 4.53,
+      "produktivitas": 4.55,
       "referral": 0
     }
   ],
@@ -94114,6 +94114,12 @@
   ],
   "sync": [
     {
+      "id": "sy_20261224-2006",
+      "mulai": "2026-12-24T20:06:07.414146+00:00",
+      "status": "sukses",
+      "ringkas": "Smart Sync OK [2026-12]: 415 order aktif (cutoff 2026-12-24), 232 pipeline Des, 3 bulan frozen dari cache (3 file live diunduh)."
+    },
+    {
       "id": "sy_20261224-1758",
       "mulai": "2026-12-24T17:58:11.728622+00:00",
       "status": "sukses",
@@ -95949,7 +95955,7 @@
     "file1_des_id": "1H2KsFGwYojpSuxaw3zzxZ6UZKhMAemdo",
     "file2_des_id": "1ce_o0xCIMfMl4V0tP2R3eQO93fIPR5uOH14RVX4JbgE",
     "wisuda_15des_id": "1dhwxpLiBdJxknLkSUE-RjNTAX-n8gB_P",
-    "last_sync": "2026-12-24T17:58:12.095109+00:00"
+    "last_sync": "2026-12-24T20:06:07.660470+00:00"
   },
   "neracaDetail": [
     {
@@ -104115,12 +104121,12 @@
   ],
   "rosterSummary": {
     "total_gaji": 13430000.0,
-    "total_bonus_kpi": 1345488.0,
+    "total_bonus_kpi": 1349774.0,
     "total_additional": 0.0,
     "total_bonus": 2065307.0,
     "total_hukuman": 0.0,
     "total_bon": 3314000.0,
-    "grand_total_thp": 13526795.0,
+    "grand_total_thp": 13531081.0,
     "total_karyawan": 12
   },
   "oktoberLogOrder": {
@@ -127804,12 +127810,12 @@
           "cost": 40000.0,
           "is_fixed": false,
           "total_gaji": 960000.0,
-          "bonus_kpi": 347375.0,
+          "bonus_kpi": 347812.0,
           "additional": 0.0,
           "bonus": 0.0,
           "hukuman": 0.0,
           "bon": 0.0,
-          "thp": 1307375.0,
+          "thp": 1307812.0,
           "status": "Draft"
         },
         {
@@ -127823,12 +127829,12 @@
           "cost": 40000.0,
           "is_fixed": false,
           "total_gaji": 960000.0,
-          "bonus_kpi": 334163.0,
+          "bonus_kpi": 334819.0,
           "additional": 0.0,
           "bonus": 0.0,
           "hukuman": 0.0,
           "bon": 0.0,
-          "thp": 1294163.0,
+          "thp": 1294819.0,
           "status": "Draft"
         },
         {
@@ -127842,12 +127848,12 @@
           "cost": 40000.0,
           "is_fixed": false,
           "total_gaji": 960000.0,
-          "bonus_kpi": 315394.0,
+          "bonus_kpi": 318456.0,
           "additional": 0.0,
           "bonus": 0.0,
           "hukuman": 0.0,
           "bon": 0.0,
-          "thp": 1275394.0,
+          "thp": 1278456.0,
           "status": "Draft"
         },
         {
@@ -127861,12 +127867,12 @@
           "cost": 40000.0,
           "is_fixed": false,
           "total_gaji": 1040000.0,
-          "bonus_kpi": 348556.0,
+          "bonus_kpi": 348687.0,
           "additional": 0.0,
           "bonus": 0.0,
           "hukuman": 0.0,
           "bon": 0.0,
-          "thp": 1388556.0,
+          "thp": 1388687.0,
           "status": "Draft"
         },
         {
@@ -130691,12 +130697,12 @@
         "cost": 40000.0,
         "is_fixed": false,
         "total_gaji": 960000.0,
-        "bonus_kpi": 347375.0,
+        "bonus_kpi": 347812.0,
         "additional": 0.0,
         "bonus": 0.0,
         "hukuman": 0.0,
         "bon": 0.0,
-        "thp": 1307375.0,
+        "thp": 1307812.0,
         "status": "Draft"
       },
       {
@@ -130710,12 +130716,12 @@
         "cost": 40000.0,
         "is_fixed": false,
         "total_gaji": 960000.0,
-        "bonus_kpi": 334163.0,
+        "bonus_kpi": 334819.0,
         "additional": 0.0,
         "bonus": 0.0,
         "hukuman": 0.0,
         "bon": 0.0,
-        "thp": 1294163.0,
+        "thp": 1294819.0,
         "status": "Draft"
       },
       {
@@ -130729,12 +130735,12 @@
         "cost": 40000.0,
         "is_fixed": false,
         "total_gaji": 960000.0,
-        "bonus_kpi": 315394.0,
+        "bonus_kpi": 318456.0,
         "additional": 0.0,
         "bonus": 0.0,
         "hukuman": 0.0,
         "bon": 0.0,
-        "thp": 1275394.0,
+        "thp": 1278456.0,
         "status": "Draft"
       },
       {
@@ -130748,12 +130754,12 @@
         "cost": 40000.0,
         "is_fixed": false,
         "total_gaji": 1040000.0,
-        "bonus_kpi": 348556.0,
+        "bonus_kpi": 348687.0,
         "additional": 0.0,
         "bonus": 0.0,
         "hukuman": 0.0,
         "bon": 0.0,
-        "thp": 1388556.0,
+        "thp": 1388687.0,
         "status": "Draft"
       },
       {
@@ -279628,48 +279634,48 @@
           "id": "kp_1",
           "nama": "ADIF",
           "role": "Fotografer 1",
-          "hariDinilai": 17,
-          "disiplin": 4.94,
+          "hariDinilai": 20,
+          "disiplin": 4.95,
           "akurasi": 5.0,
-          "sop": 4.94,
+          "sop": 4.95,
           "client": 5.0,
-          "produktivitas": 4.94,
+          "produktivitas": 4.95,
           "referral": 0
         },
         {
           "id": "kp_2",
           "nama": "AMEL",
           "role": "Admin 2",
-          "hariDinilai": 18,
-          "disiplin": 4.44,
-          "akurasi": 4.83,
-          "sop": 4.44,
-          "client": 4.78,
-          "produktivitas": 4.06,
+          "hariDinilai": 21,
+          "disiplin": 4.48,
+          "akurasi": 4.86,
+          "sop": 4.48,
+          "client": 4.81,
+          "produktivitas": 4.14,
           "referral": 0
         },
         {
           "id": "kp_3",
           "nama": "INDAH",
           "role": "Admin 1",
-          "hariDinilai": 18,
+          "hariDinilai": 21,
           "disiplin": 5.0,
           "akurasi": 5.0,
           "sop": 5.0,
           "client": 5.0,
-          "produktivitas": 4.89,
+          "produktivitas": 4.9,
           "referral": 0
         },
         {
           "id": "kp_4",
           "nama": "SAKA",
           "role": "Fotografer 2",
-          "hariDinilai": 19,
+          "hariDinilai": 22,
           "disiplin": 4.68,
           "akurasi": 4.95,
-          "sop": 4.79,
+          "sop": 4.82,
           "client": 4.95,
-          "produktivitas": 4.53,
+          "produktivitas": 4.55,
           "referral": 0
         }
       ],
@@ -279693,9 +279699,15 @@
             5.0,
             5.0,
             5.0,
+            5.0,
+            5.0,
+            5.0,
             5.0
           ],
           "akurasi": [
+            5.0,
+            5.0,
+            5.0,
             5.0,
             5.0,
             5.0,
@@ -279733,9 +279745,15 @@
             5.0,
             5.0,
             5.0,
+            5.0,
+            5.0,
+            5.0,
             5.0
           ],
           "client": [
+            5.0,
+            5.0,
+            5.0,
             5.0,
             5.0,
             5.0,
@@ -279773,7 +279791,10 @@
             5.0,
             5.0,
             4.0,
-            4.0
+            4.0,
+            5.0,
+            5.0,
+            5.0
           ]
         },
         "AMEL": {
@@ -279795,7 +279816,10 @@
             4.0,
             4.0,
             4.0,
-            4.0
+            4.0,
+            4.0,
+            5.0,
+            5.0
           ],
           "akurasi": [
             5.0,
@@ -279815,7 +279839,10 @@
             5.0,
             4.0,
             4.0,
-            4.0
+            4.0,
+            5.0,
+            5.0,
+            5.0
           ],
           "sop": [
             5.0,
@@ -279835,7 +279862,10 @@
             5.0,
             4.0,
             4.0,
-            4.0
+            4.0,
+            4.0,
+            5.0,
+            5.0
           ],
           "client": [
             5.0,
@@ -279854,6 +279884,9 @@
             4.0,
             5.0,
             4.0,
+            5.0,
+            5.0,
+            5.0,
             5.0,
             5.0
           ],
@@ -279875,7 +279908,10 @@
             4.0,
             3.0,
             3.0,
-            3.0
+            3.0,
+            4.0,
+            5.0,
+            5.0
           ]
         },
         "SAKA": {
@@ -279898,6 +279934,9 @@
             4.0,
             4.0,
             5.0,
+            5.0,
+            4.0,
+            5.0,
             5.0
           ],
           "akurasi": [
@@ -279918,6 +279957,9 @@
             5.0,
             5.0,
             4.0,
+            5.0,
+            5.0,
+            5.0,
             5.0,
             5.0
           ],
@@ -279940,6 +279982,9 @@
             5.0,
             4.0,
             5.0,
+            5.0,
+            5.0,
+            5.0,
             5.0
           ],
           "client": [
@@ -279960,6 +280005,9 @@
             5.0,
             5.0,
             4.0,
+            5.0,
+            5.0,
+            5.0,
             5.0,
             5.0
           ],
@@ -279982,7 +280030,10 @@
             4.0,
             4.0,
             4.0,
-            4.0
+            4.0,
+            4.0,
+            5.0,
+            5.0
           ]
         },
         "ADIF": {
@@ -280003,9 +280054,15 @@
             5.0,
             5.0,
             5.0,
+            5.0,
+            5.0,
+            5.0,
             5.0
           ],
           "akurasi": [
+            5.0,
+            5.0,
+            5.0,
             5.0,
             5.0,
             5.0,
@@ -280041,9 +280098,15 @@
             5.0,
             5.0,
             5.0,
+            5.0,
+            5.0,
+            5.0,
             5.0
           ],
           "client": [
+            5.0,
+            5.0,
+            5.0,
             5.0,
             5.0,
             5.0,
@@ -280079,6 +280142,9 @@
             5.0,
             5.0,
             4.0,
+            5.0,
+            5.0,
+            5.0,
             5.0
           ]
         }
@@ -316005,48 +316071,48 @@
         "id": "kp_1",
         "nama": "ADIF",
         "role": "Fotografer 1",
-        "hariDinilai": 17,
-        "disiplin": 4.94,
+        "hariDinilai": 20,
+        "disiplin": 4.95,
         "akurasi": 5.0,
-        "sop": 4.94,
+        "sop": 4.95,
         "client": 5.0,
-        "produktivitas": 4.94,
+        "produktivitas": 4.95,
         "referral": 0
       },
       {
         "id": "kp_2",
         "nama": "AMEL",
         "role": "Admin 2",
-        "hariDinilai": 18,
-        "disiplin": 4.44,
-        "akurasi": 4.83,
-        "sop": 4.44,
-        "client": 4.78,
-        "produktivitas": 4.06,
+        "hariDinilai": 21,
+        "disiplin": 4.48,
+        "akurasi": 4.86,
+        "sop": 4.48,
+        "client": 4.81,
+        "produktivitas": 4.14,
         "referral": 0
       },
       {
         "id": "kp_3",
         "nama": "INDAH",
         "role": "Admin 1",
-        "hariDinilai": 18,
+        "hariDinilai": 21,
         "disiplin": 5.0,
         "akurasi": 5.0,
         "sop": 5.0,
         "client": 5.0,
-        "produktivitas": 4.89,
+        "produktivitas": 4.9,
         "referral": 0
       },
       {
         "id": "kp_4",
         "nama": "SAKA",
         "role": "Fotografer 2",
-        "hariDinilai": 19,
+        "hariDinilai": 22,
         "disiplin": 4.68,
         "akurasi": 4.95,
-        "sop": 4.79,
+        "sop": 4.82,
         "client": 4.95,
-        "produktivitas": 4.53,
+        "produktivitas": 4.55,
         "referral": 0
       }
     ],
@@ -316070,9 +316136,15 @@
           5.0,
           5.0,
           5.0,
+          5.0,
+          5.0,
+          5.0,
           5.0
         ],
         "akurasi": [
+          5.0,
+          5.0,
+          5.0,
           5.0,
           5.0,
           5.0,
@@ -316110,9 +316182,15 @@
           5.0,
           5.0,
           5.0,
+          5.0,
+          5.0,
+          5.0,
           5.0
         ],
         "client": [
+          5.0,
+          5.0,
+          5.0,
           5.0,
           5.0,
           5.0,
@@ -316150,7 +316228,10 @@
           5.0,
           5.0,
           4.0,
-          4.0
+          4.0,
+          5.0,
+          5.0,
+          5.0
         ]
       },
       "AMEL": {
@@ -316172,7 +316253,10 @@
           4.0,
           4.0,
           4.0,
-          4.0
+          4.0,
+          4.0,
+          5.0,
+          5.0
         ],
         "akurasi": [
           5.0,
@@ -316192,7 +316276,10 @@
           5.0,
           4.0,
           4.0,
-          4.0
+          4.0,
+          5.0,
+          5.0,
+          5.0
         ],
         "sop": [
           5.0,
@@ -316212,7 +316299,10 @@
           5.0,
           4.0,
           4.0,
-          4.0
+          4.0,
+          4.0,
+          5.0,
+          5.0
         ],
         "client": [
           5.0,
@@ -316231,6 +316321,9 @@
           4.0,
           5.0,
           4.0,
+          5.0,
+          5.0,
+          5.0,
           5.0,
           5.0
         ],
@@ -316252,7 +316345,10 @@
           4.0,
           3.0,
           3.0,
-          3.0
+          3.0,
+          4.0,
+          5.0,
+          5.0
         ]
       },
       "SAKA": {
@@ -316275,6 +316371,9 @@
           4.0,
           4.0,
           5.0,
+          5.0,
+          4.0,
+          5.0,
           5.0
         ],
         "akurasi": [
@@ -316295,6 +316394,9 @@
           5.0,
           5.0,
           4.0,
+          5.0,
+          5.0,
+          5.0,
           5.0,
           5.0
         ],
@@ -316317,6 +316419,9 @@
           5.0,
           4.0,
           5.0,
+          5.0,
+          5.0,
+          5.0,
           5.0
         ],
         "client": [
@@ -316337,6 +316442,9 @@
           5.0,
           5.0,
           4.0,
+          5.0,
+          5.0,
+          5.0,
           5.0,
           5.0
         ],
@@ -316359,7 +316467,10 @@
           4.0,
           4.0,
           4.0,
-          4.0
+          4.0,
+          4.0,
+          5.0,
+          5.0
         ]
       },
       "ADIF": {
@@ -316380,9 +316491,15 @@
           5.0,
           5.0,
           5.0,
+          5.0,
+          5.0,
+          5.0,
           5.0
         ],
         "akurasi": [
+          5.0,
+          5.0,
+          5.0,
           5.0,
           5.0,
           5.0,
@@ -316418,9 +316535,15 @@
           5.0,
           5.0,
           5.0,
+          5.0,
+          5.0,
+          5.0,
           5.0
         ],
         "client": [
+          5.0,
+          5.0,
+          5.0,
           5.0,
           5.0,
           5.0,
@@ -316456,6 +316579,9 @@
           5.0,
           5.0,
           4.0,
+          5.0,
+          5.0,
+          5.0,
           5.0
         ]
       }
@@ -322347,6 +322473,6 @@
       "2026-11"
     ],
     "graceWindowDays": 7,
-    "evaluatedAtWib": "2026-12-25T00:58:12.095109+07:00"
+    "evaluatedAtWib": "2026-12-25T03:06:07.660470+07:00"
   }
 }
