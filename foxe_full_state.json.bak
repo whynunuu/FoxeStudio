@@ -66503,6 +66503,97 @@
       "pembayaran": "Lunas",
       "admin": "AMEL",
       "fotografer": "ADIF"
+    },
+    {
+      "id": "or_475",
+      "tanggal": "2026-12-30",
+      "client": "Eski",
+      "paket": "Large Group",
+      "tanggalFoto": "2026-12-30",
+      "cash": 0.0,
+      "transfer": 100000.0,
+      "total": 100000.0,
+      "pembayaran": "Lunas",
+      "admin": "AMEL",
+      "fotografer": "ADIF"
+    },
+    {
+      "id": "or_476",
+      "tanggal": "2026-12-30",
+      "client": "Najma",
+      "paket": "Couple A",
+      "tanggalFoto": "2026-12-30",
+      "cash": 0.0,
+      "transfer": 100000.0,
+      "total": 100000.0,
+      "pembayaran": "DP",
+      "admin": "AMEL",
+      "fotografer": ""
+    },
+    {
+      "id": "or_477",
+      "tanggal": "2026-12-30",
+      "client": "Isma",
+      "paket": "Photofox",
+      "tanggalFoto": "2026-12-31",
+      "cash": 0.0,
+      "transfer": 100000.0,
+      "total": 100000.0,
+      "pembayaran": "DP",
+      "admin": "AMEL",
+      "fotografer": ""
+    },
+    {
+      "id": "or_478",
+      "tanggal": "2026-12-30",
+      "client": "Passatilas",
+      "paket": "Large Group",
+      "tanggalFoto": "2026-12-30",
+      "cash": 550000.0,
+      "transfer": 0.0,
+      "total": 550000.0,
+      "pembayaran": "Lunas",
+      "admin": "AMEL",
+      "fotografer": "ADIF"
+    },
+    {
+      "id": "or_479",
+      "tanggal": "2026-12-30",
+      "client": "Najma",
+      "paket": "Couple A",
+      "tanggalFoto": "2026-12-30",
+      "cash": 50000.0,
+      "transfer": 0.0,
+      "total": 50000.0,
+      "pembayaran": "Lunas",
+      "admin": "AMEL",
+      "fotografer": "ADIF"
+    },
+    {
+      "id": "or_480",
+      "tanggal": "2026-12-30",
+      "client": "Faurina",
+      "paket": "Pas Foto",
+      "tanggalFoto": "2026-01-02",
+      "cash": 0.0,
+      "transfer": 50000.0,
+      "total": 50000.0,
+      "pembayaran": "Lunas",
+      "admin": "AMEL",
+      "fotografer": ""
+    },
+    {
+      "id": "or_481",
+      "tanggal": "2026-12-30",
+      "client": "Caca",
+      "paket": "Family B",
+      "tanggalFoto": "2026-12-30",
+      "cash": 0.0,
+      "transfer": 100000.0,
+      "total": 100000.0,
+      "pembayaran": "Lunas",
+      "admin": "AMEL",
+      "fotografer": ""
     }
   ],
   "shifts": [
@@ -74983,6 +75074,12 @@
       "tanggal": "2026-12-30",
       "nama": "ADIF",
       "slot": 1
+    },
+    {
+      "id": "sh_120",
+      "tanggal": "2026-12-30",
+      "nama": "ADIF",
+      "slot": 1
     }
   ],
   "expenses": [
@@ -80757,7 +80854,7 @@
     },
     {
       "id": "ex_nrc_41",
-      "tanggal": "2026-12-21",
+      "tanggal": "2026-12-22",
       "bulan": "2026-12",
       "jenis": "OPEX",
       "kategori": "Marketing / Ads / KOL",
@@ -80766,7 +80863,7 @@
     },
     {
       "id": "ex_nrc_42",
-      "tanggal": "2026-12-21",
+      "tanggal": "2026-12-22",
       "bulan": "2026-12",
       "jenis": "OPEX",
       "kategori": "OPEX Lainnya",
@@ -80775,12 +80872,66 @@
     },
     {
       "id": "ex_nrc_43",
-      "tanggal": "2026-12-21",
+      "tanggal": "2026-12-22",
+      "bulan": "2026-12",
+      "jenis": "COGS",
+      "kategori": "Cetak Foto & Photo Paper",
+      "deskripsi": "Cetakan",
+      "nilai": 1567000.0
+    },
+    {
+      "id": "ex_nrc_44",
+      "tanggal": "2026-12-23",
       "bulan": "2026-12",
       "jenis": "OPEX",
       "kategori": "OPEX Lainnya",
       "deskripsi": "Tiang Rel Photoboth",
       "nilai": 1200000.0
+    },
+    {
+      "id": "ex_nrc_45",
+      "tanggal": "2026-12-25",
+      "bulan": "2026-12",
+      "jenis": "OPEX",
+      "kategori": "OPEX Lainnya",
+      "deskripsi": "Clouds Web Foxe",
+      "nilai": 452500.0
+    },
+    {
+      "id": "ex_nrc_46",
+      "tanggal": "2026-12-25",
+      "bulan": "2026-12",
+      "jenis": "OPEX",
+      "kategori": "Maintenance Studio & Equipment",
+      "deskripsi": "Cat Limbo",
+      "nilai": 154000.0
+    },
+    {
+      "id": "ex_nrc_47",
+      "tanggal": "2026-12-26",
+      "bulan": "2026-12",
+      "jenis": "COGS",
+      "kategori": "Cetak Foto & Photo Paper",
+      "deskripsi": "Cetakan",
+      "nilai": 3364500.0
+    },
+    {
+      "id": "ex_nrc_48",
+      "tanggal": "2026-12-26",
+      "bulan": "2026-12",
+      "jenis": "OPEX",
+      "kategori": "Listrik & Air",
+      "deskripsi": "Listrik",
+      "nilai": 503000.0
+    },
+    {
+      "id": "ex_nrc_49",
+      "tanggal": "2026-12-28",
+      "bulan": "2026-12",
+      "jenis": "OPEX",
+      "kategori": "OPEX Lainnya",
+      "deskripsi": "HDD",
+      "nilai": 2945000.0
     }
   ],
   "cashControl": [
@@ -81397,7 +81548,7 @@
     {
       "id": "cc_2026-12-30",
       "tanggal": "2026-12-30",
-      "nilai": 0.0
+      "nilai": 600000.0
     },
     {
       "id": "cc_2026-12-31",
@@ -82377,10 +82528,10 @@
     {
       "id": "ld_30",
       "tanggal": "2026-12-30",
-      "leads": 0.0,
-      "dp": 0.0,
-      "sesiFoto": 6.0,
-      "transaksi": 6.0
+      "leads": 18.0,
+      "dp": 2.0,
+      "sesiFoto": 11.0,
+      "transaksi": 13.0
     }
   ],
   "kpi": [
@@ -94706,7 +94857,7 @@
       {
         "tahun": 2026,
         "no": 12,
-        "omzet": 106150000.0
+        "omzet": 107200000.0
       }
     ]
   },
@@ -95055,10 +95206,16 @@
   ],
   "sync": [
     {
-      "id": "sy_20261230-1621",
-      "mulai": "2026-12-30T16:21:57.966326+00:00",
+      "id": "sy_20261230-2050",
+      "mulai": "2026-12-30T20:50:23.652570+00:00",
       "status": "berjalan",
       "ringkas": "Sinkronisasi Smart Lifecycle sedang berlangsung..."
+    },
+    {
+      "id": "sy_20261230-1621",
+      "mulai": "2026-12-30T16:21:57.966326+00:00",
+      "status": "sukses",
+      "ringkas": "Smart Sync OK [2026-12]: 481 order aktif (cutoff 2026-12-30), 252 pipeline Des, 3 bulan frozen dari cache (3 file live diunduh)."
     },
     {
       "id": "sy_20261230-0746",
@@ -96998,7 +97155,7 @@
     "file1_des_id": "1H2KsFGwYojpSuxaw3zzxZ6UZKhMAemdo",
     "file2_des_id": "1ce_o0xCIMfMl4V0tP2R3eQO93fIPR5uOH14RVX4JbgE",
     "wisuda_15des_id": "1dhwxpLiBdJxknLkSUE-RjNTAX-n8gB_P",
-    "last_sync": "2026-12-30T07:46:58.490172+00:00"
+    "last_sync": "2026-12-30T16:21:58.267654+00:00"
   },
   "neracaDetail": [
     {
@@ -128235,7 +128392,7 @@
         },
         {
           "id": "ex_nrc_41",
-          "tanggal": "2026-12-21",
+          "tanggal": "2026-12-22",
           "bulan": "2026-12",
           "jenis": "OPEX",
           "kategori": "Marketing / Ads / KOL",
@@ -128244,7 +128401,7 @@
         },
         {
           "id": "ex_nrc_42",
-          "tanggal": "2026-12-21",
+          "tanggal": "2026-12-22",
           "bulan": "2026-12",
           "jenis": "OPEX",
           "kategori": "OPEX Lainnya",
@@ -128253,12 +128410,66 @@
         },
         {
           "id": "ex_nrc_43",
-          "tanggal": "2026-12-21",
+          "tanggal": "2026-12-22",
+          "bulan": "2026-12",
+          "jenis": "COGS",
+          "kategori": "Cetak Foto & Photo Paper",
+          "deskripsi": "Cetakan",
+          "nilai": 1567000.0
+        },
+        {
+          "id": "ex_nrc_44",
+          "tanggal": "2026-12-23",
           "bulan": "2026-12",
           "jenis": "OPEX",
           "kategori": "OPEX Lainnya",
           "deskripsi": "Tiang Rel Photoboth",
           "nilai": 1200000.0
+        },
+        {
+          "id": "ex_nrc_45",
+          "tanggal": "2026-12-25",
+          "bulan": "2026-12",
+          "jenis": "OPEX",
+          "kategori": "OPEX Lainnya",
+          "deskripsi": "Clouds Web Foxe",
+          "nilai": 452500.0
+        },
+        {
+          "id": "ex_nrc_46",
+          "tanggal": "2026-12-25",
+          "bulan": "2026-12",
+          "jenis": "OPEX",
+          "kategori": "Maintenance Studio & Equipment",
+          "deskripsi": "Cat Limbo",
+          "nilai": 154000.0
+        },
+        {
+          "id": "ex_nrc_47",
+          "tanggal": "2026-12-26",
+          "bulan": "2026-12",
+          "jenis": "COGS",
+          "kategori": "Cetak Foto & Photo Paper",
+          "deskripsi": "Cetakan",
+          "nilai": 3364500.0
+        },
+        {
+          "id": "ex_nrc_48",
+          "tanggal": "2026-12-26",
+          "bulan": "2026-12",
+          "jenis": "OPEX",
+          "kategori": "Listrik & Air",
+          "deskripsi": "Listrik",
+          "nilai": 503000.0
+        },
+        {
+          "id": "ex_nrc_49",
+          "tanggal": "2026-12-28",
+          "bulan": "2026-12",
+          "jenis": "OPEX",
+          "kategori": "OPEX Lainnya",
+          "deskripsi": "HDD",
+          "nilai": 2945000.0
         }
       ],
       "detail": [
@@ -128803,43 +129014,142 @@
         },
         {
           "id": "det_nrc_50",
-          "tgl": 21,
-          "tanggal_iso": "2026-12-21",
-          "first_of_day": false,
-          "masuk": 0.0,
+          "tgl": 22,
+          "tanggal_iso": "2026-12-22",
+          "first_of_day": true,
+          "masuk": 2335000.0,
           "keluar": 500000.0,
-          "balance": 63573000.0,
+          "balance": 65908000.0,
           "ket_masuk": "Transfer",
           "ket_keluar": "Ads"
         },
         {
           "id": "det_nrc_51",
-          "tgl": 21,
-          "tanggal_iso": "2026-12-21",
+          "tgl": 22,
+          "tanggal_iso": "2026-12-22",
           "first_of_day": false,
-          "masuk": 0.0,
+          "masuk": 2875000.0,
           "keluar": 450000.0,
-          "balance": 63123000.0,
+          "balance": 68333000.0,
           "ket_masuk": "Transfer",
           "ket_keluar": "Bundling Lia"
         },
         {
           "id": "det_nrc_52",
-          "tgl": 21,
-          "tanggal_iso": "2026-12-21",
+          "tgl": 22,
+          "tanggal_iso": "2026-12-22",
           "first_of_day": false,
           "masuk": 0.0,
+          "keluar": 1567000.0,
+          "balance": 66766000.0,
+          "ket_masuk": "Transfer",
+          "ket_keluar": "Cetakan"
+        },
+        {
+          "id": "det_nrc_53",
+          "tgl": 23,
+          "tanggal_iso": "2026-12-23",
+          "first_of_day": true,
+          "masuk": 2100000.0,
           "keluar": 1200000.0,
-          "balance": 61923000.0,
+          "balance": 67666000.0,
           "ket_masuk": "Transfer",
           "ket_keluar": "Tiang Rel Photoboth"
+        },
+        {
+          "id": "det_nrc_54",
+          "tgl": 24,
+          "tanggal_iso": "2026-12-24",
+          "first_of_day": true,
+          "masuk": 2785000.0,
+          "keluar": 0.0,
+          "balance": 70451000.0,
+          "ket_masuk": "",
+          "ket_keluar": ""
+        },
+        {
+          "id": "det_nrc_55",
+          "tgl": 25,
+          "tanggal_iso": "2026-12-25",
+          "first_of_day": true,
+          "masuk": 2580000.0,
+          "keluar": 452500.0,
+          "balance": 72578500.0,
+          "ket_masuk": "Transfer",
+          "ket_keluar": "Clouds Web Foxe"
+        },
+        {
+          "id": "det_nrc_56",
+          "tgl": 25,
+          "tanggal_iso": "2026-12-25",
+          "first_of_day": false,
+          "masuk": 500000.0,
+          "keluar": 154000.0,
+          "balance": 72924500.0,
+          "ket_masuk": "Transfer",
+          "ket_keluar": "Cat Limbo"
+        },
+        {
+          "id": "det_nrc_57",
+          "tgl": 26,
+          "tanggal_iso": "2026-12-26",
+          "first_of_day": true,
+          "masuk": 2385000.0,
+          "keluar": 3364500.0,
+          "balance": 71945000.0,
+          "ket_masuk": "Transfer",
+          "ket_keluar": "Cetakan"
+        },
+        {
+          "id": "det_nrc_58",
+          "tgl": 26,
+          "tanggal_iso": "2026-12-26",
+          "first_of_day": false,
+          "masuk": 290000.0,
+          "keluar": 503000.0,
+          "balance": 71732000.0,
+          "ket_masuk": "Transfer",
+          "ket_keluar": "Listrik"
+        },
+        {
+          "id": "det_nrc_59",
+          "tgl": 27,
+          "tanggal_iso": "2026-12-27",
+          "first_of_day": true,
+          "masuk": 1350000.0,
+          "keluar": 0.0,
+          "balance": 73082000.0,
+          "ket_masuk": "",
+          "ket_keluar": ""
+        },
+        {
+          "id": "det_nrc_60",
+          "tgl": 27,
+          "tanggal_iso": "2026-12-27",
+          "first_of_day": false,
+          "masuk": 200000.0,
+          "keluar": 0.0,
+          "balance": 73282000.0,
+          "ket_masuk": "",
+          "ket_keluar": ""
+        },
+        {
+          "id": "det_nrc_61",
+          "tgl": 28,
+          "tanggal_iso": "2026-12-28",
+          "first_of_day": true,
+          "masuk": 1000000.0,
+          "keluar": 2945000.0,
+          "balance": 71337000.0,
+          "ket_masuk": "Transfer",
+          "ket_keluar": "HDD"
         }
       ],
       "summary": {
-        "total_masuk": 82175000.0,
-        "total_keluar": 20252000.0,
-        "ending_balance": 61923000.0,
-        "total_rows": 52
+        "total_masuk": 100575000.0,
+        "total_keluar": 29238000.0,
+        "ending_balance": 71337000.0,
+        "total_rows": 61
       },
       "rosterGaji": [
         {
@@ -128847,18 +129157,18 @@
           "row_idx": 10,
           "nama": "Adif",
           "job": "Fotografer",
-          "q": 28.0,
+          "q": 29.0,
           "q_raw": 0.0,
-          "actual_shift": 28,
+          "actual_shift": 29,
           "cost": 40000.0,
           "is_fixed": false,
-          "total_gaji": 1120000.0,
+          "total_gaji": 1160000.0,
           "bonus_kpi": 348250.0,
           "additional": 0.0,
           "bonus": 0.0,
           "hukuman": 0.0,
           "bon": 0.0,
-          "thp": 1468250.0,
+          "thp": 1508250.0,
           "status": "Draft"
         },
         {
@@ -129072,13 +129382,13 @@
         }
       ],
       "rosterSummary": {
-        "total_gaji": 13410000.0,
+        "total_gaji": 13450000.0,
         "total_bonus_kpi": 0.0,
         "total_additional": 0.0,
         "total_bonus": 0.0,
         "total_hukuman": 0.0,
         "total_bon": 0.0,
-        "grand_total_thp": 13410000.0,
+        "grand_total_thp": 13450000.0,
         "total_karyawan": 12
       }
     }
@@ -131734,18 +132044,18 @@
         "row_idx": 10,
         "nama": "Adif",
         "job": "Fotografer",
-        "q": 28.0,
+        "q": 29.0,
         "q_raw": 0.0,
-        "actual_shift": 28,
+        "actual_shift": 29,
         "cost": 40000.0,
         "is_fixed": false,
-        "total_gaji": 1120000.0,
+        "total_gaji": 1160000.0,
         "bonus_kpi": 348250.0,
         "additional": 0.0,
         "bonus": 0.0,
         "hukuman": 0.0,
         "bon": 0.0,
-        "thp": 1468250.0,
+        "thp": 1508250.0,
         "status": "Draft"
       },
       {
@@ -191858,12 +192168,12 @@
         "admin": "AL",
         "noHp": "dp 100",
         "manual": false,
-        "color": "HIJAU",
-        "statusColor": "hijau",
-        "statusSesi": "confirmed",
-        "statusLabel": "Terjadwal",
-        "statusBadge": "prog",
-        "isDone": false,
+        "color": "BIRU",
+        "statusColor": "biru",
+        "statusSesi": "done",
+        "statusLabel": "Selesai / Hadir",
+        "statusBadge": "crit",
+        "isDone": true,
         "isReschedule": false,
         "dp": 100000.0,
         "sisaPelunasan": 350000.0,
@@ -191871,6 +192181,31 @@
       },
       {
         "id": "sc_bk_221",
+        "tgl": "2026-12-30",
+        "waktu": "17:20",
+        "studio": "Studio 1",
+        "studioNama": "Studio 1",
+        "nama": "Najma",
+        "paket": "Couple A",
+        "paketRaw": "Couple A",
+        "jmlOrang": 1,
+        "harga": 150000.0,
+        "admin": "AL",
+        "noHp": "dp 100 concrete",
+        "manual": false,
+        "color": "BIRU",
+        "statusColor": "biru",
+        "statusSesi": "done",
+        "statusLabel": "Selesai / Hadir",
+        "statusBadge": "crit",
+        "isDone": true,
+        "isReschedule": false,
+        "dp": 100000.0,
+        "sisaPelunasan": 50000.0,
+        "kategori": "Studio Reguler"
+      },
+      {
+        "id": "sc_bk_222",
         "tgl": "2026-12-31",
         "waktu": "11:00",
         "studio": "Studio 1",
@@ -191895,7 +192230,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_222",
+        "id": "sc_bk_223",
         "tgl": "2026-12-31",
         "waktu": "12:00",
         "studio": "Studio 1",
@@ -191920,7 +192255,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_223",
+        "id": "sc_bk_224",
         "tgl": "2026-12-31",
         "waktu": "13:00",
         "studio": "Studio 1",
@@ -191945,7 +192280,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_224",
+        "id": "sc_bk_225",
         "tgl": "2026-12-31",
         "waktu": "14:00",
         "studio": "Studio 1",
@@ -191956,7 +192291,7 @@
         "jmlOrang": 1,
         "harga": 200000.0,
         "admin": "AL",
-        "noHp": "",
+        "noHp": "dp 100",
         "manual": false,
         "color": "HIJAU",
         "statusColor": "hijau",
@@ -191965,8 +192300,8 @@
         "statusBadge": "prog",
         "isDone": false,
         "isReschedule": false,
-        "dp": 0.0,
-        "sisaPelunasan": 200000.0,
+        "dp": 100000.0,
+        "sisaPelunasan": 100000.0,
         "kategori": "Studio Reguler"
       }
     ]
@@ -236147,14 +236482,14 @@
       },
       "2026": {
         "year": "2026",
-        "omzet": 1007408450,
-        "cash": 305541000,
-        "transfer": 701867450,
-        "cogs": 167126500,
-        "opex": 221881745,
-        "outcome": 389008245,
-        "nettProfit": 618400205,
-        "margin": 61.39,
+        "omzet": 1008458450,
+        "cash": 306141000,
+        "transfer": 702317450,
+        "cogs": 172058000,
+        "opex": 225936245,
+        "outcome": 397994245,
+        "nettProfit": 610464205,
+        "margin": 60.53,
         "months": [
           {
             "month": 1,
@@ -244027,14 +244362,14 @@
           {
             "month": 12,
             "name": "Desember",
-            "omzet": 106150000,
-            "cash": 15890000,
-            "transfer": 90260000,
-            "cogs": 7548000,
-            "opex": 12704000,
-            "outcome": 20252000,
-            "nettProfit": 85898000,
-            "margin": 80.92,
+            "omzet": 107200000,
+            "cash": 16490000,
+            "transfer": 90710000,
+            "cogs": 12479500,
+            "opex": 16758500,
+            "outcome": 29238000,
+            "nettProfit": 77962000,
+            "margin": 72.73,
             "ads": 3000000,
             "rekapItems": [],
             "pembagian": {
@@ -244250,9 +244585,9 @@
               {
                 "tgl": "2026-12-30",
                 "day": 30,
-                "cash": 0,
-                "transfer": 2245000,
-                "total": 2245000
+                "cash": 600000,
+                "transfer": 2695000,
+                "total": 3295000
               }
             ],
             "expenses": [
@@ -244577,28 +244912,76 @@
                 "nilai": 70000
               },
               {
-                "tgl": "2026-12-21",
-                "day": 21,
+                "tgl": "2026-12-22",
+                "day": 22,
                 "desc": "Ads",
                 "jenis": "OPEX",
                 "kategori": "Marketing / Ads / KOL",
                 "nilai": 500000
               },
               {
-                "tgl": "2026-12-21",
-                "day": 21,
+                "tgl": "2026-12-22",
+                "day": 22,
                 "desc": "Bundling Lia",
                 "jenis": "OPEX",
                 "kategori": "OPEX Lainnya",
                 "nilai": 450000
               },
               {
-                "tgl": "2026-12-21",
-                "day": 21,
+                "tgl": "2026-12-22",
+                "day": 22,
+                "desc": "Cetakan",
+                "jenis": "COGS",
+                "kategori": "Cetak Foto & Photo Paper",
+                "nilai": 1567000
+              },
+              {
+                "tgl": "2026-12-23",
+                "day": 23,
                 "desc": "Tiang Rel Photoboth",
                 "jenis": "OPEX",
                 "kategori": "OPEX Lainnya",
                 "nilai": 1200000
+              },
+              {
+                "tgl": "2026-12-25",
+                "day": 25,
+                "desc": "Clouds Web Foxe",
+                "jenis": "OPEX",
+                "kategori": "OPEX Lainnya",
+                "nilai": 452500
+              },
+              {
+                "tgl": "2026-12-25",
+                "day": 25,
+                "desc": "Cat Limbo",
+                "jenis": "OPEX",
+                "kategori": "Maintenance Studio & Equipment",
+                "nilai": 154000
+              },
+              {
+                "tgl": "2026-12-26",
+                "day": 26,
+                "desc": "Cetakan",
+                "jenis": "COGS",
+                "kategori": "Cetak Foto & Photo Paper",
+                "nilai": 3364500
+              },
+              {
+                "tgl": "2026-12-26",
+                "day": 26,
+                "desc": "Listrik",
+                "jenis": "OPEX",
+                "kategori": "Listrik & Air",
+                "nilai": 503000
+              },
+              {
+                "tgl": "2026-12-28",
+                "day": 28,
+                "desc": "HDD",
+                "jenis": "OPEX",
+                "kategori": "OPEX Lainnya",
+                "nilai": 2945000
               }
             ],
             "sheetName": null
@@ -280957,6 +281340,97 @@
           "pembayaran": "Lunas",
           "admin": "AMEL",
           "fotografer": "ADIF"
+        },
+        {
+          "id": "or_475",
+          "tanggal": "2026-12-30",
+          "client": "Eski",
+          "paket": "Large Group",
+          "tanggalFoto": "2026-12-30",
+          "cash": 0.0,
+          "transfer": 100000.0,
+          "total": 100000.0,
+          "pembayaran": "Lunas",
+          "admin": "AMEL",
+          "fotografer": "ADIF"
+        },
+        {
+          "id": "or_476",
+          "tanggal": "2026-12-30",
+          "client": "Najma",
+          "paket": "Couple A",
+          "tanggalFoto": "2026-12-30",
+          "cash": 0.0,
+          "transfer": 100000.0,
+          "total": 100000.0,
+          "pembayaran": "DP",
+          "admin": "AMEL",
+          "fotografer": ""
+        },
+        {
+          "id": "or_477",
+          "tanggal": "2026-12-30",
+          "client": "Isma",
+          "paket": "Photofox",
+          "tanggalFoto": "2026-12-31",
+          "cash": 0.0,
+          "transfer": 100000.0,
+          "total": 100000.0,
+          "pembayaran": "DP",
+          "admin": "AMEL",
+          "fotografer": ""
+        },
+        {
+          "id": "or_478",
+          "tanggal": "2026-12-30",
+          "client": "Passatilas",
+          "paket": "Large Group",
+          "tanggalFoto": "2026-12-30",
+          "cash": 550000.0,
+          "transfer": 0.0,
+          "total": 550000.0,
+          "pembayaran": "Lunas",
+          "admin": "AMEL",
+          "fotografer": "ADIF"
+        },
+        {
+          "id": "or_479",
+          "tanggal": "2026-12-30",
+          "client": "Najma",
+          "paket": "Couple A",
+          "tanggalFoto": "2026-12-30",
+          "cash": 50000.0,
+          "transfer": 0.0,
+          "total": 50000.0,
+          "pembayaran": "Lunas",
+          "admin": "AMEL",
+          "fotografer": "ADIF"
+        },
+        {
+          "id": "or_480",
+          "tanggal": "2026-12-30",
+          "client": "Faurina",
+          "paket": "Pas Foto",
+          "tanggalFoto": "2026-01-02",
+          "cash": 0.0,
+          "transfer": 50000.0,
+          "total": 50000.0,
+          "pembayaran": "Lunas",
+          "admin": "AMEL",
+          "fotografer": ""
+        },
+        {
+          "id": "or_481",
+          "tanggal": "2026-12-30",
+          "client": "Caca",
+          "paket": "Family B",
+          "tanggalFoto": "2026-12-30",
+          "cash": 0.0,
+          "transfer": 100000.0,
+          "total": 100000.0,
+          "pembayaran": "Lunas",
+          "admin": "AMEL",
+          "fotografer": ""
         }
       ],
       "shifts": [
@@ -281673,6 +282147,12 @@
           "tanggal": "2026-12-30",
           "nama": "ADIF",
           "slot": 1
+        },
+        {
+          "id": "sh_120",
+          "tanggal": "2026-12-30",
+          "nama": "ADIF",
+          "slot": 1
         }
       ],
       "cashControl": [
@@ -281824,7 +282304,7 @@
         {
           "id": "cc_2026-12-30",
           "tanggal": "2026-12-30",
-          "nilai": 0.0
+          "nilai": 600000.0
         },
         {
           "id": "cc_2026-12-31",
@@ -282068,10 +282548,10 @@
         {
           "id": "ld_30",
           "tanggal": "2026-12-30",
-          "leads": 0.0,
-          "dp": 0.0,
-          "sesiFoto": 6.0,
-          "transaksi": 6.0
+          "leads": 18.0,
+          "dp": 2.0,
+          "sesiFoto": 11.0,
+          "transaksi": 13.0
         },
         {
           "id": "ld_31",
@@ -302342,17 +302822,17 @@
     },
     "2026-12": {
       "bulan": "2026-12",
-      "totalBookings": 251,
-      "potentialOmzet": 101800000.0,
-      "totalDp": 25070000.0,
-      "estimateCashIn": 1150000.0,
-      "remainingCashIn": 1150000.0,
-      "totalPipelineCashIn": 76730000.0,
+      "totalBookings": 252,
+      "potentialOmzet": 101950000.0,
+      "totalDp": 25270000.0,
+      "estimateCashIn": 700000.0,
+      "remainingCashIn": 700000.0,
+      "totalPipelineCashIn": 76680000.0,
       "breakdown": {
         "reguler": {
-          "sesi": 224,
-          "nilai": 92625000.0,
-          "dp": 22320000.0
+          "sesi": 225,
+          "nilai": 92775000.0,
+          "dp": 22520000.0
         },
         "wisudaUnsoed15Des": {
           "sesi": 27,
@@ -302362,16 +302842,16 @@
       },
       "statusBreakdown": {
         "done": {
-          "sesi": 240,
-          "nilai": 98750000.0,
-          "dp": 24470000.0,
-          "cashIn": 75280000.0
+          "sesi": 242,
+          "nilai": 99350000.0,
+          "dp": 24670000.0,
+          "cashIn": 75680000.0
         },
         "confirmed": {
-          "sesi": 5,
-          "nilai": 1450000.0,
+          "sesi": 4,
+          "nilai": 1000000.0,
           "dp": 300000.0,
-          "cashIn": 1150000.0
+          "cashIn": 700000.0
         },
         "reschedule": {
           "sesi": 6,
@@ -308572,12 +309052,12 @@
           "admin": "AL",
           "noHp": "dp 100",
           "manual": false,
-          "color": "HIJAU",
-          "statusColor": "hijau",
-          "statusSesi": "confirmed",
-          "statusLabel": "Terjadwal",
-          "statusBadge": "prog",
-          "isDone": false,
+          "color": "BIRU",
+          "statusColor": "biru",
+          "statusSesi": "done",
+          "statusLabel": "Selesai / Hadir",
+          "statusBadge": "crit",
+          "isDone": true,
           "isReschedule": false,
           "dp": 100000.0,
           "sisaPelunasan": 350000.0,
@@ -308585,6 +309065,31 @@
         },
         {
           "id": "sc_bk_221",
+          "tgl": "2026-12-30",
+          "waktu": "17:20",
+          "studio": "Studio 1",
+          "studioNama": "Studio 1",
+          "nama": "Najma",
+          "paket": "Couple A",
+          "paketRaw": "Couple A",
+          "jmlOrang": 1,
+          "harga": 150000.0,
+          "admin": "AL",
+          "noHp": "dp 100 concrete",
+          "manual": false,
+          "color": "BIRU",
+          "statusColor": "biru",
+          "statusSesi": "done",
+          "statusLabel": "Selesai / Hadir",
+          "statusBadge": "crit",
+          "isDone": true,
+          "isReschedule": false,
+          "dp": 100000.0,
+          "sisaPelunasan": 50000.0,
+          "kategori": "Studio Reguler"
+        },
+        {
+          "id": "sc_bk_222",
           "tgl": "2026-12-31",
           "waktu": "11:00",
           "studio": "Studio 1",
@@ -308609,7 +309114,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_222",
+          "id": "sc_bk_223",
           "tgl": "2026-12-31",
           "waktu": "12:00",
           "studio": "Studio 1",
@@ -308634,7 +309139,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_223",
+          "id": "sc_bk_224",
           "tgl": "2026-12-31",
           "waktu": "13:00",
           "studio": "Studio 1",
@@ -308659,7 +309164,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_224",
+          "id": "sc_bk_225",
           "tgl": "2026-12-31",
           "waktu": "14:00",
           "studio": "Studio 1",
@@ -308670,7 +309175,7 @@
           "jmlOrang": 1,
           "harga": 200000.0,
           "admin": "AL",
-          "noHp": "",
+          "noHp": "dp 100",
           "manual": false,
           "color": "HIJAU",
           "statusColor": "hijau",
@@ -308679,8 +309184,8 @@
           "statusBadge": "prog",
           "isDone": false,
           "isReschedule": false,
-          "dp": 0.0,
-          "sisaPelunasan": 200000.0,
+          "dp": 100000.0,
+          "sisaPelunasan": 100000.0,
           "kategori": "Studio Reguler"
         }
       ]
@@ -318862,6 +319367,97 @@
         "pembayaran": "Lunas",
         "admin": "AMEL",
         "fotografer": "ADIF"
+      },
+      {
+        "id": "or_475",
+        "tanggal": "2026-12-30",
+        "client": "Eski",
+        "paket": "Large Group",
+        "tanggalFoto": "2026-12-30",
+        "cash": 0.0,
+        "transfer": 100000.0,
+        "total": 100000.0,
+        "pembayaran": "Lunas",
+        "admin": "AMEL",
+        "fotografer": "ADIF"
+      },
+      {
+        "id": "or_476",
+        "tanggal": "2026-12-30",
+        "client": "Najma",
+        "paket": "Couple A",
+        "tanggalFoto": "2026-12-30",
+        "cash": 0.0,
+        "transfer": 100000.0,
+        "total": 100000.0,
+        "pembayaran": "DP",
+        "admin": "AMEL",
+        "fotografer": ""
+      },
+      {
+        "id": "or_477",
+        "tanggal": "2026-12-30",
+        "client": "Isma",
+        "paket": "Photofox",
+        "tanggalFoto": "2026-12-31",
+        "cash": 0.0,
+        "transfer": 100000.0,
+        "total": 100000.0,
+        "pembayaran": "DP",
+        "admin": "AMEL",
+        "fotografer": ""
+      },
+      {
+        "id": "or_478",
+        "tanggal": "2026-12-30",
+        "client": "Passatilas",
+        "paket": "Large Group",
+        "tanggalFoto": "2026-12-30",
+        "cash": 550000.0,
+        "transfer": 0.0,
+        "total": 550000.0,
+        "pembayaran": "Lunas",
+        "admin": "AMEL",
+        "fotografer": "ADIF"
+      },
+      {
+        "id": "or_479",
+        "tanggal": "2026-12-30",
+        "client": "Najma",
+        "paket": "Couple A",
+        "tanggalFoto": "2026-12-30",
+        "cash": 50000.0,
+        "transfer": 0.0,
+        "total": 50000.0,
+        "pembayaran": "Lunas",
+        "admin": "AMEL",
+        "fotografer": "ADIF"
+      },
+      {
+        "id": "or_480",
+        "tanggal": "2026-12-30",
+        "client": "Faurina",
+        "paket": "Pas Foto",
+        "tanggalFoto": "2026-01-02",
+        "cash": 0.0,
+        "transfer": 50000.0,
+        "total": 50000.0,
+        "pembayaran": "Lunas",
+        "admin": "AMEL",
+        "fotografer": ""
+      },
+      {
+        "id": "or_481",
+        "tanggal": "2026-12-30",
+        "client": "Caca",
+        "paket": "Family B",
+        "tanggalFoto": "2026-12-30",
+        "cash": 0.0,
+        "transfer": 100000.0,
+        "total": 100000.0,
+        "pembayaran": "Lunas",
+        "admin": "AMEL",
+        "fotografer": ""
       }
     ],
     "shifts": [
@@ -319578,6 +320174,12 @@
         "tanggal": "2026-12-30",
         "nama": "ADIF",
         "slot": 1
+      },
+      {
+        "id": "sh_120",
+        "tanggal": "2026-12-30",
+        "nama": "ADIF",
+        "slot": 1
       }
     ],
     "cashControl": [
@@ -319729,7 +320331,7 @@
       {
         "id": "cc_2026-12-30",
         "tanggal": "2026-12-30",
-        "nilai": 0.0
+        "nilai": 600000.0
       },
       {
         "id": "cc_2026-12-31",
@@ -319973,10 +320575,10 @@
       {
         "id": "ld_30",
         "tanggal": "2026-12-30",
-        "leads": 0.0,
-        "dp": 0.0,
-        "sesiFoto": 6.0,
-        "transaksi": 6.0
+        "leads": 18.0,
+        "dp": 2.0,
+        "sesiFoto": 11.0,
+        "transaksi": 13.0
       },
       {
         "id": "ld_31",
@@ -320612,17 +321214,17 @@
   },
   "desemberPipeline": {
     "bulan": "2026-12",
-    "totalBookings": 251,
-    "potentialOmzet": 101800000.0,
-    "totalDp": 25070000.0,
-    "estimateCashIn": 1150000.0,
-    "remainingCashIn": 1150000.0,
-    "totalPipelineCashIn": 76730000.0,
+    "totalBookings": 252,
+    "potentialOmzet": 101950000.0,
+    "totalDp": 25270000.0,
+    "estimateCashIn": 700000.0,
+    "remainingCashIn": 700000.0,
+    "totalPipelineCashIn": 76680000.0,
     "breakdown": {
       "reguler": {
-        "sesi": 224,
-        "nilai": 92625000.0,
-        "dp": 22320000.0
+        "sesi": 225,
+        "nilai": 92775000.0,
+        "dp": 22520000.0
       },
       "wisudaUnsoed15Des": {
         "sesi": 27,
@@ -320632,16 +321234,16 @@
     },
     "statusBreakdown": {
       "done": {
-        "sesi": 240,
-        "nilai": 98750000.0,
-        "dp": 24470000.0,
-        "cashIn": 75280000.0
+        "sesi": 242,
+        "nilai": 99350000.0,
+        "dp": 24670000.0,
+        "cashIn": 75680000.0
       },
       "confirmed": {
-        "sesi": 5,
-        "nilai": 1450000.0,
+        "sesi": 4,
+        "nilai": 1000000.0,
         "dp": 300000.0,
-        "cashIn": 1150000.0
+        "cashIn": 700000.0
       },
       "reschedule": {
         "sesi": 6,
@@ -326842,12 +327444,12 @@
         "admin": "AL",
         "noHp": "dp 100",
         "manual": false,
-        "color": "HIJAU",
-        "statusColor": "hijau",
-        "statusSesi": "confirmed",
-        "statusLabel": "Terjadwal",
-        "statusBadge": "prog",
-        "isDone": false,
+        "color": "BIRU",
+        "statusColor": "biru",
+        "statusSesi": "done",
+        "statusLabel": "Selesai / Hadir",
+        "statusBadge": "crit",
+        "isDone": true,
         "isReschedule": false,
         "dp": 100000.0,
         "sisaPelunasan": 350000.0,
@@ -326855,6 +327457,31 @@
       },
       {
         "id": "sc_bk_221",
+        "tgl": "2026-12-30",
+        "waktu": "17:20",
+        "studio": "Studio 1",
+        "studioNama": "Studio 1",
+        "nama": "Najma",
+        "paket": "Couple A",
+        "paketRaw": "Couple A",
+        "jmlOrang": 1,
+        "harga": 150000.0,
+        "admin": "AL",
+        "noHp": "dp 100 concrete",
+        "manual": false,
+        "color": "BIRU",
+        "statusColor": "biru",
+        "statusSesi": "done",
+        "statusLabel": "Selesai / Hadir",
+        "statusBadge": "crit",
+        "isDone": true,
+        "isReschedule": false,
+        "dp": 100000.0,
+        "sisaPelunasan": 50000.0,
+        "kategori": "Studio Reguler"
+      },
+      {
+        "id": "sc_bk_222",
         "tgl": "2026-12-31",
         "waktu": "11:00",
         "studio": "Studio 1",
@@ -326879,7 +327506,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_222",
+        "id": "sc_bk_223",
         "tgl": "2026-12-31",
         "waktu": "12:00",
         "studio": "Studio 1",
@@ -326904,7 +327531,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_223",
+        "id": "sc_bk_224",
         "tgl": "2026-12-31",
         "waktu": "13:00",
         "studio": "Studio 1",
@@ -326929,7 +327556,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_224",
+        "id": "sc_bk_225",
         "tgl": "2026-12-31",
         "waktu": "14:00",
         "studio": "Studio 1",
@@ -326940,7 +327567,7 @@
         "jmlOrang": 1,
         "harga": 200000.0,
         "admin": "AL",
-        "noHp": "",
+        "noHp": "dp 100",
         "manual": false,
         "color": "HIJAU",
         "statusColor": "hijau",
@@ -326949,8 +327576,8 @@
         "statusBadge": "prog",
         "isDone": false,
         "isReschedule": false,
-        "dp": 0.0,
-        "sisaPelunasan": 200000.0,
+        "dp": 100000.0,
+        "sisaPelunasan": 100000.0,
         "kategori": "Studio Reguler"
       }
     ]
@@ -326969,6 +327596,6 @@
       "2026-11"
     ],
     "graceWindowDays": 7,
-    "evaluatedAtWib": "2026-12-30T14:46:58.490172+07:00"
+    "evaluatedAtWib": "2026-12-30T23:21:58.267654+07:00"
   }
 }
