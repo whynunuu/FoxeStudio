@@ -44140,14 +44140,14 @@
     },
     "2026": {
       "year": "2026",
-      "omzet": 1007408450,
-      "cash": 305541000,
-      "transfer": 701867450,
-      "cogs": 167126500,
-      "opex": 221881745,
-      "outcome": 389008245,
-      "nettProfit": 618400205,
-      "margin": 61.39,
+      "omzet": 1008458450,
+      "cash": 306141000,
+      "transfer": 702317450,
+      "cogs": 172058000,
+      "opex": 225936245,
+      "outcome": 397994245,
+      "nettProfit": 610464205,
+      "margin": 60.53,
       "months": [
         {
           "month": 1,
@@ -52020,14 +52020,14 @@
         {
           "month": 12,
           "name": "Desember",
-          "omzet": 106150000,
-          "cash": 15890000,
-          "transfer": 90260000,
-          "cogs": 7548000,
-          "opex": 12704000,
-          "outcome": 20252000,
-          "nettProfit": 85898000,
-          "margin": 80.92,
+          "omzet": 107200000,
+          "cash": 16490000,
+          "transfer": 90710000,
+          "cogs": 12479500,
+          "opex": 16758500,
+          "outcome": 29238000,
+          "nettProfit": 77962000,
+          "margin": 72.73,
           "ads": 3000000,
           "rekapItems": [],
           "pembagian": {
@@ -52243,9 +52243,9 @@
             {
               "tgl": "2026-12-30",
               "day": 30,
-              "cash": 0,
-              "transfer": 2245000,
-              "total": 2245000
+              "cash": 600000,
+              "transfer": 2695000,
+              "total": 3295000
             }
           ],
           "expenses": [
@@ -52570,28 +52570,76 @@
               "nilai": 70000
             },
             {
-              "tgl": "2026-12-21",
-              "day": 21,
+              "tgl": "2026-12-22",
+              "day": 22,
               "desc": "Ads",
               "jenis": "OPEX",
               "kategori": "Marketing / Ads / KOL",
               "nilai": 500000
             },
             {
-              "tgl": "2026-12-21",
-              "day": 21,
+              "tgl": "2026-12-22",
+              "day": 22,
               "desc": "Bundling Lia",
               "jenis": "OPEX",
               "kategori": "OPEX Lainnya",
               "nilai": 450000
             },
             {
-              "tgl": "2026-12-21",
-              "day": 21,
+              "tgl": "2026-12-22",
+              "day": 22,
+              "desc": "Cetakan",
+              "jenis": "COGS",
+              "kategori": "Cetak Foto & Photo Paper",
+              "nilai": 1567000
+            },
+            {
+              "tgl": "2026-12-23",
+              "day": 23,
               "desc": "Tiang Rel Photoboth",
               "jenis": "OPEX",
               "kategori": "OPEX Lainnya",
               "nilai": 1200000
+            },
+            {
+              "tgl": "2026-12-25",
+              "day": 25,
+              "desc": "Clouds Web Foxe",
+              "jenis": "OPEX",
+              "kategori": "OPEX Lainnya",
+              "nilai": 452500
+            },
+            {
+              "tgl": "2026-12-25",
+              "day": 25,
+              "desc": "Cat Limbo",
+              "jenis": "OPEX",
+              "kategori": "Maintenance Studio & Equipment",
+              "nilai": 154000
+            },
+            {
+              "tgl": "2026-12-26",
+              "day": 26,
+              "desc": "Cetakan",
+              "jenis": "COGS",
+              "kategori": "Cetak Foto & Photo Paper",
+              "nilai": 3364500
+            },
+            {
+              "tgl": "2026-12-26",
+              "day": 26,
+              "desc": "Listrik",
+              "jenis": "OPEX",
+              "kategori": "Listrik & Air",
+              "nilai": 503000
+            },
+            {
+              "tgl": "2026-12-28",
+              "day": 28,
+              "desc": "HDD",
+              "jenis": "OPEX",
+              "kategori": "OPEX Lainnya",
+              "nilai": 2945000
             }
           ],
           "sheetName": null
