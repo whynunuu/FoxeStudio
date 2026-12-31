@@ -44140,14 +44140,14 @@
     },
     "2026": {
       "year": "2026",
-      "omzet": 1009633450,
-      "cash": 306641000,
+      "omzet": 1009733450,
+      "cash": 306741000,
       "transfer": 702992450,
-      "cogs": 172058000,
-      "opex": 225936245,
-      "outcome": 397994245,
-      "nettProfit": 611639205,
-      "margin": 60.58,
+      "cogs": 173330000,
+      "opex": 226048245,
+      "outcome": 399378245,
+      "nettProfit": 610355205,
+      "margin": 60.45,
       "months": [
         {
           "month": 1,
@@ -52020,14 +52020,14 @@
         {
           "month": 12,
           "name": "Desember",
-          "omzet": 108375000,
-          "cash": 16990000,
+          "omzet": 108475000,
+          "cash": 17090000,
           "transfer": 91385000,
-          "cogs": 12479500,
-          "opex": 16758500,
-          "outcome": 29238000,
-          "nettProfit": 79137000,
-          "margin": 73.02,
+          "cogs": 13751500,
+          "opex": 16870500,
+          "outcome": 30622000,
+          "nettProfit": 77853000,
+          "margin": 71.77,
           "ads": 3000000,
           "rekapItems": [],
           "pembagian": {
@@ -52250,9 +52250,9 @@
             {
               "tgl": "2026-12-31",
               "day": 31,
-              "cash": 500000,
+              "cash": 600000,
               "transfer": 675000,
-              "total": 1175000
+              "total": 1275000
             }
           ],
           "expenses": [
@@ -52647,6 +52647,22 @@
               "jenis": "OPEX",
               "kategori": "OPEX Lainnya",
               "nilai": 2945000
+            },
+            {
+              "tgl": "2026-12-30",
+              "day": 30,
+              "desc": "Dop Paralon",
+              "jenis": "OPEX",
+              "kategori": "Maintenance Studio & Equipment",
+              "nilai": 112000
+            },
+            {
+              "tgl": "2026-12-30",
+              "day": 30,
+              "desc": "Cetakan",
+              "jenis": "COGS",
+              "kategori": "Cetak Foto & Photo Paper",
+              "nilai": 1272000
             }
           ],
           "sheetName": null
