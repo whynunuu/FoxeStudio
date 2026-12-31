@@ -44143,11 +44143,11 @@
       "omzet": 1009733450,
       "cash": 306741000,
       "transfer": 702992450,
-      "cogs": 174280000,
-      "opex": 223198245,
-      "outcome": 397478245,
-      "nettProfit": 612255205,
-      "margin": 60.64,
+      "cogs": 175400000,
+      "opex": 223902245,
+      "outcome": 399302245,
+      "nettProfit": 610431205,
+      "margin": 60.45,
       "months": [
         {
           "month": 1,
@@ -52023,11 +52023,11 @@
           "omzet": 108475000,
           "cash": 17090000,
           "transfer": 91385000,
-          "cogs": 14701500,
-          "opex": 14020500,
-          "outcome": 28722000,
-          "nettProfit": 79753000,
-          "margin": 73.52,
+          "cogs": 15821500,
+          "opex": 14724500,
+          "outcome": 30546000,
+          "nettProfit": 77929000,
+          "margin": 71.84,
           "ads": 3000000,
           "rekapItems": [],
           "pembagian": {
@@ -52313,6 +52313,14 @@
               "nilai": 503000
             },
             {
+              "tgl": "2026-12-03",
+              "day": 3,
+              "desc": "Biaya Admin",
+              "jenis": "OPEX",
+              "kategori": "Biaya Admin Bank & Finansial",
+              "nilai": 14000
+            },
+            {
               "tgl": "2026-12-04",
               "day": 4,
               "desc": "Cetakan",
@@ -52513,6 +52521,14 @@
               "nilai": 108000
             },
             {
+              "tgl": "2026-12-15",
+              "day": 15,
+              "desc": "Cat Studio Dipan",
+              "jenis": "OPEX",
+              "kategori": "OPEX Lainnya",
+              "nilai": 350000
+            },
+            {
               "tgl": "2026-12-17",
               "day": 17,
               "desc": "Galon",
@@ -52665,12 +52681,36 @@
               "nilai": 1272000
             },
             {
+              "tgl": "2026-12-30",
+              "day": 30,
+              "desc": "Kurangan Fame",
+              "jenis": "OPEX",
+              "kategori": "OPEX Lainnya",
+              "nilai": 180000
+            },
+            {
               "tgl": "2026-12-31",
               "day": 31,
               "desc": "Frame",
               "jenis": "COGS",
               "kategori": "Frame / Album / Packaging",
               "nilai": 950000
+            },
+            {
+              "tgl": "2026-12-31",
+              "day": 31,
+              "desc": "Add Edit",
+              "jenis": "OPEX",
+              "kategori": "OPEX Lainnya",
+              "nilai": 160000
+            },
+            {
+              "tgl": "2026-12-31",
+              "day": 31,
+              "desc": "Ruslan",
+              "jenis": "COGS",
+              "kategori": "Outsource / Freelancer & Vendor",
+              "nilai": 1120000
             }
           ],
           "sheetName": null
