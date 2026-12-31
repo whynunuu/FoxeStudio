@@ -151,6 +151,18 @@
           "key": "wisudaUnsoed15Des"
         }
       ]
+    },
+    {
+      "ym": "2027-01",
+      "label": "Januari 2027",
+      "status": "auto",
+      "cache_source": "closed_months_cache.json",
+      "log_order_id": "1O5q5fXN5KBnwtGnyTzswLWCqmgO7LzR5",
+      "log_order_file": "file1_jan27.xlsm",
+      "schedule_id": "17AExTHJVNOmROfX1bntv2kw32XN7aUerTx51evFXtWg",
+      "schedule_file": "file2_jan27.xlsx",
+      "neraca_sheet": "Januari 2027",
+      "events": []
     }
   ]
 }
