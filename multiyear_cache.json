@@ -44144,9 +44144,9 @@
       "cash": 306741000,
       "transfer": 702992450,
       "cogs": 174280000,
-      "opex": 223103245,
-      "outcome": 397383245,
-      "nettProfit": 612350205,
+      "opex": 223198245,
+      "outcome": 397478245,
+      "nettProfit": 612255205,
       "margin": 60.64,
       "months": [
         {
@@ -52024,10 +52024,10 @@
           "cash": 17090000,
           "transfer": 91385000,
           "cogs": 14701500,
-          "opex": 13925500,
-          "outcome": 28627000,
-          "nettProfit": 79848000,
-          "margin": 73.61,
+          "opex": 14020500,
+          "outcome": 28722000,
+          "nettProfit": 79753000,
+          "margin": 73.52,
           "ads": 3000000,
           "rekapItems": [],
           "pembagian": {
@@ -52639,6 +52639,14 @@
               "jenis": "OPEX",
               "kategori": "Listrik & Air",
               "nilai": 503000
+            },
+            {
+              "tgl": "2026-12-29",
+              "day": 29,
+              "desc": "3m , lakban",
+              "jenis": "OPEX",
+              "kategori": "Office & Cleaning Supplies",
+              "nilai": 95000
             },
             {
               "tgl": "2026-12-30",

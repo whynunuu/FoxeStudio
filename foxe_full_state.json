@@ -81028,6 +81028,15 @@
     },
     {
       "id": "ex_nrc_49",
+      "tanggal": "2026-12-29",
+      "bulan": "2026-12",
+      "jenis": "OPEX",
+      "kategori": "Office & Cleaning Supplies",
+      "deskripsi": "3m , lakban",
+      "nilai": 95000.0
+    },
+    {
+      "id": "ex_nrc_50",
       "tanggal": "2026-12-30",
       "bulan": "2026-12",
       "jenis": "OPEX",
@@ -81036,7 +81045,7 @@
       "nilai": 112000.0
     },
     {
-      "id": "ex_nrc_50",
+      "id": "ex_nrc_51",
       "tanggal": "2026-12-30",
       "bulan": "2026-12",
       "jenis": "COGS",
@@ -81045,7 +81054,7 @@
       "nilai": 1272000.0
     },
     {
-      "id": "ex_nrc_51",
+      "id": "ex_nrc_52",
       "tanggal": "2026-12-31",
       "bulan": "2026-12",
       "jenis": "COGS",
@@ -95529,6 +95538,12 @@
   ],
   "sync": [
     {
+      "id": "sy_20261231-1637",
+      "mulai": "2026-12-31T16:37:22.783065+00:00",
+      "status": "sukses",
+      "ringkas": "Smart Sync OK [2026-12]: 487 order aktif (cutoff 2026-12-31), 252 pipeline Des, 3 bulan frozen dari cache (5 file live diunduh)."
+    },
+    {
       "id": "sy_20261231-1922",
       "mulai": "2026-12-31T12:22:32.695341+00:00",
       "status": "sukses",
@@ -97214,7 +97229,7 @@
     "file1_des_id": "1H2KsFGwYojpSuxaw3zzxZ6UZKhMAemdo",
     "file2_des_id": "1ce_o0xCIMfMl4V0tP2R3eQO93fIPR5uOH14RVX4JbgE",
     "wisuda_15des_id": "1dhwxpLiBdJxknLkSUE-RjNTAX-n8gB_P",
-    "last_sync": "2026-12-31T12:22:36.784544+00:00"
+    "last_sync": "2026-12-31T16:37:23.004782+00:00"
   },
   "neracaDetail": [
     {
@@ -112545,6 +112560,30 @@
         "sop": 4.97,
         "client": 5.0,
         "produktivitas": 4.86,
+        "referral": 0
+      },
+      {
+        "id": "kp_ops_fadel",
+        "nama": "FADEL",
+        "role": "Tim Operasional",
+        "hariDinilai": 0,
+        "disiplin": 5.0,
+        "akurasi": 5.0,
+        "sop": 5.0,
+        "client": 5.0,
+        "produktivitas": 5.0,
+        "referral": 0
+      },
+      {
+        "id": "kp_ops_fame",
+        "nama": "FAME",
+        "role": "Tim Operasional",
+        "hariDinilai": 0,
+        "disiplin": 5.0,
+        "akurasi": 5.0,
+        "sop": 5.0,
+        "client": 5.0,
+        "produktivitas": 5.0,
         "referral": 0
       }
     ],
@@ -128523,6 +128562,15 @@
         },
         {
           "id": "ex_nrc_49",
+          "tanggal": "2026-12-29",
+          "bulan": "2026-12",
+          "jenis": "OPEX",
+          "kategori": "Office & Cleaning Supplies",
+          "deskripsi": "3m , lakban",
+          "nilai": 95000.0
+        },
+        {
+          "id": "ex_nrc_50",
           "tanggal": "2026-12-30",
           "bulan": "2026-12",
           "jenis": "OPEX",
@@ -128531,7 +128579,7 @@
           "nilai": 112000.0
         },
         {
-          "id": "ex_nrc_50",
+          "id": "ex_nrc_51",
           "tanggal": "2026-12-30",
           "bulan": "2026-12",
           "jenis": "COGS",
@@ -128540,7 +128588,7 @@
           "nilai": 1272000.0
         },
         {
-          "id": "ex_nrc_51",
+          "id": "ex_nrc_52",
           "tanggal": "2026-12-31",
           "bulan": "2026-12",
           "jenis": "COGS",
@@ -129238,10 +129286,10 @@
           "tanggal_iso": "2026-12-29",
           "first_of_day": true,
           "masuk": 2000000.0,
-          "keluar": 0.0,
-          "balance": 77337000.0,
-          "ket_masuk": "",
-          "ket_keluar": ""
+          "keluar": 95000.0,
+          "balance": 77242000.0,
+          "ket_masuk": "Transfer",
+          "ket_keluar": "3m , lakban"
         },
         {
           "id": "det_nrc_64",
@@ -129250,7 +129298,7 @@
           "first_of_day": false,
           "masuk": 275000.0,
           "keluar": 0.0,
-          "balance": 77612000.0,
+          "balance": 77517000.0,
           "ket_masuk": "",
           "ket_keluar": ""
         },
@@ -129261,7 +129309,7 @@
           "first_of_day": true,
           "masuk": 2695000.0,
           "keluar": 112000.0,
-          "balance": 80195000.0,
+          "balance": 80100000.0,
           "ket_masuk": "Transfer",
           "ket_keluar": "Dop Paralon"
         },
@@ -129272,7 +129320,7 @@
           "first_of_day": false,
           "masuk": 600000.0,
           "keluar": 1272000.0,
-          "balance": 79523000.0,
+          "balance": 79428000.0,
           "ket_masuk": "Transfer",
           "ket_keluar": "Cetakan"
         },
@@ -129283,7 +129331,7 @@
           "first_of_day": true,
           "masuk": 675000.0,
           "keluar": 950000.0,
-          "balance": 79248000.0,
+          "balance": 79153000.0,
           "ket_masuk": "Transfer",
           "ket_keluar": "Frame"
         },
@@ -129294,15 +129342,15 @@
           "first_of_day": false,
           "masuk": 600000.0,
           "keluar": 0.0,
-          "balance": 79848000.0,
+          "balance": 79753000.0,
           "ket_masuk": "",
           "ket_keluar": ""
         }
       ],
       "summary": {
         "total_masuk": 108475000.0,
-        "total_keluar": 28627000.0,
-        "ending_balance": 79848000.0,
+        "total_keluar": 28722000.0,
+        "ending_balance": 79753000.0,
         "total_rows": 68
       },
       "rosterGaji": [
@@ -129317,9 +129365,9 @@
           "cost": 40000.0,
           "is_fixed": false,
           "total_gaji": 1200000.0,
-          "bonus_kpi": 252159.0,
+          "bonus_kpi": 0.0,
           "additional": 0.0,
-          "bonus": 0.0,
+          "bonus": 252159.0,
           "hukuman": 0.0,
           "bon": 0.0,
           "thp": 1452159.0,
@@ -129336,9 +129384,9 @@
           "cost": 40000.0,
           "is_fixed": false,
           "total_gaji": 1280000.0,
-          "bonus_kpi": 244819.0,
+          "bonus_kpi": 0.0,
           "additional": 0.0,
-          "bonus": 0.0,
+          "bonus": 244819.0,
           "hukuman": 0.0,
           "bon": 0.0,
           "thp": 1524819.0,
@@ -129355,9 +129403,9 @@
           "cost": 40000.0,
           "is_fixed": false,
           "total_gaji": 1240000.0,
-          "bonus_kpi": 235169.0,
+          "bonus_kpi": 0.0,
           "additional": 0.0,
-          "bonus": 0.0,
+          "bonus": 235169.0,
           "hukuman": 0.0,
           "bon": 0.0,
           "thp": 1475169.0,
@@ -129374,12 +129422,12 @@
           "cost": 40000.0,
           "is_fixed": false,
           "total_gaji": 1240000.0,
-          "bonus_kpi": 252539.0,
+          "bonus_kpi": 0.0,
           "additional": 0.0,
-          "bonus": 0.0,
+          "bonus": 252539.0,
           "hukuman": 0.0,
-          "bon": 250000.0,
-          "thp": 1242539.0,
+          "bon": 300000.0,
+          "thp": 1192539.0,
           "status": "Draft"
         },
         {
@@ -129393,9 +129441,9 @@
           "cost": 1850000.0,
           "is_fixed": true,
           "total_gaji": 1850000.0,
-          "bonus_kpi": 253108.0,
+          "bonus_kpi": 0.0,
           "additional": 0.0,
-          "bonus": 0.0,
+          "bonus": 253108.0,
           "hukuman": 0.0,
           "bon": 522000.0,
           "thp": 1581108.0,
@@ -129412,9 +129460,9 @@
           "cost": 1300000.0,
           "is_fixed": true,
           "total_gaji": 1300000.0,
-          "bonus_kpi": 253108.0,
+          "bonus_kpi": 0.0,
           "additional": 0.0,
-          "bonus": 0.0,
+          "bonus": 253108.0,
           "hukuman": 0.0,
           "bon": 1100000.0,
           "thp": 453108.0,
@@ -129537,12 +129585,12 @@
       ],
       "rosterSummary": {
         "total_gaji": 13610000.0,
-        "total_bonus_kpi": 1490902.0,
+        "total_bonus_kpi": 0.0,
         "total_additional": 0.0,
-        "total_bonus": 0.0,
+        "total_bonus": 1490902.0,
         "total_hukuman": 0.0,
-        "total_bon": 1872000.0,
-        "grand_total_thp": 13228902.0,
+        "total_bon": 1922000.0,
+        "grand_total_thp": 13178902.0,
         "total_karyawan": 12
       }
     },
@@ -132211,9 +132259,9 @@
         "cost": 40000.0,
         "is_fixed": false,
         "total_gaji": 1200000.0,
-        "bonus_kpi": 252159.0,
+        "bonus_kpi": 0.0,
         "additional": 0.0,
-        "bonus": 0.0,
+        "bonus": 252159.0,
         "hukuman": 0.0,
         "bon": 0.0,
         "thp": 1452159.0,
@@ -132230,9 +132278,9 @@
         "cost": 40000.0,
         "is_fixed": false,
         "total_gaji": 1280000.0,
-        "bonus_kpi": 244819.0,
+        "bonus_kpi": 0.0,
         "additional": 0.0,
-        "bonus": 0.0,
+        "bonus": 244819.0,
         "hukuman": 0.0,
         "bon": 0.0,
         "thp": 1524819.0,
@@ -132249,9 +132297,9 @@
         "cost": 40000.0,
         "is_fixed": false,
         "total_gaji": 1240000.0,
-        "bonus_kpi": 235169.0,
+        "bonus_kpi": 0.0,
         "additional": 0.0,
-        "bonus": 0.0,
+        "bonus": 235169.0,
         "hukuman": 0.0,
         "bon": 0.0,
         "thp": 1475169.0,
@@ -132268,12 +132316,12 @@
         "cost": 40000.0,
         "is_fixed": false,
         "total_gaji": 1240000.0,
-        "bonus_kpi": 252539.0,
+        "bonus_kpi": 0.0,
         "additional": 0.0,
-        "bonus": 0.0,
+        "bonus": 252539.0,
         "hukuman": 0.0,
-        "bon": 250000.0,
-        "thp": 1242539.0,
+        "bon": 300000.0,
+        "thp": 1192539.0,
         "status": "Draft"
       },
       {
@@ -132287,9 +132335,9 @@
         "cost": 1850000.0,
         "is_fixed": true,
         "total_gaji": 1850000.0,
-        "bonus_kpi": 253108.0,
+        "bonus_kpi": 0.0,
         "additional": 0.0,
-        "bonus": 0.0,
+        "bonus": 253108.0,
         "hukuman": 0.0,
         "bon": 522000.0,
         "thp": 1581108.0,
@@ -132306,9 +132354,9 @@
         "cost": 1300000.0,
         "is_fixed": true,
         "total_gaji": 1300000.0,
-        "bonus_kpi": 253108.0,
+        "bonus_kpi": 0.0,
         "additional": 0.0,
-        "bonus": 0.0,
+        "bonus": 253108.0,
         "hukuman": 0.0,
         "bon": 1100000.0,
         "thp": 453108.0,
@@ -237050,9 +237098,9 @@
         "cash": 306741000,
         "transfer": 702992450,
         "cogs": 174280000,
-        "opex": 223103245,
-        "outcome": 397383245,
-        "nettProfit": 612350205,
+        "opex": 223198245,
+        "outcome": 397478245,
+        "nettProfit": 612255205,
         "margin": 60.64,
         "months": [
           {
@@ -244930,10 +244978,10 @@
             "cash": 17090000,
             "transfer": 91385000,
             "cogs": 14701500,
-            "opex": 13925500,
-            "outcome": 28627000,
-            "nettProfit": 79848000,
-            "margin": 73.61,
+            "opex": 14020500,
+            "outcome": 28722000,
+            "nettProfit": 79753000,
+            "margin": 73.52,
             "ads": 3000000,
             "rekapItems": [],
             "pembagian": {
@@ -245545,6 +245593,14 @@
                 "jenis": "OPEX",
                 "kategori": "Listrik & Air",
                 "nilai": 503000
+              },
+              {
+                "tgl": "2026-12-29",
+                "day": 29,
+                "desc": "3m , lakban",
+                "jenis": "OPEX",
+                "kategori": "Office & Cleaning Supplies",
+                "nilai": 95000
               },
               {
                 "tgl": "2026-12-30",
@@ -251072,6 +251128,30 @@
         "sop": 4.72,
         "client": 4.83,
         "produktivitas": 4.69,
+        "referral": 0
+      },
+      {
+        "id": "kp_ops_fadel",
+        "nama": "FADEL",
+        "role": "Tim Operasional",
+        "hariDinilai": 0,
+        "disiplin": 5.0,
+        "akurasi": 5.0,
+        "sop": 5.0,
+        "client": 5.0,
+        "produktivitas": 5.0,
+        "referral": 0
+      },
+      {
+        "id": "kp_ops_fame",
+        "nama": "FAME",
+        "role": "Tim Operasional",
+        "hariDinilai": 0,
+        "disiplin": 5.0,
+        "akurasi": 5.0,
+        "sop": 5.0,
+        "client": 5.0,
+        "produktivitas": 5.0,
         "referral": 0
       }
     ],
@@ -322469,6 +322549,30 @@
         "client": 4.91,
         "produktivitas": 4.66,
         "referral": 0
+      },
+      {
+        "id": "kp_ops_fadel",
+        "nama": "FADEL",
+        "role": "Tim Operasional",
+        "hariDinilai": 0,
+        "disiplin": 5.0,
+        "akurasi": 5.0,
+        "sop": 5.0,
+        "client": 5.0,
+        "produktivitas": 5.0,
+        "referral": 0
+      },
+      {
+        "id": "kp_ops_fame",
+        "nama": "FAME",
+        "role": "Tim Operasional",
+        "hariDinilai": 0,
+        "disiplin": 5.0,
+        "akurasi": 5.0,
+        "sop": 5.0,
+        "client": 5.0,
+        "produktivitas": 5.0,
+        "referral": 0
       }
     ],
     "kpi_raw": {
@@ -329529,6 +329633,6 @@
       "2026-11"
     ],
     "graceWindowDays": 7,
-    "evaluatedAtWib": "2026-12-31T19:22:36.784544+07:00"
+    "evaluatedAtWib": "2026-12-31T23:37:23.004782+07:00"
   }
 }
