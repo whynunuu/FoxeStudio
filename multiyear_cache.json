@@ -44143,11 +44143,11 @@
       "omzet": 1009733450,
       "cash": 306741000,
       "transfer": 702992450,
-      "cogs": 173330000,
+      "cogs": 174280000,
       "opex": 226048245,
-      "outcome": 399378245,
-      "nettProfit": 610355205,
-      "margin": 60.45,
+      "outcome": 400328245,
+      "nettProfit": 609405205,
+      "margin": 60.35,
       "months": [
         {
           "month": 1,
@@ -52023,11 +52023,11 @@
           "omzet": 108475000,
           "cash": 17090000,
           "transfer": 91385000,
-          "cogs": 13751500,
+          "cogs": 14701500,
           "opex": 16870500,
-          "outcome": 30622000,
-          "nettProfit": 77853000,
-          "margin": 71.77,
+          "outcome": 31572000,
+          "nettProfit": 76903000,
+          "margin": 70.89,
           "ads": 3000000,
           "rekapItems": [],
           "pembagian": {
@@ -52663,6 +52663,14 @@
               "jenis": "COGS",
               "kategori": "Cetak Foto & Photo Paper",
               "nilai": 1272000
+            },
+            {
+              "tgl": "2026-12-31",
+              "day": 31,
+              "desc": "Frame",
+              "jenis": "COGS",
+              "kategori": "Frame / Album / Packaging",
+              "nilai": 950000
             }
           ],
           "sheetName": null
