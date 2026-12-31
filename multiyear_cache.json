@@ -44143,11 +44143,11 @@
       "omzet": 1009733450,
       "cash": 306741000,
       "transfer": 702992450,
-      "cogs": 172058000,
+      "cogs": 173330000,
       "opex": 226048245,
-      "outcome": 398106245,
-      "nettProfit": 611627205,
-      "margin": 60.57,
+      "outcome": 399378245,
+      "nettProfit": 610355205,
+      "margin": 60.45,
       "months": [
         {
           "month": 1,
@@ -52023,11 +52023,11 @@
           "omzet": 108475000,
           "cash": 17090000,
           "transfer": 91385000,
-          "cogs": 12479500,
+          "cogs": 13751500,
           "opex": 16870500,
-          "outcome": 29350000,
-          "nettProfit": 79125000,
-          "margin": 72.94,
+          "outcome": 30622000,
+          "nettProfit": 77853000,
+          "margin": 71.77,
           "ads": 3000000,
           "rekapItems": [],
           "pembagian": {
@@ -52655,6 +52655,14 @@
               "jenis": "OPEX",
               "kategori": "Maintenance Studio & Equipment",
               "nilai": 112000
+            },
+            {
+              "tgl": "2026-12-30",
+              "day": 30,
+              "desc": "Cetakan",
+              "jenis": "COGS",
+              "kategori": "Cetak Foto & Photo Paper",
+              "nilai": 1272000
             }
           ],
           "sheetName": null
