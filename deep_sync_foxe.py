@@ -168,14 +168,39 @@ def _ensure_operational_bonus_members(kpi_list):
     return items
 
 
-def _inject_kpi_into_roster(roster_list, kpi_list):
-    if not kpi_list or not roster_list:
-        return 0.0, 0.0
-    pool = 7000000.0
+DEFAULT_TARGETS = [
+    {"tier": 1, "omzet": 70000000, "persen": 0.05},
+    {"tier": 2, "omzet": 85000000, "persen": 0.06},
+    {"tier": 3, "omzet": 100000000, "persen": 0.07},
+]
+
+_NON_KPI_JOB_RE = ("backup", "back-up", "khusus", "marketing", "training")
+
+
+def _canon_kpi_name(name):
+    n = str(name or "").strip().upper()
+    if n in ("FAME", "FAHME"):
+        return "FAME"
+    return n
+
+
+def _compute_kpi_bonus_pool(kpi_list, omzet=0.0, targets=None):
+    """Canonical Bonus Pool & per-member Bonus Cair (rounded to integer Rupiah)."""
+    tgt_sorted = sorted(targets or DEFAULT_TARGETS, key=lambda t: float(t.get("omzet", 0) or 0))
+    omz = float(omzet or 0)
+    tier_aktif = None
+    for t in tgt_sorted:
+        if omz >= float(t.get("omzet", 0) or 0):
+            tier_aktif = t
+    pool = round(omz * float(tier_aktif.get("persen", 0) or 0)) if tier_aktif else 0
+    if not kpi_list or pool <= 0:
+        return pool, tier_aktif, {_canon_kpi_name(kp.get("nama")): 0 for kp in (kpi_list or [])}
+
     bobot = 1.0 / len(kpi_list)
+    bonus_max = pool * bobot
     kpi_cair_map = {}
     for kp in kpi_list:
-        nm = str(kp.get("nama", "")).strip().upper()
+        nm = _canon_kpi_name(kp.get("nama"))
         basic = float(kp.get("disiplin", 0) or 0)
         in_job = (
             (
@@ -186,30 +211,43 @@ def _inject_kpi_into_roster(roster_list, kpi_list):
             )
             / 4.0
         ) * 3.0
-        op = basic + in_job + float(kp.get("referral", 0) or 0)
-        kpi_cair_map[nm] = round((pool * bobot) * (op / 100.0))
+        total_kpi = basic + in_job + float(kp.get("referral", 0) or 0)
+        kpi_cair_map[nm] = round(bonus_max * (total_kpi / 100.0))
+    return pool, tier_aktif, kpi_cair_map
+
+
+def _inject_kpi_into_roster(roster_list, kpi_list, omzet=0.0, targets=None):
+    if not roster_list:
+        return 0.0, 0.0
+    _, _, kpi_cair_map = _compute_kpi_bonus_pool(kpi_list, omzet=omzet, targets=targets)
+    assigned_kpi = set()
 
     for r in roster_list:
         tot_gaji = float(r.get("total_gaji", 0) or 0)
-        if tot_gaji <= 0:
-            r["bonus_kpi"] = 0.0
-            continue
-        rn = str(r.get("nama", "")).strip().upper()
-        matched_kpi = 0
-        for knm, bcair in kpi_cair_map.items():
-            if knm == rn or knm in rn or rn in knm:
-                matched_kpi = bcair
-                break
-        r["bonus_kpi"] = float(matched_kpi)
+        job_l = str(r.get("job", "") or "").strip().lower()
         add = float(r.get("additional", 0) or 0)
         bon = float(r.get("bon", 0) or 0)
         bonus = float(r.get("bonus", 0) or 0)
         huk = float(r.get("hukuman", 0) or 0)
+
+        # Skip non-eligible rows (zero salary, backup/khusus/marketing/training, or already settled in Excel col AM)
+        if tot_gaji <= 0 or any(tag in job_l for tag in _NON_KPI_JOB_RE) or bonus > 0:
+            r["bonus_kpi"] = 0.0
+            r["thp"] = tot_gaji + add + bonus - huk - bon
+            continue
+
+        rn = _canon_kpi_name(r.get("nama"))
+        matched_kpi = 0
+        if rn in kpi_cair_map and rn not in assigned_kpi:
+            matched_kpi = kpi_cair_map[rn]
+            assigned_kpi.add(rn)
+
+        r["bonus_kpi"] = float(matched_kpi)
         r["thp"] = tot_gaji + float(matched_kpi) + add + bonus - huk - bon
 
     return (
-        sum(r.get("bonus_kpi", 0) for r in roster_list),
-        sum(r.get("thp", 0) for r in roster_list),
+        sum(float(r.get("bonus_kpi", 0) or 0) for r in roster_list),
+        sum(float(r.get("thp", 0) or 0) for r in roster_list),
     )
 
 
@@ -551,6 +589,14 @@ def run_integration(reparse_months=None, freeze_months=None, no_tg=False):
         state["cashControl"] = all_cash_ctrl
         state["leads"] = all_leads
 
+        # Pastikan setiap bulan dinilai di logOrderByMonth memuat 6 anggota KPI pool
+        for ym, lo in log_order_by_month.items():
+            ym_kpi = lo.get("kpi", [])
+            if ym_kpi and any(k.get("hariDinilai", 0) > 0 for k in ym_kpi):
+                lo["kpi"] = _ensure_operational_bonus_members(ym_kpi)
+            else:
+                lo["kpi"] = []
+
         # Pilih KPI terbaru yang sudah memiliki hariDinilai > 0
         selected_kpi = []
         for ym in sorted(log_order_by_month.keys(), reverse=True):
@@ -562,16 +608,40 @@ def run_integration(reparse_months=None, freeze_months=None, no_tg=False):
                 break
         state["kpi"] = _ensure_operational_bonus_members(selected_kpi) if selected_kpi else []
 
-        # Injeksi KPI ke rosterGaji compat & roster aktif
-        tot_bkpi, tot_thp = _inject_kpi_into_roster(state["rosterGaji"], state["kpi"])
+        # Injeksi KPI per bulan menggunakan KPI & omzet bulan tersebut (anti-cross-month & anti-double-count)
+        targets_cfg = cfg.get("targets") or DEFAULT_TARGETS
+        for ym, rg_list in roster_gaji_by_month.items():
+            if ym >= "2026-09" and rg_list:
+                lo = log_order_by_month.get(ym, {})
+                ym_kpi = lo.get("kpi", [])
+                ym_omzet = sum(
+                    float(o.get("total", 0) or 0)
+                    for o in lo.get("orders", [])
+                    if str(o.get("tanggal", "")).startswith(f"{ym}-")
+                )
+                if ym == "2026-09" and ym_omzet == 0:
+                    ym_omzet = 118015000.0
+                elif ym == "2026-10" and ym_omzet == 0:
+                    ym_omzet = 91695000.0
+                ym_bkpi, ym_thp = _inject_kpi_into_roster(rg_list, ym_kpi, omzet=ym_omzet, targets=targets_cfg)
+                if ym in neraca_by_month and isinstance(neraca_by_month[ym], dict):
+                    nrc_sum = neraca_by_month[ym].setdefault("rosterSummary", {})
+                    nrc_sum["total_bonus_kpi"] = ym_bkpi
+                    nrc_sum["grand_total_thp"] = ym_thp
+
+        # Injeksi compat rosterGaji (September 2026) memakai KPI & omzet September sendiri
+        sep_lo = log_order_by_month.get("2026-09", {})
+        sep_omzet = sum(
+            float(o.get("total", 0) or 0)
+            for o in sep_lo.get("orders", [])
+            if str(o.get("tanggal", "")).startswith("2026-09-")
+        ) or 118015000.0
+        tot_bkpi, tot_thp = _inject_kpi_into_roster(
+            state["rosterGaji"], sep_lo.get("kpi", []), omzet=sep_omzet, targets=targets_cfg
+        )
         if state["rosterGaji"] and "rosterSummary" in state:
             state["rosterSummary"]["total_bonus_kpi"] = tot_bkpi
             state["rosterSummary"]["grand_total_thp"] = tot_thp
-        for ym, rg_list in roster_gaji_by_month.items():
-            if ym >= "2026-09" and rg_list:
-                ym_kpi = log_order_by_month.get(ym, {}).get("kpi", [])
-                if ym_kpi and any(k.get("hariDinilai", 0) > 0 for k in ym_kpi):
-                    _inject_kpi_into_roster(rg_list, _ensure_operational_bonus_members(ym_kpi))
 
         state["baseline"] = state.get("baseline", {"label": "September 2025", "omzet": 88000000, "net": 35000000})
         state["ads"] = state.get("ads", {})

@@ -1401,10 +1401,10 @@ function compute(targetMonth){
   const offRoster={admin:admin.arr.filter(a=>!roster.has(a.nama)),fotografer:fotografer.arr.filter(f=>!roster.has(f.nama))};
 
   // target & bonus
-  const tiers=[...c.targets].sort((a,b)=>a.omzet-b.omzet).map(t=>({...t,pool:t.omzet*t.persen}));
+  const tiers=[...c.targets].sort((a,b)=>a.omzet-b.omzet).map(t=>({...t,pool:Math.round(omzet*t.persen)}));
   let tierAktif=null; tiers.forEach(t=>{if(omzet>=t.omzet)tierAktif=t});
   const tierBerikut=tiers.find(t=>omzet<t.omzet)||null;
-  const pool=tierAktif?tierAktif.pool:0;
+  const pool=tierAktif?Math.round(omzet*tierAktif.persen):0;
 
   // KPI
   const posisi=S.kpi.length?S.kpi:[];
@@ -1419,7 +1419,7 @@ function compute(targetMonth){
     const totalKPI=operasional+referral;
     const bonusMax=pool*bobot;
     return {...k,dinilai:true,basic,inJob,operasional,opPersen:operasional/20,referral,totalKPI,
-      totalPersen:totalKPI/100,bonusMax,bonusCair:bonusMax*(totalKPI/100),bobot};});
+      totalPersen:totalKPI/100,bonusMax,bonusCair:Math.round(bonusMax*(totalKPI/100)),bobot};});
   const kpiDinilai=kpi.filter(k=>k.dinilai);
   const avgOp=kpiDinilai.length?kpiDinilai.reduce((s,k)=>s+k.opPersen,0)/kpiDinilai.length:null;
   const bonusCair=kpi.reduce((s,k)=>s+(k.bonusCair||0),0);

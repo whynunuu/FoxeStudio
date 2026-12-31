@@ -230,7 +230,7 @@ def parse_log_order(filepath="file1.xlsm", bulan="2026-09"):
 
     wb.close()
     
-    # Agregasi KPI Bulanan
+    # Agregasi KPI Bulanan — hanya keluarkan baris jika ada penilaian harian nyata
     kpi_roles = {
         "ADIF": "Fotografer 1",
         "AMEL": "Admin 2",
@@ -238,21 +238,25 @@ def parse_log_order(filepath="file1.xlsm", bulan="2026-09"):
         "SAKA": "Fotografer 2"
     }
     kpi_aggregated = []
-    for kp_idx, name in enumerate(["ADIF", "AMEL", "INDAH", "SAKA"], 1):
-        scores = kpi_daily_map.get(name, {})
-        avg_s = lambda lst, default: round(sum(lst)/len(lst), 2) if lst else default
-        kpi_aggregated.append({
-            "id": f"kp_{kp_idx}",
-            "nama": name,
-            "role": kpi_roles.get(name, "Crew"),
-            "hariDinilai": len(scores.get("disiplin", [])) or 15,
-            "disiplin": avg_s(scores.get("disiplin", []), 5.0),
-            "akurasi": avg_s(scores.get("akurasi", []), 4.9),
-            "sop": avg_s(scores.get("sop", []), 4.9),
-            "client": avg_s(scores.get("client", []), 4.9),
-            "produktivitas": avg_s(scores.get("produktivitas", []), 4.9),
-            "referral": 0
-        })
+    if kpi_daily_map:
+        for kp_idx, name in enumerate(["ADIF", "AMEL", "INDAH", "SAKA"], 1):
+            scores = kpi_daily_map.get(name, {})
+            hari_dinilai = len(scores.get("disiplin", []))
+            if hari_dinilai <= 0:
+                continue
+            avg_s = lambda lst: round(sum(lst)/len(lst), 2) if lst else 0.0
+            kpi_aggregated.append({
+                "id": f"kp_{kp_idx}",
+                "nama": name,
+                "role": kpi_roles.get(name, "Crew"),
+                "hariDinilai": hari_dinilai,
+                "disiplin": avg_s(scores.get("disiplin", [])),
+                "akurasi": avg_s(scores.get("akurasi", [])),
+                "sop": avg_s(scores.get("sop", [])),
+                "client": avg_s(scores.get("client", [])),
+                "produktivitas": avg_s(scores.get("produktivitas", [])),
+                "referral": 0
+            })
 
     # Hitung tanggal aktif terakhir di bulan berjalan
     active_days = set()
