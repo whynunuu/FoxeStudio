@@ -228,3 +228,40 @@ Unrealized Omzet               Rp 104.625.000
     * Pilihan tema disimpan di `localStorage.setItem("foxe_studio_theme", theme)` dan sinkron 100% antara Portal Keuangan (`index.html`) dan Portal CRM (`flow.html`).
     * Toggle tema interaktif tersedia di Opening Gate (`#btnGateTheme`), sidebar rail (`#themeSwitchPill`), topbar Keuangan (`#btnTheme`), dan topbar CRM (`#btnThemeFlow`).
     * Script early-load di `<head>` menjamin nol kedipan (*zero flash of unstyled content*).
+
+
+---
+
+## 17. Checkpoint Year-Rollover 2026 → 2027 (31 Desember 2026)
+- **Commit Live (`origin/main`):** `e23c875` (`e23c875f17297874dc67863433393729d662fb57`, di atas `58ae724`, `1a40ff7`, `80b1c5d`)
+- **Build & Sync ID:** `build=1798718913` | `sync=sy_20261231-1905`
+- **Website Live:** https://whynunuu.github.io/FoxeStudio/ (PIN: `363636`)
+
+### Binding Sumber Januari 2027 (`months_registry.json`)
+- **Schedule (`file2_jan27.xlsx`):** `17AExTHJVNOmROfX1bntv2kw32XN7aUerTx51evFXtWg`
+- **Log Order (`file1_jan27.xlsm`):** `1O5q5fXN5KBnwtGnyTzswLWCqmgO7LzR5`
+- **Neraca Tab Target:** `Januari 2027` (belum dibuat tim finance, aman kosong `Rp 0`)
+- **Status Lifecycle (`status: "auto"`):** Hari ini `2026-12` (`ACTIVE`) & `2027-01` (`UPCOMING`); otomatis beralih pada `00:00 WIB` 1 Januari 2027 menjadi `2027-01` (`ACTIVE`) dan `2026-12` (`CLOSING`, masa transisi 7 hari).
+
+### Perubahan UI Frontend
+- File: `assets/index-D5fuKfIf.js` & `v2/assets/index-D5fuKfIf.js`
+- Menambahkan switcher tahun **`2026 | 2027`** pada komponen **Laporan Tahunan (`function Zw`)**.
+- Tahun default mengikuti bulan aktif (`2026` hari ini, otomatis `2027` besok).
+- Mengisolasi lookup data historis/alias 2026 (`historicalMonths`, `oktoberPipeline`, `Sep/Okt 2026`) agar tidak bocor ke tampilan 2027.
+
+### Snapshot Metrik Terverifikasi (`sync=sy_20261231-1905`)
+- **Desember 2026 (`ACTIVE`, cutoff `2026-12-31`):**
+  - Log Order: **487 transaksi** | **124 shift**
+  - Omzet MTD: **Rp 108.475.000** (Cash **Rp 17.090.000** + Transfer **Rp 91.385.000**)
+  - Neraca (`Desember 2026`): **52 pos biaya** | 68 mutasi debit/kredit | 12 roster gaji
+  - Schedule: **252 booking** (Potensi **Rp 101.950.000**, Sisa Cash-In **Rp 0**)
+  - YTD 2026: **Rp 1.009.733.450**
+- **Januari 2027 (`UPCOMING`):**
+  - Log Order: **0 transaksi**, 0 shift (cutoff `2027-01-01`)
+  - Schedule: **16 booking bersih** (`0` kebocoran Desember; rentang tanggal `2027-01-01` s.d. `2027-01-21`)
+  - Potensi Pipeline: **Rp 7.375.000** | DP: **Rp 1.375.000** | Sisa Cash-In: **Rp 6.000.000**
+
+### Catatan Incident & Perbaikan
+- Saat `git merge -X ours origin/main` (`58ae724`), **9 entri booking `2026-12-26..31`** non-konflik dari `origin/main` sempat ikut tergabung ke `scheduleByMonth["2027-01"]` (menjadikan daftar 25 sesi).
+- Terdeteksi saat live browser QC, lalu dibersihkan dengan membangun ulang `foxe_full_state.json` langsung dari Google Drive via `python deep_sync_foxe.py`, menyamakan `foxe_full_state.json.bak`, memverifikasi `0` tanggal Desember di `2027-01`, dan push ke `origin/main` (`e23c875`).
+- Catatan tambahan: notifikasi Telegram belum terkirim di sesi ini (`Belum ada Chat ID terdaftar` — buka `@NunuFxBot` lalu klik Start bila ingin mengaktifkan kembali).
