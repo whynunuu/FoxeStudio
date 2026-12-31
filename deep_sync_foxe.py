@@ -142,6 +142,32 @@ def _empty_neraca():
     return {"expenses": [], "detail": [], "summary": {}, "rosterGaji": [], "rosterSummary": {}}
 
 
+def _ensure_operational_bonus_members(kpi_list):
+    """Ensure Fadel & Fahme/Fame share the same Bonus Pool without daily KPI sheets."""
+    items = [dict(k) for k in (kpi_list or [])]
+    names = {str(k.get("nama", "")).strip().upper() for k in items}
+    defaults = [
+        ("FADEL", ("FADEL",), "kp_ops_fadel"),
+        ("FAME", ("FAME", "FAHME"), "kp_ops_fame"),
+    ]
+    for nama, aliases, kid in defaults:
+        if not any(a in names for a in aliases):
+            items.append({
+                "id": kid,
+                "nama": nama,
+                "role": "Tim Operasional",
+                "hariDinilai": 0,
+                "disiplin": 5.0,
+                "akurasi": 5.0,
+                "sop": 5.0,
+                "client": 5.0,
+                "produktivitas": 5.0,
+                "referral": 0,
+            })
+            names.add(nama)
+    return items
+
+
 def _inject_kpi_into_roster(roster_list, kpi_list):
     if not kpi_list or not roster_list:
         return 0.0, 0.0
@@ -164,6 +190,10 @@ def _inject_kpi_into_roster(roster_list, kpi_list):
         kpi_cair_map[nm] = round((pool * bobot) * (op / 100.0))
 
     for r in roster_list:
+        tot_gaji = float(r.get("total_gaji", 0) or 0)
+        if tot_gaji <= 0:
+            r["bonus_kpi"] = 0.0
+            continue
         rn = str(r.get("nama", "")).strip().upper()
         matched_kpi = 0
         for knm, bcair in kpi_cair_map.items():
@@ -171,7 +201,6 @@ def _inject_kpi_into_roster(roster_list, kpi_list):
                 matched_kpi = bcair
                 break
         r["bonus_kpi"] = float(matched_kpi)
-        tot_gaji = float(r.get("total_gaji", 0) or 0)
         add = float(r.get("additional", 0) or 0)
         bon = float(r.get("bon", 0) or 0)
         bonus = float(r.get("bonus", 0) or 0)
@@ -531,7 +560,7 @@ def run_integration(reparse_months=None, freeze_months=None, no_tg=False):
             if cand and any(k.get("hariDinilai", 0) > 0 for k in cand):
                 selected_kpi = cand
                 break
-        state["kpi"] = selected_kpi
+        state["kpi"] = _ensure_operational_bonus_members(selected_kpi) if selected_kpi else []
 
         # Injeksi KPI ke rosterGaji compat & roster aktif
         tot_bkpi, tot_thp = _inject_kpi_into_roster(state["rosterGaji"], state["kpi"])
@@ -542,7 +571,7 @@ def run_integration(reparse_months=None, freeze_months=None, no_tg=False):
             if ym >= "2026-09" and rg_list:
                 ym_kpi = log_order_by_month.get(ym, {}).get("kpi", [])
                 if ym_kpi and any(k.get("hariDinilai", 0) > 0 for k in ym_kpi):
-                    _inject_kpi_into_roster(rg_list, ym_kpi)
+                    _inject_kpi_into_roster(rg_list, _ensure_operational_bonus_members(ym_kpi))
 
         state["baseline"] = state.get("baseline", {"label": "September 2025", "omzet": 88000000, "net": 35000000})
         state["ads"] = state.get("ads", {})

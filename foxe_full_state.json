@@ -81028,15 +81028,6 @@
     },
     {
       "id": "ex_nrc_49",
-      "tanggal": "2026-12-28",
-      "bulan": "2026-12",
-      "jenis": "OPEX",
-      "kategori": "OPEX Lainnya",
-      "deskripsi": "HDD",
-      "nilai": 2945000.0
-    },
-    {
-      "id": "ex_nrc_50",
       "tanggal": "2026-12-30",
       "bulan": "2026-12",
       "jenis": "OPEX",
@@ -81045,7 +81036,7 @@
       "nilai": 112000.0
     },
     {
-      "id": "ex_nrc_51",
+      "id": "ex_nrc_50",
       "tanggal": "2026-12-30",
       "bulan": "2026-12",
       "jenis": "COGS",
@@ -81054,7 +81045,7 @@
       "nilai": 1272000.0
     },
     {
-      "id": "ex_nrc_52",
+      "id": "ex_nrc_51",
       "tanggal": "2026-12-31",
       "bulan": "2026-12",
       "jenis": "COGS",
@@ -82889,6 +82880,30 @@
       "sop": 4.88,
       "client": 4.91,
       "produktivitas": 4.66,
+      "referral": 0
+    },
+    {
+      "id": "kp_ops_fadel",
+      "nama": "FADEL",
+      "role": "Tim Operasional",
+      "hariDinilai": 0,
+      "disiplin": 5.0,
+      "akurasi": 5.0,
+      "sop": 5.0,
+      "client": 5.0,
+      "produktivitas": 5.0,
+      "referral": 0
+    },
+    {
+      "id": "kp_ops_fame",
+      "nama": "FAME",
+      "role": "Tim Operasional",
+      "hariDinilai": 0,
+      "disiplin": 5.0,
+      "akurasi": 5.0,
+      "sop": 5.0,
+      "client": 5.0,
+      "produktivitas": 5.0,
       "referral": 0
     }
   ],
@@ -95514,6 +95529,12 @@
   ],
   "sync": [
     {
+      "id": "sy_20261231-1922",
+      "mulai": "2026-12-31T12:22:32.695341+00:00",
+      "status": "sukses",
+      "ringkas": "Smart Sync OK [2026-12]: 487 order aktif (cutoff 2026-12-31), 252 pipeline Des, 3 bulan frozen dari cache (5 file live diunduh)."
+    },
+    {
       "id": "sy_20261231-1905",
       "mulai": "2026-12-31T12:05:41.995937+00:00",
       "status": "sukses",
@@ -97193,7 +97214,7 @@
     "file1_des_id": "1H2KsFGwYojpSuxaw3zzxZ6UZKhMAemdo",
     "file2_des_id": "1ce_o0xCIMfMl4V0tP2R3eQO93fIPR5uOH14RVX4JbgE",
     "wisuda_15des_id": "1dhwxpLiBdJxknLkSUE-RjNTAX-n8gB_P",
-    "last_sync": "2026-12-31T12:05:46.766641+00:00"
+    "last_sync": "2026-12-31T12:22:36.784544+00:00"
   },
   "neracaDetail": [
     {
@@ -105139,12 +105160,12 @@
       "cost": 40000.0,
       "is_fixed": false,
       "total_gaji": 1120000.0,
-      "bonus_kpi": 347112.0,
+      "bonus_kpi": 231408.0,
       "additional": 0.0,
       "bonus": 346981.0,
       "hukuman": 0.0,
       "bon": 700000.0,
-      "thp": 1114093.0,
+      "thp": 998389.0,
       "status": "Draft"
     },
     {
@@ -105158,12 +105179,12 @@
       "cost": 40000.0,
       "is_fixed": false,
       "total_gaji": 1280000.0,
-      "bonus_kpi": 346981.0,
+      "bonus_kpi": 231321.0,
       "additional": 0.0,
       "bonus": 346544.0,
       "hukuman": 0.0,
       "bon": 0.0,
-      "thp": 1973525.0,
+      "thp": 1857865.0,
       "status": "Draft"
     },
     {
@@ -105177,12 +105198,12 @@
       "cost": 40000.0,
       "is_fixed": false,
       "total_gaji": 1160000.0,
-      "bonus_kpi": 341162.0,
+      "bonus_kpi": 227442.0,
       "additional": 0.0,
       "bonus": 340769.0,
       "hukuman": 0.0,
       "bon": 0.0,
-      "thp": 1841931.0,
+      "thp": 1728211.0,
       "status": "Draft"
     },
     {
@@ -105196,12 +105217,12 @@
       "cost": 40000.0,
       "is_fixed": false,
       "total_gaji": 1240000.0,
-      "bonus_kpi": 349606.0,
+      "bonus_kpi": 233071.0,
       "additional": 0.0,
       "bonus": 349475.0,
       "hukuman": 0.0,
       "bon": 250000.0,
-      "thp": 1689081.0,
+      "thp": 1572546.0,
       "status": "Draft"
     },
     {
@@ -105215,12 +105236,12 @@
       "cost": 1850000.0,
       "is_fixed": true,
       "total_gaji": 1850000.0,
-      "bonus_kpi": 0.0,
+      "bonus_kpi": 233333.0,
       "additional": 0.0,
       "bonus": 340769.0,
       "hukuman": 0.0,
       "bon": 1544000.0,
-      "thp": 646769.0,
+      "thp": 880102.0,
       "status": "Draft"
     },
     {
@@ -105234,12 +105255,12 @@
       "cost": 1300000.0,
       "is_fixed": true,
       "total_gaji": 1300000.0,
-      "bonus_kpi": 0.0,
+      "bonus_kpi": 233333.0,
       "additional": 0.0,
       "bonus": 340769.0,
       "hukuman": 0.0,
       "bon": 820000.0,
-      "thp": 820769.0,
+      "thp": 1054102.0,
       "status": "Draft"
     },
     {
@@ -105310,12 +105331,12 @@
       "cost": 40000.0,
       "is_fixed": false,
       "total_gaji": 320000.0,
-      "bonus_kpi": 0.0,
+      "bonus_kpi": 233333.0,
       "additional": 0.0,
       "bonus": 0.0,
       "hukuman": 0.0,
       "bon": 0.0,
-      "thp": 320000.0,
+      "thp": 553333.0,
       "status": "Draft"
     },
     {
@@ -105329,12 +105350,12 @@
       "cost": 40000.0,
       "is_fixed": false,
       "total_gaji": 160000.0,
-      "bonus_kpi": 0.0,
+      "bonus_kpi": 233333.0,
       "additional": 0.0,
       "bonus": 0.0,
       "hukuman": 0.0,
       "bon": 0.0,
-      "thp": 160000.0,
+      "thp": 393333.0,
       "status": "Draft"
     },
     {
@@ -105359,12 +105380,12 @@
   ],
   "rosterSummary": {
     "total_gaji": 13430000.0,
-    "total_bonus_kpi": 1361631.0,
+    "total_bonus_kpi": 1841086.0,
     "total_additional": 0.0,
     "total_bonus": 2065307.0,
     "total_hukuman": 0.0,
     "total_bon": 3314000.0,
-    "grand_total_thp": 13542938.0,
+    "grand_total_thp": 14022393.0,
     "total_karyawan": 12
   },
   "oktoberLogOrder": {
@@ -124867,12 +124888,12 @@
           "cost": 40000.0,
           "is_fixed": false,
           "total_gaji": 1120000.0,
-          "bonus_kpi": 347112.0,
+          "bonus_kpi": 231408.0,
           "additional": 0.0,
           "bonus": 346981.0,
           "hukuman": 0.0,
           "bon": 700000.0,
-          "thp": 1114093.0,
+          "thp": 998389.0,
           "status": "Draft"
         },
         {
@@ -124886,12 +124907,12 @@
           "cost": 40000.0,
           "is_fixed": false,
           "total_gaji": 1280000.0,
-          "bonus_kpi": 346981.0,
+          "bonus_kpi": 231321.0,
           "additional": 0.0,
           "bonus": 346544.0,
           "hukuman": 0.0,
           "bon": 0.0,
-          "thp": 1973525.0,
+          "thp": 1857865.0,
           "status": "Draft"
         },
         {
@@ -124905,12 +124926,12 @@
           "cost": 40000.0,
           "is_fixed": false,
           "total_gaji": 1160000.0,
-          "bonus_kpi": 341162.0,
+          "bonus_kpi": 227442.0,
           "additional": 0.0,
           "bonus": 340769.0,
           "hukuman": 0.0,
           "bon": 0.0,
-          "thp": 1841931.0,
+          "thp": 1728211.0,
           "status": "Draft"
         },
         {
@@ -124924,12 +124945,12 @@
           "cost": 40000.0,
           "is_fixed": false,
           "total_gaji": 1240000.0,
-          "bonus_kpi": 349606.0,
+          "bonus_kpi": 233071.0,
           "additional": 0.0,
           "bonus": 349475.0,
           "hukuman": 0.0,
           "bon": 250000.0,
-          "thp": 1689081.0,
+          "thp": 1572546.0,
           "status": "Draft"
         },
         {
@@ -124943,12 +124964,12 @@
           "cost": 1850000.0,
           "is_fixed": true,
           "total_gaji": 1850000.0,
-          "bonus_kpi": 0.0,
+          "bonus_kpi": 233333.0,
           "additional": 0.0,
           "bonus": 340769.0,
           "hukuman": 0.0,
           "bon": 1544000.0,
-          "thp": 646769.0,
+          "thp": 880102.0,
           "status": "Draft"
         },
         {
@@ -124962,12 +124983,12 @@
           "cost": 1300000.0,
           "is_fixed": true,
           "total_gaji": 1300000.0,
-          "bonus_kpi": 0.0,
+          "bonus_kpi": 233333.0,
           "additional": 0.0,
           "bonus": 340769.0,
           "hukuman": 0.0,
           "bon": 820000.0,
-          "thp": 820769.0,
+          "thp": 1054102.0,
           "status": "Draft"
         },
         {
@@ -125038,12 +125059,12 @@
           "cost": 40000.0,
           "is_fixed": false,
           "total_gaji": 320000.0,
-          "bonus_kpi": 0.0,
+          "bonus_kpi": 233333.0,
           "additional": 0.0,
           "bonus": 0.0,
           "hukuman": 0.0,
           "bon": 0.0,
-          "thp": 320000.0,
+          "thp": 553333.0,
           "status": "Draft"
         },
         {
@@ -125057,12 +125078,12 @@
           "cost": 40000.0,
           "is_fixed": false,
           "total_gaji": 160000.0,
-          "bonus_kpi": 0.0,
+          "bonus_kpi": 233333.0,
           "additional": 0.0,
           "bonus": 0.0,
           "hukuman": 0.0,
           "bon": 0.0,
-          "thp": 160000.0,
+          "thp": 393333.0,
           "status": "Draft"
         },
         {
@@ -126444,12 +126465,12 @@
           "cost": 40000.0,
           "is_fixed": false,
           "total_gaji": 1320000.0,
-          "bonus_kpi": 348031.0,
+          "bonus_kpi": 232021.0,
           "additional": 0.0,
           "bonus": 252896.0,
           "hukuman": 0.0,
           "bon": 200000.0,
-          "thp": 1720927.0,
+          "thp": 1604917.0,
           "status": "Draft"
         },
         {
@@ -126463,12 +126484,12 @@
           "cost": 40000.0,
           "is_fixed": false,
           "total_gaji": 1160000.0,
-          "bonus_kpi": 347244.0,
+          "bonus_kpi": 231496.0,
           "additional": 0.0,
           "bonus": 252801.0,
           "hukuman": 0.0,
           "bon": 250000.0,
-          "thp": 1510045.0,
+          "thp": 1394297.0,
           "status": "Draft"
         },
         {
@@ -126482,12 +126503,12 @@
           "cost": 40000.0,
           "is_fixed": false,
           "total_gaji": 1240000.0,
-          "bonus_kpi": 326944.0,
+          "bonus_kpi": 217962.0,
           "additional": 0.0,
           "bonus": 248561.0,
           "hukuman": 0.0,
           "bon": 0.0,
-          "thp": 1815505.0,
+          "thp": 1706523.0,
           "status": "Draft"
         },
         {
@@ -126501,12 +126522,12 @@
           "cost": 40000.0,
           "is_fixed": false,
           "total_gaji": 1240000.0,
-          "bonus_kpi": 350000.0,
+          "bonus_kpi": 233333.0,
           "additional": 0.0,
           "bonus": 254713.0,
           "hukuman": 0.0,
           "bon": 250000.0,
-          "thp": 1594713.0,
+          "thp": 1478046.0,
           "status": "Draft"
         },
         {
@@ -126520,12 +126541,12 @@
           "cost": 1850000.0,
           "is_fixed": true,
           "total_gaji": 1850000.0,
-          "bonus_kpi": 0.0,
+          "bonus_kpi": 233333.0,
           "additional": 0.0,
           "bonus": 252801.0,
           "hukuman": 0.0,
           "bon": 2056200.0,
-          "thp": 46601.0,
+          "thp": 279934.0,
           "status": "Draft"
         },
         {
@@ -126539,12 +126560,12 @@
           "cost": 1300000.0,
           "is_fixed": true,
           "total_gaji": 1300000.0,
-          "bonus_kpi": 0.0,
+          "bonus_kpi": 233333.0,
           "additional": 0.0,
           "bonus": 252801.0,
           "hukuman": 0.0,
           "bon": 450000.0,
-          "thp": 1102801.0,
+          "thp": 1336134.0,
           "status": "Draft"
         },
         {
@@ -126615,12 +126636,12 @@
           "cost": 40000.0,
           "is_fixed": false,
           "total_gaji": 160000.0,
-          "bonus_kpi": 0.0,
+          "bonus_kpi": 233333.0,
           "additional": 0.0,
           "bonus": 0.0,
           "hukuman": 0.0,
           "bon": 0.0,
-          "thp": 160000.0,
+          "thp": 393333.0,
           "status": "Draft"
         },
         {
@@ -126634,12 +126655,12 @@
           "cost": 40000.0,
           "is_fixed": false,
           "total_gaji": 80000.0,
-          "bonus_kpi": 0.0,
+          "bonus_kpi": 233333.0,
           "additional": 0.0,
           "bonus": 0.0,
           "hukuman": 0.0,
           "bon": 0.0,
-          "thp": 80000.0,
+          "thp": 313333.0,
           "status": "Draft"
         },
         {
@@ -127837,12 +127858,12 @@
           "cost": 40000.0,
           "is_fixed": false,
           "total_gaji": 1240000.0,
-          "bonus_kpi": 346325.0,
+          "bonus_kpi": 230883.0,
           "additional": 0.0,
           "bonus": 0.0,
           "hukuman": 0.0,
           "bon": 0.0,
-          "thp": 1586325.0,
+          "thp": 1470883.0,
           "status": "Draft"
         },
         {
@@ -127856,12 +127877,12 @@
           "cost": 40000.0,
           "is_fixed": false,
           "total_gaji": 1160000.0,
-          "bonus_kpi": 336875.0,
+          "bonus_kpi": 224583.0,
           "additional": 0.0,
           "bonus": 0.0,
           "hukuman": 0.0,
           "bon": 0.0,
-          "thp": 1496875.0,
+          "thp": 1384583.0,
           "status": "Draft"
         },
         {
@@ -127875,12 +127896,12 @@
           "cost": 40000.0,
           "is_fixed": false,
           "total_gaji": 1200000.0,
-          "bonus_kpi": 329787.0,
+          "bonus_kpi": 219858.0,
           "additional": 0.0,
           "bonus": 0.0,
           "hukuman": 0.0,
           "bon": 0.0,
-          "thp": 1529787.0,
+          "thp": 1419858.0,
           "status": "Draft"
         },
         {
@@ -127894,12 +127915,12 @@
           "cost": 40000.0,
           "is_fixed": false,
           "total_gaji": 1200000.0,
-          "bonus_kpi": 346850.0,
+          "bonus_kpi": 231233.0,
           "additional": 0.0,
           "bonus": 0.0,
           "hukuman": 0.0,
           "bon": 250000.0,
-          "thp": 1296850.0,
+          "thp": 1181233.0,
           "status": "Draft"
         },
         {
@@ -127913,12 +127934,12 @@
           "cost": 1850000.0,
           "is_fixed": true,
           "total_gaji": 1850000.0,
-          "bonus_kpi": 0.0,
+          "bonus_kpi": 233333.0,
           "additional": 0.0,
           "bonus": 0.0,
           "hukuman": 0.0,
           "bon": 1824000.0,
-          "thp": 26000.0,
+          "thp": 259333.0,
           "status": "Draft"
         },
         {
@@ -127932,12 +127953,12 @@
           "cost": 1300000.0,
           "is_fixed": true,
           "total_gaji": 1300000.0,
-          "bonus_kpi": 0.0,
+          "bonus_kpi": 233333.0,
           "additional": 0.0,
           "bonus": 0.0,
           "hukuman": 0.0,
           "bon": 905000.0,
-          "thp": 395000.0,
+          "thp": 628333.0,
           "status": "Draft"
         },
         {
@@ -128502,15 +128523,6 @@
         },
         {
           "id": "ex_nrc_49",
-          "tanggal": "2026-12-28",
-          "bulan": "2026-12",
-          "jenis": "OPEX",
-          "kategori": "OPEX Lainnya",
-          "deskripsi": "HDD",
-          "nilai": 2945000.0
-        },
-        {
-          "id": "ex_nrc_50",
           "tanggal": "2026-12-30",
           "bulan": "2026-12",
           "jenis": "OPEX",
@@ -128519,7 +128531,7 @@
           "nilai": 112000.0
         },
         {
-          "id": "ex_nrc_51",
+          "id": "ex_nrc_50",
           "tanggal": "2026-12-30",
           "bulan": "2026-12",
           "jenis": "COGS",
@@ -128528,7 +128540,7 @@
           "nilai": 1272000.0
         },
         {
-          "id": "ex_nrc_52",
+          "id": "ex_nrc_51",
           "tanggal": "2026-12-31",
           "bulan": "2026-12",
           "jenis": "COGS",
@@ -129204,10 +129216,10 @@
           "tanggal_iso": "2026-12-28",
           "first_of_day": true,
           "masuk": 1000000.0,
-          "keluar": 2945000.0,
-          "balance": 71237000.0,
-          "ket_masuk": "Transfer",
-          "ket_keluar": "HDD"
+          "keluar": 0.0,
+          "balance": 74182000.0,
+          "ket_masuk": "",
+          "ket_keluar": ""
         },
         {
           "id": "det_nrc_62",
@@ -129216,7 +129228,7 @@
           "first_of_day": false,
           "masuk": 1155000.0,
           "keluar": 0.0,
-          "balance": 72392000.0,
+          "balance": 75337000.0,
           "ket_masuk": "",
           "ket_keluar": ""
         },
@@ -129227,7 +129239,7 @@
           "first_of_day": true,
           "masuk": 2000000.0,
           "keluar": 0.0,
-          "balance": 74392000.0,
+          "balance": 77337000.0,
           "ket_masuk": "",
           "ket_keluar": ""
         },
@@ -129238,7 +129250,7 @@
           "first_of_day": false,
           "masuk": 275000.0,
           "keluar": 0.0,
-          "balance": 74667000.0,
+          "balance": 77612000.0,
           "ket_masuk": "",
           "ket_keluar": ""
         },
@@ -129249,7 +129261,7 @@
           "first_of_day": true,
           "masuk": 2695000.0,
           "keluar": 112000.0,
-          "balance": 77250000.0,
+          "balance": 80195000.0,
           "ket_masuk": "Transfer",
           "ket_keluar": "Dop Paralon"
         },
@@ -129260,7 +129272,7 @@
           "first_of_day": false,
           "masuk": 600000.0,
           "keluar": 1272000.0,
-          "balance": 76578000.0,
+          "balance": 79523000.0,
           "ket_masuk": "Transfer",
           "ket_keluar": "Cetakan"
         },
@@ -129271,7 +129283,7 @@
           "first_of_day": true,
           "masuk": 675000.0,
           "keluar": 950000.0,
-          "balance": 76303000.0,
+          "balance": 79248000.0,
           "ket_masuk": "Transfer",
           "ket_keluar": "Frame"
         },
@@ -129282,15 +129294,15 @@
           "first_of_day": false,
           "masuk": 600000.0,
           "keluar": 0.0,
-          "balance": 76903000.0,
+          "balance": 79848000.0,
           "ket_masuk": "",
           "ket_keluar": ""
         }
       ],
       "summary": {
         "total_masuk": 108475000.0,
-        "total_keluar": 31572000.0,
-        "ending_balance": 76903000.0,
+        "total_keluar": 28627000.0,
+        "ending_balance": 79848000.0,
         "total_rows": 68
       },
       "rosterGaji": [
@@ -129305,12 +129317,12 @@
           "cost": 40000.0,
           "is_fixed": false,
           "total_gaji": 1200000.0,
-          "bonus_kpi": 348687.0,
+          "bonus_kpi": 232458.0,
           "additional": 0.0,
           "bonus": 0.0,
           "hukuman": 0.0,
           "bon": 0.0,
-          "thp": 1548687.0,
+          "thp": 1432458.0,
           "status": "Draft"
         },
         {
@@ -129324,12 +129336,12 @@
           "cost": 40000.0,
           "is_fixed": false,
           "total_gaji": 1280000.0,
-          "bonus_kpi": 338538.0,
+          "bonus_kpi": 225692.0,
           "additional": 0.0,
           "bonus": 0.0,
           "hukuman": 0.0,
           "bon": 0.0,
-          "thp": 1618538.0,
+          "thp": 1505692.0,
           "status": "Draft"
         },
         {
@@ -129343,12 +129355,12 @@
           "cost": 40000.0,
           "is_fixed": false,
           "total_gaji": 1240000.0,
-          "bonus_kpi": 325194.0,
+          "bonus_kpi": 216796.0,
           "additional": 0.0,
           "bonus": 0.0,
           "hukuman": 0.0,
           "bon": 0.0,
-          "thp": 1565194.0,
+          "thp": 1456796.0,
           "status": "Draft"
         },
         {
@@ -129362,12 +129374,12 @@
           "cost": 40000.0,
           "is_fixed": false,
           "total_gaji": 1240000.0,
-          "bonus_kpi": 349212.0,
+          "bonus_kpi": 232808.0,
           "additional": 0.0,
           "bonus": 0.0,
           "hukuman": 0.0,
           "bon": 250000.0,
-          "thp": 1339212.0,
+          "thp": 1222808.0,
           "status": "Draft"
         },
         {
@@ -129381,12 +129393,12 @@
           "cost": 1850000.0,
           "is_fixed": true,
           "total_gaji": 1850000.0,
-          "bonus_kpi": 0.0,
+          "bonus_kpi": 233333.0,
           "additional": 0.0,
           "bonus": 0.0,
           "hukuman": 0.0,
           "bon": 522000.0,
-          "thp": 1328000.0,
+          "thp": 1561333.0,
           "status": "Draft"
         },
         {
@@ -129400,12 +129412,12 @@
           "cost": 1300000.0,
           "is_fixed": true,
           "total_gaji": 1300000.0,
-          "bonus_kpi": 0.0,
+          "bonus_kpi": 233333.0,
           "additional": 0.0,
           "bonus": 0.0,
           "hukuman": 0.0,
           "bon": 1100000.0,
-          "thp": 200000.0,
+          "thp": 433333.0,
           "status": "Draft"
         },
         {
@@ -131509,12 +131521,12 @@
         "cost": 40000.0,
         "is_fixed": false,
         "total_gaji": 1120000.0,
-        "bonus_kpi": 347112.0,
+        "bonus_kpi": 231408.0,
         "additional": 0.0,
         "bonus": 346981.0,
         "hukuman": 0.0,
         "bon": 700000.0,
-        "thp": 1114093.0,
+        "thp": 998389.0,
         "status": "Draft"
       },
       {
@@ -131528,12 +131540,12 @@
         "cost": 40000.0,
         "is_fixed": false,
         "total_gaji": 1280000.0,
-        "bonus_kpi": 346981.0,
+        "bonus_kpi": 231321.0,
         "additional": 0.0,
         "bonus": 346544.0,
         "hukuman": 0.0,
         "bon": 0.0,
-        "thp": 1973525.0,
+        "thp": 1857865.0,
         "status": "Draft"
       },
       {
@@ -131547,12 +131559,12 @@
         "cost": 40000.0,
         "is_fixed": false,
         "total_gaji": 1160000.0,
-        "bonus_kpi": 341162.0,
+        "bonus_kpi": 227442.0,
         "additional": 0.0,
         "bonus": 340769.0,
         "hukuman": 0.0,
         "bon": 0.0,
-        "thp": 1841931.0,
+        "thp": 1728211.0,
         "status": "Draft"
       },
       {
@@ -131566,12 +131578,12 @@
         "cost": 40000.0,
         "is_fixed": false,
         "total_gaji": 1240000.0,
-        "bonus_kpi": 349606.0,
+        "bonus_kpi": 233071.0,
         "additional": 0.0,
         "bonus": 349475.0,
         "hukuman": 0.0,
         "bon": 250000.0,
-        "thp": 1689081.0,
+        "thp": 1572546.0,
         "status": "Draft"
       },
       {
@@ -131585,12 +131597,12 @@
         "cost": 1850000.0,
         "is_fixed": true,
         "total_gaji": 1850000.0,
-        "bonus_kpi": 0.0,
+        "bonus_kpi": 233333.0,
         "additional": 0.0,
         "bonus": 340769.0,
         "hukuman": 0.0,
         "bon": 1544000.0,
-        "thp": 646769.0,
+        "thp": 880102.0,
         "status": "Draft"
       },
       {
@@ -131604,12 +131616,12 @@
         "cost": 1300000.0,
         "is_fixed": true,
         "total_gaji": 1300000.0,
-        "bonus_kpi": 0.0,
+        "bonus_kpi": 233333.0,
         "additional": 0.0,
         "bonus": 340769.0,
         "hukuman": 0.0,
         "bon": 820000.0,
-        "thp": 820769.0,
+        "thp": 1054102.0,
         "status": "Draft"
       },
       {
@@ -131680,12 +131692,12 @@
         "cost": 40000.0,
         "is_fixed": false,
         "total_gaji": 320000.0,
-        "bonus_kpi": 0.0,
+        "bonus_kpi": 233333.0,
         "additional": 0.0,
         "bonus": 0.0,
         "hukuman": 0.0,
         "bon": 0.0,
-        "thp": 320000.0,
+        "thp": 553333.0,
         "status": "Draft"
       },
       {
@@ -131699,12 +131711,12 @@
         "cost": 40000.0,
         "is_fixed": false,
         "total_gaji": 160000.0,
-        "bonus_kpi": 0.0,
+        "bonus_kpi": 233333.0,
         "additional": 0.0,
         "bonus": 0.0,
         "hukuman": 0.0,
         "bon": 0.0,
-        "thp": 160000.0,
+        "thp": 393333.0,
         "status": "Draft"
       },
       {
@@ -131739,12 +131751,12 @@
         "cost": 40000.0,
         "is_fixed": false,
         "total_gaji": 1320000.0,
-        "bonus_kpi": 348031.0,
+        "bonus_kpi": 232021.0,
         "additional": 0.0,
         "bonus": 252896.0,
         "hukuman": 0.0,
         "bon": 200000.0,
-        "thp": 1720927.0,
+        "thp": 1604917.0,
         "status": "Draft"
       },
       {
@@ -131758,12 +131770,12 @@
         "cost": 40000.0,
         "is_fixed": false,
         "total_gaji": 1160000.0,
-        "bonus_kpi": 347244.0,
+        "bonus_kpi": 231496.0,
         "additional": 0.0,
         "bonus": 252801.0,
         "hukuman": 0.0,
         "bon": 250000.0,
-        "thp": 1510045.0,
+        "thp": 1394297.0,
         "status": "Draft"
       },
       {
@@ -131777,12 +131789,12 @@
         "cost": 40000.0,
         "is_fixed": false,
         "total_gaji": 1240000.0,
-        "bonus_kpi": 326944.0,
+        "bonus_kpi": 217962.0,
         "additional": 0.0,
         "bonus": 248561.0,
         "hukuman": 0.0,
         "bon": 0.0,
-        "thp": 1815505.0,
+        "thp": 1706523.0,
         "status": "Draft"
       },
       {
@@ -131796,12 +131808,12 @@
         "cost": 40000.0,
         "is_fixed": false,
         "total_gaji": 1240000.0,
-        "bonus_kpi": 350000.0,
+        "bonus_kpi": 233333.0,
         "additional": 0.0,
         "bonus": 254713.0,
         "hukuman": 0.0,
         "bon": 250000.0,
-        "thp": 1594713.0,
+        "thp": 1478046.0,
         "status": "Draft"
       },
       {
@@ -131815,12 +131827,12 @@
         "cost": 1850000.0,
         "is_fixed": true,
         "total_gaji": 1850000.0,
-        "bonus_kpi": 0.0,
+        "bonus_kpi": 233333.0,
         "additional": 0.0,
         "bonus": 252801.0,
         "hukuman": 0.0,
         "bon": 2056200.0,
-        "thp": 46601.0,
+        "thp": 279934.0,
         "status": "Draft"
       },
       {
@@ -131834,12 +131846,12 @@
         "cost": 1300000.0,
         "is_fixed": true,
         "total_gaji": 1300000.0,
-        "bonus_kpi": 0.0,
+        "bonus_kpi": 233333.0,
         "additional": 0.0,
         "bonus": 252801.0,
         "hukuman": 0.0,
         "bon": 450000.0,
-        "thp": 1102801.0,
+        "thp": 1336134.0,
         "status": "Draft"
       },
       {
@@ -131910,12 +131922,12 @@
         "cost": 40000.0,
         "is_fixed": false,
         "total_gaji": 160000.0,
-        "bonus_kpi": 0.0,
+        "bonus_kpi": 233333.0,
         "additional": 0.0,
         "bonus": 0.0,
         "hukuman": 0.0,
         "bon": 0.0,
-        "thp": 160000.0,
+        "thp": 393333.0,
         "status": "Draft"
       },
       {
@@ -131929,12 +131941,12 @@
         "cost": 40000.0,
         "is_fixed": false,
         "total_gaji": 80000.0,
-        "bonus_kpi": 0.0,
+        "bonus_kpi": 233333.0,
         "additional": 0.0,
         "bonus": 0.0,
         "hukuman": 0.0,
         "bon": 0.0,
-        "thp": 80000.0,
+        "thp": 313333.0,
         "status": "Draft"
       },
       {
@@ -131969,12 +131981,12 @@
         "cost": 40000.0,
         "is_fixed": false,
         "total_gaji": 1240000.0,
-        "bonus_kpi": 346325.0,
+        "bonus_kpi": 230883.0,
         "additional": 0.0,
         "bonus": 0.0,
         "hukuman": 0.0,
         "bon": 0.0,
-        "thp": 1586325.0,
+        "thp": 1470883.0,
         "status": "Draft"
       },
       {
@@ -131988,12 +132000,12 @@
         "cost": 40000.0,
         "is_fixed": false,
         "total_gaji": 1160000.0,
-        "bonus_kpi": 336875.0,
+        "bonus_kpi": 224583.0,
         "additional": 0.0,
         "bonus": 0.0,
         "hukuman": 0.0,
         "bon": 0.0,
-        "thp": 1496875.0,
+        "thp": 1384583.0,
         "status": "Draft"
       },
       {
@@ -132007,12 +132019,12 @@
         "cost": 40000.0,
         "is_fixed": false,
         "total_gaji": 1200000.0,
-        "bonus_kpi": 329787.0,
+        "bonus_kpi": 219858.0,
         "additional": 0.0,
         "bonus": 0.0,
         "hukuman": 0.0,
         "bon": 0.0,
-        "thp": 1529787.0,
+        "thp": 1419858.0,
         "status": "Draft"
       },
       {
@@ -132026,12 +132038,12 @@
         "cost": 40000.0,
         "is_fixed": false,
         "total_gaji": 1200000.0,
-        "bonus_kpi": 346850.0,
+        "bonus_kpi": 231233.0,
         "additional": 0.0,
         "bonus": 0.0,
         "hukuman": 0.0,
         "bon": 250000.0,
-        "thp": 1296850.0,
+        "thp": 1181233.0,
         "status": "Draft"
       },
       {
@@ -132045,12 +132057,12 @@
         "cost": 1850000.0,
         "is_fixed": true,
         "total_gaji": 1850000.0,
-        "bonus_kpi": 0.0,
+        "bonus_kpi": 233333.0,
         "additional": 0.0,
         "bonus": 0.0,
         "hukuman": 0.0,
         "bon": 1824000.0,
-        "thp": 26000.0,
+        "thp": 259333.0,
         "status": "Draft"
       },
       {
@@ -132064,12 +132076,12 @@
         "cost": 1300000.0,
         "is_fixed": true,
         "total_gaji": 1300000.0,
-        "bonus_kpi": 0.0,
+        "bonus_kpi": 233333.0,
         "additional": 0.0,
         "bonus": 0.0,
         "hukuman": 0.0,
         "bon": 905000.0,
-        "thp": 395000.0,
+        "thp": 628333.0,
         "status": "Draft"
       },
       {
@@ -132199,12 +132211,12 @@
         "cost": 40000.0,
         "is_fixed": false,
         "total_gaji": 1200000.0,
-        "bonus_kpi": 348687.0,
+        "bonus_kpi": 232458.0,
         "additional": 0.0,
         "bonus": 0.0,
         "hukuman": 0.0,
         "bon": 0.0,
-        "thp": 1548687.0,
+        "thp": 1432458.0,
         "status": "Draft"
       },
       {
@@ -132218,12 +132230,12 @@
         "cost": 40000.0,
         "is_fixed": false,
         "total_gaji": 1280000.0,
-        "bonus_kpi": 338538.0,
+        "bonus_kpi": 225692.0,
         "additional": 0.0,
         "bonus": 0.0,
         "hukuman": 0.0,
         "bon": 0.0,
-        "thp": 1618538.0,
+        "thp": 1505692.0,
         "status": "Draft"
       },
       {
@@ -132237,12 +132249,12 @@
         "cost": 40000.0,
         "is_fixed": false,
         "total_gaji": 1240000.0,
-        "bonus_kpi": 325194.0,
+        "bonus_kpi": 216796.0,
         "additional": 0.0,
         "bonus": 0.0,
         "hukuman": 0.0,
         "bon": 0.0,
-        "thp": 1565194.0,
+        "thp": 1456796.0,
         "status": "Draft"
       },
       {
@@ -132256,12 +132268,12 @@
         "cost": 40000.0,
         "is_fixed": false,
         "total_gaji": 1240000.0,
-        "bonus_kpi": 349212.0,
+        "bonus_kpi": 232808.0,
         "additional": 0.0,
         "bonus": 0.0,
         "hukuman": 0.0,
         "bon": 250000.0,
-        "thp": 1339212.0,
+        "thp": 1222808.0,
         "status": "Draft"
       },
       {
@@ -132275,12 +132287,12 @@
         "cost": 1850000.0,
         "is_fixed": true,
         "total_gaji": 1850000.0,
-        "bonus_kpi": 0.0,
+        "bonus_kpi": 233333.0,
         "additional": 0.0,
         "bonus": 0.0,
         "hukuman": 0.0,
         "bon": 522000.0,
-        "thp": 1328000.0,
+        "thp": 1561333.0,
         "status": "Draft"
       },
       {
@@ -132294,12 +132306,12 @@
         "cost": 1300000.0,
         "is_fixed": true,
         "total_gaji": 1300000.0,
-        "bonus_kpi": 0.0,
+        "bonus_kpi": 233333.0,
         "additional": 0.0,
         "bonus": 0.0,
         "hukuman": 0.0,
         "bon": 1100000.0,
-        "thp": 200000.0,
+        "thp": 433333.0,
         "status": "Draft"
       },
       {
@@ -237038,10 +237050,10 @@
         "cash": 306741000,
         "transfer": 702992450,
         "cogs": 174280000,
-        "opex": 226048245,
-        "outcome": 400328245,
-        "nettProfit": 609405205,
-        "margin": 60.35,
+        "opex": 223103245,
+        "outcome": 397383245,
+        "nettProfit": 612350205,
+        "margin": 60.64,
         "months": [
           {
             "month": 1,
@@ -244918,10 +244930,10 @@
             "cash": 17090000,
             "transfer": 91385000,
             "cogs": 14701500,
-            "opex": 16870500,
-            "outcome": 31572000,
-            "nettProfit": 76903000,
-            "margin": 70.89,
+            "opex": 13925500,
+            "outcome": 28627000,
+            "nettProfit": 79848000,
+            "margin": 73.61,
             "ads": 3000000,
             "rekapItems": [],
             "pembagian": {
@@ -245533,14 +245545,6 @@
                 "jenis": "OPEX",
                 "kategori": "Listrik & Air",
                 "nilai": 503000
-              },
-              {
-                "tgl": "2026-12-28",
-                "day": 28,
-                "desc": "HDD",
-                "jenis": "OPEX",
-                "kategori": "OPEX Lainnya",
-                "nilai": 2945000
               },
               {
                 "tgl": "2026-12-30",
@@ -329478,6 +329482,6 @@
       "2026-11"
     ],
     "graceWindowDays": 7,
-    "evaluatedAtWib": "2026-12-31T19:05:46.766641+07:00"
+    "evaluatedAtWib": "2026-12-31T19:22:36.784544+07:00"
   }
 }
