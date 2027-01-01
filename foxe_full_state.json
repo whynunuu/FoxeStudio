@@ -66672,6 +66672,32 @@
       "pembayaran": "Lunas",
       "admin": "INDAH",
       "fotografer": "SAKA"
+    },
+    {
+      "id": "or_1",
+      "tanggal": "2027-01-01",
+      "client": "Radhitia Aidanadi Kusumah",
+      "paket": "Large Group",
+      "tanggalFoto": "2027-01-10",
+      "cash": 0.0,
+      "transfer": 100000.0,
+      "total": 100000.0,
+      "pembayaran": "DP",
+      "admin": "AMEL",
+      "fotografer": ""
+    },
+    {
+      "id": "or_2",
+      "tanggal": "2027-01-01",
+      "client": "Fatih",
+      "paket": "Single",
+      "tanggalFoto": "2027-01-01",
+      "cash": 0.0,
+      "transfer": 100000.0,
+      "total": 100000.0,
+      "pembayaran": "Lunas",
+      "admin": "AMEL",
+      "fotografer": ""
     }
   ],
   "shifts": [
@@ -75182,6 +75208,18 @@
       "tanggal": "2026-12-31",
       "nama": "SAKA",
       "slot": 1
+    },
+    {
+      "id": "sh_1",
+      "tanggal": "2027-01-01",
+      "nama": "AMEL",
+      "slot": 1
+    },
+    {
+      "id": "sh_2",
+      "tanggal": "2027-01-01",
+      "nama": "SAKA",
+      "slot": 1
     }
   ],
   "expenses": [
@@ -80884,6 +80922,15 @@
     },
     {
       "id": "ex_nrc_33",
+      "tanggal": "2026-12-14",
+      "bulan": "2026-12",
+      "jenis": "OPEX",
+      "kategori": "OPEX Lainnya",
+      "deskripsi": "Cat St Dipan",
+      "nilai": 553000.0
+    },
+    {
+      "id": "ex_nrc_34",
       "tanggal": "2026-12-15",
       "bulan": "2026-12",
       "jenis": "OPEX",
@@ -80892,16 +80939,16 @@
       "nilai": 108000.0
     },
     {
-      "id": "ex_nrc_34",
+      "id": "ex_nrc_35",
       "tanggal": "2026-12-15",
       "bulan": "2026-12",
       "jenis": "OPEX",
       "kategori": "OPEX Lainnya",
-      "deskripsi": "Cat Studio Dipan",
+      "deskripsi": "Anam Cat Studio Dipan",
       "nilai": 350000.0
     },
     {
-      "id": "ex_nrc_35",
+      "id": "ex_nrc_36",
       "tanggal": "2026-12-17",
       "bulan": "2026-12",
       "jenis": "OPEX",
@@ -80910,7 +80957,7 @@
       "nilai": 8000.0
     },
     {
-      "id": "ex_nrc_36",
+      "id": "ex_nrc_37",
       "tanggal": "2026-12-18",
       "bulan": "2026-12",
       "jenis": "OPEX",
@@ -80919,7 +80966,7 @@
       "nilai": 500000.0
     },
     {
-      "id": "ex_nrc_37",
+      "id": "ex_nrc_38",
       "tanggal": "2026-12-18",
       "bulan": "2026-12",
       "jenis": "OPEX",
@@ -80928,7 +80975,7 @@
       "nilai": 490000.0
     },
     {
-      "id": "ex_nrc_38",
+      "id": "ex_nrc_39",
       "tanggal": "2026-12-20",
       "bulan": "2026-12",
       "jenis": "OPEX",
@@ -80937,7 +80984,7 @@
       "nilai": 503000.0
     },
     {
-      "id": "ex_nrc_39",
+      "id": "ex_nrc_40",
       "tanggal": "2026-12-20",
       "bulan": "2026-12",
       "jenis": "COGS",
@@ -80946,7 +80993,7 @@
       "nilai": 1847000.0
     },
     {
-      "id": "ex_nrc_40",
+      "id": "ex_nrc_41",
       "tanggal": "2026-12-21",
       "bulan": "2026-12",
       "jenis": "OPEX",
@@ -80955,7 +81002,7 @@
       "nilai": 8000.0
     },
     {
-      "id": "ex_nrc_41",
+      "id": "ex_nrc_42",
       "tanggal": "2026-12-21",
       "bulan": "2026-12",
       "jenis": "COGS",
@@ -80964,7 +81011,7 @@
       "nilai": 950000.0
     },
     {
-      "id": "ex_nrc_42",
+      "id": "ex_nrc_43",
       "tanggal": "2026-12-21",
       "bulan": "2026-12",
       "jenis": "COGS",
@@ -80973,7 +81020,7 @@
       "nilai": 70000.0
     },
     {
-      "id": "ex_nrc_43",
+      "id": "ex_nrc_44",
       "tanggal": "2026-12-22",
       "bulan": "2026-12",
       "jenis": "OPEX",
@@ -80982,7 +81029,7 @@
       "nilai": 500000.0
     },
     {
-      "id": "ex_nrc_44",
+      "id": "ex_nrc_45",
       "tanggal": "2026-12-22",
       "bulan": "2026-12",
       "jenis": "OPEX",
@@ -80991,7 +81038,7 @@
       "nilai": 450000.0
     },
     {
-      "id": "ex_nrc_45",
+      "id": "ex_nrc_46",
       "tanggal": "2026-12-22",
       "bulan": "2026-12",
       "jenis": "COGS",
@@ -81000,7 +81047,7 @@
       "nilai": 1567000.0
     },
     {
-      "id": "ex_nrc_46",
+      "id": "ex_nrc_47",
       "tanggal": "2026-12-23",
       "bulan": "2026-12",
       "jenis": "OPEX",
@@ -81009,7 +81056,7 @@
       "nilai": 1200000.0
     },
     {
-      "id": "ex_nrc_47",
+      "id": "ex_nrc_48",
       "tanggal": "2026-12-25",
       "bulan": "2026-12",
       "jenis": "OPEX",
@@ -81018,7 +81065,7 @@
       "nilai": 452500.0
     },
     {
-      "id": "ex_nrc_48",
+      "id": "ex_nrc_49",
       "tanggal": "2026-12-25",
       "bulan": "2026-12",
       "jenis": "OPEX",
@@ -81027,7 +81074,7 @@
       "nilai": 154000.0
     },
     {
-      "id": "ex_nrc_49",
+      "id": "ex_nrc_50",
       "tanggal": "2026-12-26",
       "bulan": "2026-12",
       "jenis": "COGS",
@@ -81036,7 +81083,7 @@
       "nilai": 3364500.0
     },
     {
-      "id": "ex_nrc_50",
+      "id": "ex_nrc_51",
       "tanggal": "2026-12-26",
       "bulan": "2026-12",
       "jenis": "OPEX",
@@ -81045,7 +81092,7 @@
       "nilai": 503000.0
     },
     {
-      "id": "ex_nrc_51",
+      "id": "ex_nrc_52",
       "tanggal": "2026-12-29",
       "bulan": "2026-12",
       "jenis": "OPEX",
@@ -81054,7 +81101,7 @@
       "nilai": 95000.0
     },
     {
-      "id": "ex_nrc_52",
+      "id": "ex_nrc_53",
       "tanggal": "2026-12-30",
       "bulan": "2026-12",
       "jenis": "OPEX",
@@ -81063,7 +81110,7 @@
       "nilai": 112000.0
     },
     {
-      "id": "ex_nrc_53",
+      "id": "ex_nrc_54",
       "tanggal": "2026-12-30",
       "bulan": "2026-12",
       "jenis": "COGS",
@@ -81072,7 +81119,7 @@
       "nilai": 1272000.0
     },
     {
-      "id": "ex_nrc_54",
+      "id": "ex_nrc_55",
       "tanggal": "2026-12-30",
       "bulan": "2026-12",
       "jenis": "OPEX",
@@ -81081,7 +81128,7 @@
       "nilai": 180000.0
     },
     {
-      "id": "ex_nrc_55",
+      "id": "ex_nrc_56",
       "tanggal": "2026-12-31",
       "bulan": "2026-12",
       "jenis": "COGS",
@@ -81090,7 +81137,7 @@
       "nilai": 950000.0
     },
     {
-      "id": "ex_nrc_56",
+      "id": "ex_nrc_57",
       "tanggal": "2026-12-31",
       "bulan": "2026-12",
       "jenis": "OPEX",
@@ -81099,7 +81146,7 @@
       "nilai": 160000.0
     },
     {
-      "id": "ex_nrc_57",
+      "id": "ex_nrc_58",
       "tanggal": "2026-12-31",
       "bulan": "2026-12",
       "jenis": "COGS",
@@ -82869,6 +82916,14 @@
       "dp": 0.0,
       "sesiFoto": 6.0,
       "transaksi": 6.0
+    },
+    {
+      "id": "ld_1",
+      "tanggal": "2027-01-01",
+      "leads": 0.0,
+      "dp": 1.0,
+      "sesiFoto": 1.0,
+      "transaksi": 2.0
     },
     {
       "id": "ld_3",
@@ -95583,6 +95638,12 @@
   ],
   "sync": [
     {
+      "id": "sy_20270101-0759",
+      "mulai": "2027-01-01T07:59:28.417293+00:00",
+      "status": "sukses",
+      "ringkas": "Smart Sync OK [2027-01]: 2 order aktif (cutoff 2027-01-01), 252 pipeline Des, 3 bulan frozen dari cache (5 file live diunduh)."
+    },
+    {
       "id": "sy_20261231-2059",
       "mulai": "2026-12-31T20:59:00.692387+00:00",
       "status": "sukses",
@@ -97280,7 +97341,7 @@
     "file1_des_id": "1H2KsFGwYojpSuxaw3zzxZ6UZKhMAemdo",
     "file2_des_id": "1ce_o0xCIMfMl4V0tP2R3eQO93fIPR5uOH14RVX4JbgE",
     "wisuda_15des_id": "1dhwxpLiBdJxknLkSUE-RjNTAX-n8gB_P",
-    "last_sync": "2026-12-31T20:59:00.992271+00:00"
+    "last_sync": "2027-01-01T07:59:28.639624+00:00"
   },
   "neracaDetail": [
     {
@@ -128469,6 +128530,15 @@
         },
         {
           "id": "ex_nrc_33",
+          "tanggal": "2026-12-14",
+          "bulan": "2026-12",
+          "jenis": "OPEX",
+          "kategori": "OPEX Lainnya",
+          "deskripsi": "Cat St Dipan",
+          "nilai": 553000.0
+        },
+        {
+          "id": "ex_nrc_34",
           "tanggal": "2026-12-15",
           "bulan": "2026-12",
           "jenis": "OPEX",
@@ -128477,16 +128547,16 @@
           "nilai": 108000.0
         },
         {
-          "id": "ex_nrc_34",
+          "id": "ex_nrc_35",
           "tanggal": "2026-12-15",
           "bulan": "2026-12",
           "jenis": "OPEX",
           "kategori": "OPEX Lainnya",
-          "deskripsi": "Cat Studio Dipan",
+          "deskripsi": "Anam Cat Studio Dipan",
           "nilai": 350000.0
         },
         {
-          "id": "ex_nrc_35",
+          "id": "ex_nrc_36",
           "tanggal": "2026-12-17",
           "bulan": "2026-12",
           "jenis": "OPEX",
@@ -128495,7 +128565,7 @@
           "nilai": 8000.0
         },
         {
-          "id": "ex_nrc_36",
+          "id": "ex_nrc_37",
           "tanggal": "2026-12-18",
           "bulan": "2026-12",
           "jenis": "OPEX",
@@ -128504,7 +128574,7 @@
           "nilai": 500000.0
         },
         {
-          "id": "ex_nrc_37",
+          "id": "ex_nrc_38",
           "tanggal": "2026-12-18",
           "bulan": "2026-12",
           "jenis": "OPEX",
@@ -128513,7 +128583,7 @@
           "nilai": 490000.0
         },
         {
-          "id": "ex_nrc_38",
+          "id": "ex_nrc_39",
           "tanggal": "2026-12-20",
           "bulan": "2026-12",
           "jenis": "OPEX",
@@ -128522,7 +128592,7 @@
           "nilai": 503000.0
         },
         {
-          "id": "ex_nrc_39",
+          "id": "ex_nrc_40",
           "tanggal": "2026-12-20",
           "bulan": "2026-12",
           "jenis": "COGS",
@@ -128531,7 +128601,7 @@
           "nilai": 1847000.0
         },
         {
-          "id": "ex_nrc_40",
+          "id": "ex_nrc_41",
           "tanggal": "2026-12-21",
           "bulan": "2026-12",
           "jenis": "OPEX",
@@ -128540,7 +128610,7 @@
           "nilai": 8000.0
         },
         {
-          "id": "ex_nrc_41",
+          "id": "ex_nrc_42",
           "tanggal": "2026-12-21",
           "bulan": "2026-12",
           "jenis": "COGS",
@@ -128549,7 +128619,7 @@
           "nilai": 950000.0
         },
         {
-          "id": "ex_nrc_42",
+          "id": "ex_nrc_43",
           "tanggal": "2026-12-21",
           "bulan": "2026-12",
           "jenis": "COGS",
@@ -128558,7 +128628,7 @@
           "nilai": 70000.0
         },
         {
-          "id": "ex_nrc_43",
+          "id": "ex_nrc_44",
           "tanggal": "2026-12-22",
           "bulan": "2026-12",
           "jenis": "OPEX",
@@ -128567,7 +128637,7 @@
           "nilai": 500000.0
         },
         {
-          "id": "ex_nrc_44",
+          "id": "ex_nrc_45",
           "tanggal": "2026-12-22",
           "bulan": "2026-12",
           "jenis": "OPEX",
@@ -128576,7 +128646,7 @@
           "nilai": 450000.0
         },
         {
-          "id": "ex_nrc_45",
+          "id": "ex_nrc_46",
           "tanggal": "2026-12-22",
           "bulan": "2026-12",
           "jenis": "COGS",
@@ -128585,7 +128655,7 @@
           "nilai": 1567000.0
         },
         {
-          "id": "ex_nrc_46",
+          "id": "ex_nrc_47",
           "tanggal": "2026-12-23",
           "bulan": "2026-12",
           "jenis": "OPEX",
@@ -128594,7 +128664,7 @@
           "nilai": 1200000.0
         },
         {
-          "id": "ex_nrc_47",
+          "id": "ex_nrc_48",
           "tanggal": "2026-12-25",
           "bulan": "2026-12",
           "jenis": "OPEX",
@@ -128603,7 +128673,7 @@
           "nilai": 452500.0
         },
         {
-          "id": "ex_nrc_48",
+          "id": "ex_nrc_49",
           "tanggal": "2026-12-25",
           "bulan": "2026-12",
           "jenis": "OPEX",
@@ -128612,7 +128682,7 @@
           "nilai": 154000.0
         },
         {
-          "id": "ex_nrc_49",
+          "id": "ex_nrc_50",
           "tanggal": "2026-12-26",
           "bulan": "2026-12",
           "jenis": "COGS",
@@ -128621,7 +128691,7 @@
           "nilai": 3364500.0
         },
         {
-          "id": "ex_nrc_50",
+          "id": "ex_nrc_51",
           "tanggal": "2026-12-26",
           "bulan": "2026-12",
           "jenis": "OPEX",
@@ -128630,7 +128700,7 @@
           "nilai": 503000.0
         },
         {
-          "id": "ex_nrc_51",
+          "id": "ex_nrc_52",
           "tanggal": "2026-12-29",
           "bulan": "2026-12",
           "jenis": "OPEX",
@@ -128639,7 +128709,7 @@
           "nilai": 95000.0
         },
         {
-          "id": "ex_nrc_52",
+          "id": "ex_nrc_53",
           "tanggal": "2026-12-30",
           "bulan": "2026-12",
           "jenis": "OPEX",
@@ -128648,7 +128718,7 @@
           "nilai": 112000.0
         },
         {
-          "id": "ex_nrc_53",
+          "id": "ex_nrc_54",
           "tanggal": "2026-12-30",
           "bulan": "2026-12",
           "jenis": "COGS",
@@ -128657,7 +128727,7 @@
           "nilai": 1272000.0
         },
         {
-          "id": "ex_nrc_54",
+          "id": "ex_nrc_55",
           "tanggal": "2026-12-30",
           "bulan": "2026-12",
           "jenis": "OPEX",
@@ -128666,7 +128736,7 @@
           "nilai": 180000.0
         },
         {
-          "id": "ex_nrc_55",
+          "id": "ex_nrc_56",
           "tanggal": "2026-12-31",
           "bulan": "2026-12",
           "jenis": "COGS",
@@ -128675,7 +128745,7 @@
           "nilai": 950000.0
         },
         {
-          "id": "ex_nrc_56",
+          "id": "ex_nrc_57",
           "tanggal": "2026-12-31",
           "bulan": "2026-12",
           "jenis": "OPEX",
@@ -128684,7 +128754,7 @@
           "nilai": 160000.0
         },
         {
-          "id": "ex_nrc_57",
+          "id": "ex_nrc_58",
           "tanggal": "2026-12-31",
           "bulan": "2026-12",
           "jenis": "COGS",
@@ -129081,287 +129151,287 @@
         },
         {
           "id": "det_nrc_36",
-          "tgl": 15,
-          "tanggal_iso": "2026-12-15",
-          "first_of_day": true,
-          "masuk": 6390000.0,
-          "keluar": 108000.0,
-          "balance": 41825000.0,
+          "tgl": 14,
+          "tanggal_iso": "2026-12-14",
+          "first_of_day": false,
+          "masuk": 0.0,
+          "keluar": 553000.0,
+          "balance": 34990000.0,
           "ket_masuk": "Transfer",
-          "ket_keluar": "Makan Malem Wisuda"
+          "ket_keluar": "Cat St Dipan"
         },
         {
           "id": "det_nrc_37",
           "tgl": 15,
           "tanggal_iso": "2026-12-15",
-          "first_of_day": false,
-          "masuk": 1510000.0,
-          "keluar": 350000.0,
-          "balance": 42985000.0,
+          "first_of_day": true,
+          "masuk": 6390000.0,
+          "keluar": 108000.0,
+          "balance": 41272000.0,
           "ket_masuk": "Transfer",
-          "ket_keluar": "Cat Studio Dipan"
+          "ket_keluar": "Makan Malem Wisuda"
         },
         {
           "id": "det_nrc_38",
-          "tgl": 16,
-          "tanggal_iso": "2026-12-16",
-          "first_of_day": true,
-          "masuk": 5050000.0,
-          "keluar": 0.0,
-          "balance": 48035000.0,
-          "ket_masuk": "",
-          "ket_keluar": ""
+          "tgl": 15,
+          "tanggal_iso": "2026-12-15",
+          "first_of_day": false,
+          "masuk": 1510000.0,
+          "keluar": 350000.0,
+          "balance": 42432000.0,
+          "ket_masuk": "Transfer",
+          "ket_keluar": "Anam Cat Studio Dipan"
         },
         {
           "id": "det_nrc_39",
           "tgl": 16,
           "tanggal_iso": "2026-12-16",
-          "first_of_day": false,
-          "masuk": 300000.0,
+          "first_of_day": true,
+          "masuk": 5050000.0,
           "keluar": 0.0,
-          "balance": 48335000.0,
+          "balance": 47482000.0,
           "ket_masuk": "",
           "ket_keluar": ""
         },
         {
           "id": "det_nrc_40",
-          "tgl": 17,
-          "tanggal_iso": "2026-12-17",
-          "first_of_day": true,
-          "masuk": 2825000.0,
-          "keluar": 8000.0,
-          "balance": 51152000.0,
-          "ket_masuk": "Cash",
-          "ket_keluar": "Galon"
+          "tgl": 16,
+          "tanggal_iso": "2026-12-16",
+          "first_of_day": false,
+          "masuk": 300000.0,
+          "keluar": 0.0,
+          "balance": 47782000.0,
+          "ket_masuk": "",
+          "ket_keluar": ""
         },
         {
           "id": "det_nrc_41",
           "tgl": 17,
           "tanggal_iso": "2026-12-17",
-          "first_of_day": false,
-          "masuk": 100000.0,
-          "keluar": 0.0,
-          "balance": 51252000.0,
-          "ket_masuk": "",
-          "ket_keluar": ""
+          "first_of_day": true,
+          "masuk": 2825000.0,
+          "keluar": 8000.0,
+          "balance": 50599000.0,
+          "ket_masuk": "Cash",
+          "ket_keluar": "Galon"
         },
         {
           "id": "det_nrc_42",
-          "tgl": 18,
-          "tanggal_iso": "2026-12-18",
-          "first_of_day": true,
-          "masuk": 3455000.0,
-          "keluar": 500000.0,
-          "balance": 54207000.0,
-          "ket_masuk": "Transfer",
-          "ket_keluar": "Ads"
+          "tgl": 17,
+          "tanggal_iso": "2026-12-17",
+          "first_of_day": false,
+          "masuk": 100000.0,
+          "keluar": 0.0,
+          "balance": 50699000.0,
+          "ket_masuk": "",
+          "ket_keluar": ""
         },
         {
           "id": "det_nrc_43",
           "tgl": 18,
           "tanggal_iso": "2026-12-18",
+          "first_of_day": true,
+          "masuk": 3455000.0,
+          "keluar": 500000.0,
+          "balance": 53654000.0,
+          "ket_masuk": "Transfer",
+          "ket_keluar": "Ads"
+        },
+        {
+          "id": "det_nrc_44",
+          "tgl": 18,
+          "tanggal_iso": "2026-12-18",
           "first_of_day": false,
           "masuk": 250000.0,
           "keluar": 490000.0,
-          "balance": 53967000.0,
+          "balance": 53414000.0,
           "ket_masuk": "Transfer",
           "ket_keluar": "Sewa Alas Wisuda"
         },
         {
-          "id": "det_nrc_44",
+          "id": "det_nrc_45",
           "tgl": 19,
           "tanggal_iso": "2026-12-19",
           "first_of_day": true,
           "masuk": 3075000.0,
           "keluar": 0.0,
-          "balance": 57042000.0,
+          "balance": 56489000.0,
           "ket_masuk": "",
           "ket_keluar": ""
-        },
-        {
-          "id": "det_nrc_45",
-          "tgl": 20,
-          "tanggal_iso": "2026-12-20",
-          "first_of_day": true,
-          "masuk": 2535000.0,
-          "keluar": 503000.0,
-          "balance": 59074000.0,
-          "ket_masuk": "Transfer",
-          "ket_keluar": "Listrik"
         },
         {
           "id": "det_nrc_46",
           "tgl": 20,
           "tanggal_iso": "2026-12-20",
-          "first_of_day": false,
-          "masuk": 1100000.0,
-          "keluar": 1847000.0,
-          "balance": 58327000.0,
+          "first_of_day": true,
+          "masuk": 2535000.0,
+          "keluar": 503000.0,
+          "balance": 58521000.0,
           "ket_masuk": "Transfer",
-          "ket_keluar": "Cetakan"
+          "ket_keluar": "Listrik"
         },
         {
           "id": "det_nrc_47",
-          "tgl": 21,
-          "tanggal_iso": "2026-12-21",
-          "first_of_day": true,
-          "masuk": 5510000.0,
-          "keluar": 8000.0,
-          "balance": 63829000.0,
-          "ket_masuk": "Cash",
-          "ket_keluar": "Galon"
+          "tgl": 20,
+          "tanggal_iso": "2026-12-20",
+          "first_of_day": false,
+          "masuk": 1100000.0,
+          "keluar": 1847000.0,
+          "balance": 57774000.0,
+          "ket_masuk": "Transfer",
+          "ket_keluar": "Cetakan"
         },
         {
           "id": "det_nrc_48",
           "tgl": 21,
           "tanggal_iso": "2026-12-21",
-          "first_of_day": false,
-          "masuk": 800000.0,
-          "keluar": 950000.0,
-          "balance": 63679000.0,
-          "ket_masuk": "Transfer",
-          "ket_keluar": "Frame"
+          "first_of_day": true,
+          "masuk": 5510000.0,
+          "keluar": 8000.0,
+          "balance": 63276000.0,
+          "ket_masuk": "Cash",
+          "ket_keluar": "Galon"
         },
         {
           "id": "det_nrc_49",
           "tgl": 21,
           "tanggal_iso": "2026-12-21",
           "first_of_day": false,
-          "masuk": 0.0,
-          "keluar": 70000.0,
-          "balance": 63609000.0,
+          "masuk": 800000.0,
+          "keluar": 950000.0,
+          "balance": 63126000.0,
           "ket_masuk": "Transfer",
-          "ket_keluar": "Kabel Printer"
+          "ket_keluar": "Frame"
         },
         {
           "id": "det_nrc_50",
-          "tgl": 22,
-          "tanggal_iso": "2026-12-22",
-          "first_of_day": true,
-          "masuk": 2335000.0,
-          "keluar": 500000.0,
-          "balance": 65444000.0,
+          "tgl": 21,
+          "tanggal_iso": "2026-12-21",
+          "first_of_day": false,
+          "masuk": 0.0,
+          "keluar": 70000.0,
+          "balance": 63056000.0,
           "ket_masuk": "Transfer",
-          "ket_keluar": "Ads"
+          "ket_keluar": "Kabel Printer"
         },
         {
           "id": "det_nrc_51",
           "tgl": 22,
           "tanggal_iso": "2026-12-22",
-          "first_of_day": false,
-          "masuk": 2875000.0,
-          "keluar": 450000.0,
-          "balance": 67869000.0,
+          "first_of_day": true,
+          "masuk": 2335000.0,
+          "keluar": 500000.0,
+          "balance": 64891000.0,
           "ket_masuk": "Transfer",
-          "ket_keluar": "Bundling Lia"
+          "ket_keluar": "Ads"
         },
         {
           "id": "det_nrc_52",
           "tgl": 22,
           "tanggal_iso": "2026-12-22",
           "first_of_day": false,
+          "masuk": 2875000.0,
+          "keluar": 450000.0,
+          "balance": 67316000.0,
+          "ket_masuk": "Transfer",
+          "ket_keluar": "Bundling Lia"
+        },
+        {
+          "id": "det_nrc_53",
+          "tgl": 22,
+          "tanggal_iso": "2026-12-22",
+          "first_of_day": false,
           "masuk": 0.0,
           "keluar": 1567000.0,
-          "balance": 66302000.0,
+          "balance": 65749000.0,
           "ket_masuk": "Transfer",
           "ket_keluar": "Cetakan"
         },
         {
-          "id": "det_nrc_53",
+          "id": "det_nrc_54",
           "tgl": 23,
           "tanggal_iso": "2026-12-23",
           "first_of_day": true,
           "masuk": 2100000.0,
           "keluar": 1200000.0,
-          "balance": 67202000.0,
+          "balance": 66649000.0,
           "ket_masuk": "Transfer",
           "ket_keluar": "Tiang Rel Photoboth"
         },
         {
-          "id": "det_nrc_54",
+          "id": "det_nrc_55",
           "tgl": 24,
           "tanggal_iso": "2026-12-24",
           "first_of_day": true,
           "masuk": 2785000.0,
           "keluar": 0.0,
-          "balance": 69987000.0,
+          "balance": 69434000.0,
           "ket_masuk": "",
           "ket_keluar": ""
-        },
-        {
-          "id": "det_nrc_55",
-          "tgl": 25,
-          "tanggal_iso": "2026-12-25",
-          "first_of_day": true,
-          "masuk": 2580000.0,
-          "keluar": 452500.0,
-          "balance": 72114500.0,
-          "ket_masuk": "Transfer",
-          "ket_keluar": "Clouds Web Foxe"
         },
         {
           "id": "det_nrc_56",
           "tgl": 25,
           "tanggal_iso": "2026-12-25",
-          "first_of_day": false,
-          "masuk": 500000.0,
-          "keluar": 154000.0,
-          "balance": 72460500.0,
+          "first_of_day": true,
+          "masuk": 2580000.0,
+          "keluar": 452500.0,
+          "balance": 71561500.0,
           "ket_masuk": "Transfer",
-          "ket_keluar": "Cat Limbo"
+          "ket_keluar": "Clouds Web Foxe"
         },
         {
           "id": "det_nrc_57",
-          "tgl": 26,
-          "tanggal_iso": "2026-12-26",
-          "first_of_day": true,
-          "masuk": 2385000.0,
-          "keluar": 3364500.0,
-          "balance": 71481000.0,
+          "tgl": 25,
+          "tanggal_iso": "2026-12-25",
+          "first_of_day": false,
+          "masuk": 500000.0,
+          "keluar": 154000.0,
+          "balance": 71907500.0,
           "ket_masuk": "Transfer",
-          "ket_keluar": "Cetakan"
+          "ket_keluar": "Cat Limbo"
         },
         {
           "id": "det_nrc_58",
           "tgl": 26,
           "tanggal_iso": "2026-12-26",
-          "first_of_day": false,
-          "masuk": 290000.0,
-          "keluar": 503000.0,
-          "balance": 71268000.0,
+          "first_of_day": true,
+          "masuk": 2385000.0,
+          "keluar": 3364500.0,
+          "balance": 70928000.0,
           "ket_masuk": "Transfer",
-          "ket_keluar": "Listrik"
+          "ket_keluar": "Cetakan"
         },
         {
           "id": "det_nrc_59",
-          "tgl": 27,
-          "tanggal_iso": "2026-12-27",
-          "first_of_day": true,
-          "masuk": 1350000.0,
-          "keluar": 0.0,
-          "balance": 72618000.0,
-          "ket_masuk": "",
-          "ket_keluar": ""
+          "tgl": 26,
+          "tanggal_iso": "2026-12-26",
+          "first_of_day": false,
+          "masuk": 290000.0,
+          "keluar": 503000.0,
+          "balance": 70715000.0,
+          "ket_masuk": "Transfer",
+          "ket_keluar": "Listrik"
         },
         {
           "id": "det_nrc_60",
           "tgl": 27,
           "tanggal_iso": "2026-12-27",
-          "first_of_day": false,
-          "masuk": 200000.0,
+          "first_of_day": true,
+          "masuk": 1350000.0,
           "keluar": 0.0,
-          "balance": 72818000.0,
+          "balance": 72065000.0,
           "ket_masuk": "",
           "ket_keluar": ""
         },
         {
           "id": "det_nrc_61",
-          "tgl": 28,
-          "tanggal_iso": "2026-12-28",
-          "first_of_day": true,
-          "masuk": 1000000.0,
+          "tgl": 27,
+          "tanggal_iso": "2026-12-27",
+          "first_of_day": false,
+          "masuk": 200000.0,
           "keluar": 0.0,
-          "balance": 73818000.0,
+          "balance": 72265000.0,
           "ket_masuk": "",
           "ket_keluar": ""
         },
@@ -129369,107 +129439,118 @@
           "id": "det_nrc_62",
           "tgl": 28,
           "tanggal_iso": "2026-12-28",
-          "first_of_day": false,
-          "masuk": 1155000.0,
+          "first_of_day": true,
+          "masuk": 1000000.0,
           "keluar": 0.0,
-          "balance": 74973000.0,
+          "balance": 73265000.0,
           "ket_masuk": "",
           "ket_keluar": ""
         },
         {
           "id": "det_nrc_63",
-          "tgl": 29,
-          "tanggal_iso": "2026-12-29",
-          "first_of_day": true,
-          "masuk": 2000000.0,
-          "keluar": 95000.0,
-          "balance": 76878000.0,
-          "ket_masuk": "Transfer",
-          "ket_keluar": "3m , lakban"
+          "tgl": 28,
+          "tanggal_iso": "2026-12-28",
+          "first_of_day": false,
+          "masuk": 1155000.0,
+          "keluar": 0.0,
+          "balance": 74420000.0,
+          "ket_masuk": "",
+          "ket_keluar": ""
         },
         {
           "id": "det_nrc_64",
           "tgl": 29,
           "tanggal_iso": "2026-12-29",
-          "first_of_day": false,
-          "masuk": 275000.0,
-          "keluar": 0.0,
-          "balance": 77153000.0,
-          "ket_masuk": "",
-          "ket_keluar": ""
+          "first_of_day": true,
+          "masuk": 2000000.0,
+          "keluar": 95000.0,
+          "balance": 76325000.0,
+          "ket_masuk": "Transfer",
+          "ket_keluar": "3m , lakban"
         },
         {
           "id": "det_nrc_65",
-          "tgl": 30,
-          "tanggal_iso": "2026-12-30",
-          "first_of_day": true,
-          "masuk": 2695000.0,
-          "keluar": 112000.0,
-          "balance": 79736000.0,
-          "ket_masuk": "Transfer",
-          "ket_keluar": "Dop Paralon"
+          "tgl": 29,
+          "tanggal_iso": "2026-12-29",
+          "first_of_day": false,
+          "masuk": 275000.0,
+          "keluar": 0.0,
+          "balance": 76600000.0,
+          "ket_masuk": "",
+          "ket_keluar": ""
         },
         {
           "id": "det_nrc_66",
           "tgl": 30,
           "tanggal_iso": "2026-12-30",
-          "first_of_day": false,
-          "masuk": 600000.0,
-          "keluar": 1272000.0,
-          "balance": 79064000.0,
+          "first_of_day": true,
+          "masuk": 2695000.0,
+          "keluar": 112000.0,
+          "balance": 79183000.0,
           "ket_masuk": "Transfer",
-          "ket_keluar": "Cetakan"
+          "ket_keluar": "Dop Paralon"
         },
         {
           "id": "det_nrc_67",
           "tgl": 30,
           "tanggal_iso": "2026-12-30",
           "first_of_day": false,
-          "masuk": 0.0,
-          "keluar": 180000.0,
-          "balance": 78884000.0,
+          "masuk": 600000.0,
+          "keluar": 1272000.0,
+          "balance": 78511000.0,
           "ket_masuk": "Transfer",
-          "ket_keluar": "Kurangan Fame"
+          "ket_keluar": "Cetakan"
         },
         {
           "id": "det_nrc_68",
-          "tgl": 31,
-          "tanggal_iso": "2026-12-31",
-          "first_of_day": true,
-          "masuk": 675000.0,
-          "keluar": 950000.0,
-          "balance": 78609000.0,
+          "tgl": 30,
+          "tanggal_iso": "2026-12-30",
+          "first_of_day": false,
+          "masuk": 0.0,
+          "keluar": 180000.0,
+          "balance": 78331000.0,
           "ket_masuk": "Transfer",
-          "ket_keluar": "Frame"
+          "ket_keluar": "Kurangan Fame"
         },
         {
           "id": "det_nrc_69",
           "tgl": 31,
           "tanggal_iso": "2026-12-31",
-          "first_of_day": false,
-          "masuk": 600000.0,
-          "keluar": 160000.0,
-          "balance": 79049000.0,
+          "first_of_day": true,
+          "masuk": 675000.0,
+          "keluar": 950000.0,
+          "balance": 78056000.0,
           "ket_masuk": "Transfer",
-          "ket_keluar": "Add Edit"
+          "ket_keluar": "Frame"
         },
         {
           "id": "det_nrc_70",
           "tgl": 31,
           "tanggal_iso": "2026-12-31",
           "first_of_day": false,
+          "masuk": 600000.0,
+          "keluar": 160000.0,
+          "balance": 78496000.0,
+          "ket_masuk": "Transfer",
+          "ket_keluar": "Add Edit"
+        },
+        {
+          "id": "det_nrc_71",
+          "tgl": 31,
+          "tanggal_iso": "2026-12-31",
+          "first_of_day": false,
           "masuk": 0.0,
           "keluar": 1120000.0,
-          "balance": 77929000.0,
+          "balance": 77376000.0,
           "ket_masuk": "Transfer",
           "ket_keluar": "Ruslan"
         }
       ],
       "summary": {
         "total_masuk": 108475000.0,
-        "total_keluar": 30546000.0,
-        "ending_balance": 77929000.0,
-        "total_rows": 70
+        "total_keluar": 31099000.0,
+        "ending_balance": 77376000.0,
+        "total_rows": 71
       },
       "rosterGaji": [
         {
@@ -192648,12 +192729,12 @@
         "admin": "IN",
         "noHp": "dp 100",
         "manual": false,
-        "color": "HIJAU",
-        "statusColor": "hijau",
-        "statusSesi": "confirmed",
-        "statusLabel": "Terjadwal",
-        "statusBadge": "prog",
-        "isDone": false,
+        "color": "BIRU",
+        "statusColor": "biru",
+        "statusSesi": "done",
+        "statusLabel": "Selesai / Hadir",
+        "statusBadge": "crit",
+        "isDone": true,
         "isReschedule": false,
         "dp": 100000.0,
         "sisaPelunasan": 275000.0,
@@ -192662,7 +192743,7 @@
       {
         "id": "sc_bk_2",
         "tgl": "2027-01-01",
-        "waktu": "15:00",
+        "waktu": "15:20",
         "studio": "Studio 1",
         "studioNama": "Studio 1",
         "nama": "Fabiansky Trafada Perkasa",
@@ -192686,6 +192767,56 @@
       },
       {
         "id": "sc_bk_3",
+        "tgl": "2027-01-01",
+        "waktu": "17:00",
+        "studio": "Studio 1",
+        "studioNama": "Studio 1",
+        "nama": "fatih",
+        "paket": "Single",
+        "paketRaw": "Single",
+        "jmlOrang": 1,
+        "harga": 100000.0,
+        "admin": "AL",
+        "noHp": "lunas",
+        "manual": false,
+        "color": "HIJAU",
+        "statusColor": "hijau",
+        "statusSesi": "confirmed",
+        "statusLabel": "Terjadwal",
+        "statusBadge": "prog",
+        "isDone": false,
+        "isReschedule": false,
+        "dp": 100000.0,
+        "sisaPelunasan": 0.0,
+        "kategori": "Studio Reguler"
+      },
+      {
+        "id": "sc_bk_4",
+        "tgl": "2027-01-02",
+        "waktu": "11:00",
+        "studio": "Studio 1",
+        "studioNama": "Studio 1",
+        "nama": "- putri safira",
+        "paket": "SIngle",
+        "paketRaw": "SIngle",
+        "jmlOrang": 1,
+        "harga": 0.0,
+        "admin": "AL",
+        "noHp": "",
+        "manual": false,
+        "color": "HIJAU",
+        "statusColor": "hijau",
+        "statusSesi": "confirmed",
+        "statusLabel": "Terjadwal",
+        "statusBadge": "prog",
+        "isDone": false,
+        "isReschedule": false,
+        "dp": 0.0,
+        "sisaPelunasan": 0.0,
+        "kategori": "Studio Reguler"
+      },
+      {
+        "id": "sc_bk_5",
         "tgl": "2027-01-02",
         "waktu": "12:00",
         "studio": "Studio 1",
@@ -192710,7 +192841,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_4",
+        "id": "sc_bk_6",
         "tgl": "2027-01-02",
         "waktu": "13:00",
         "studio": "Studio 1",
@@ -192735,7 +192866,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_5",
+        "id": "sc_bk_7",
         "tgl": "2027-01-03",
         "waktu": "09:30",
         "studio": "Studio 1",
@@ -192760,7 +192891,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_6",
+        "id": "sc_bk_8",
         "tgl": "2027-01-03",
         "waktu": "13:00",
         "studio": "Studio 1",
@@ -192785,7 +192916,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_7",
+        "id": "sc_bk_9",
         "tgl": "2027-01-04",
         "waktu": "17:00",
         "studio": "Studio 1",
@@ -192810,7 +192941,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_8",
+        "id": "sc_bk_10",
         "tgl": "2027-01-06",
         "waktu": "16:40",
         "studio": "Studio 1",
@@ -192835,7 +192966,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_9",
+        "id": "sc_bk_11",
         "tgl": "2027-01-09",
         "waktu": "10:00",
         "studio": "Studio 1",
@@ -192860,7 +192991,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_10",
+        "id": "sc_bk_12",
         "tgl": "2027-01-09",
         "waktu": "16:00",
         "studio": "Studio 1",
@@ -192885,7 +193016,32 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_11",
+        "id": "sc_bk_13",
+        "tgl": "2027-01-10",
+        "waktu": "13:00",
+        "studio": "Studio 1",
+        "studioNama": "Studio 1",
+        "nama": "Radhitia Aidanadi Kusumah",
+        "paket": "Large Group",
+        "paketRaw": "LG 58",
+        "jmlOrang": 58,
+        "harga": 1450000.0,
+        "admin": "AL",
+        "noHp": "dp 100",
+        "manual": false,
+        "color": "HIJAU",
+        "statusColor": "hijau",
+        "statusSesi": "confirmed",
+        "statusLabel": "Terjadwal",
+        "statusBadge": "prog",
+        "isDone": false,
+        "isReschedule": false,
+        "dp": 100000.0,
+        "sisaPelunasan": 1350000.0,
+        "kategori": "Studio Reguler"
+      },
+      {
+        "id": "sc_bk_14",
         "tgl": "2027-01-17",
         "waktu": "10:00",
         "studio": "Studio 1",
@@ -192910,7 +193066,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_12",
+        "id": "sc_bk_15",
         "tgl": "2027-01-19",
         "waktu": "13:00",
         "studio": "Studio 1",
@@ -192935,7 +193091,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_13",
+        "id": "sc_bk_16",
         "tgl": "2027-01-19",
         "waktu": "13:20",
         "studio": "Studio 1",
@@ -192960,7 +193116,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_14",
+        "id": "sc_bk_17",
         "tgl": "2027-01-19",
         "waktu": "14:00",
         "studio": "Studio 1",
@@ -192985,7 +193141,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_15",
+        "id": "sc_bk_18",
         "tgl": "2027-01-19",
         "waktu": "14:40",
         "studio": "Studio 1",
@@ -193010,7 +193166,7 @@
         "kategori": "Studio Reguler"
       },
       {
-        "id": "sc_bk_16",
+        "id": "sc_bk_19",
         "tgl": "2027-01-21",
         "waktu": "11:00",
         "studio": "Studio 1",
@@ -237216,10 +237372,10 @@
         "cash": 306741000,
         "transfer": 702992450,
         "cogs": 175400000,
-        "opex": 223902245,
-        "outcome": 399302245,
-        "nettProfit": 610431205,
-        "margin": 60.45,
+        "opex": 224455245,
+        "outcome": 399855245,
+        "nettProfit": 609878205,
+        "margin": 60.4,
         "months": [
           {
             "month": 1,
@@ -245096,10 +245252,10 @@
             "cash": 17090000,
             "transfer": 91385000,
             "cogs": 15821500,
-            "opex": 14724500,
-            "outcome": 30546000,
-            "nettProfit": 77929000,
-            "margin": 71.84,
+            "opex": 15277500,
+            "outcome": 31099000,
+            "nettProfit": 77376000,
+            "margin": 71.33,
             "ads": 3000000,
             "rekapItems": [],
             "pembagian": {
@@ -245585,6 +245741,14 @@
                 "nilai": 72000
               },
               {
+                "tgl": "2026-12-14",
+                "day": 14,
+                "desc": "Cat St Dipan",
+                "jenis": "OPEX",
+                "kategori": "OPEX Lainnya",
+                "nilai": 553000
+              },
+              {
                 "tgl": "2026-12-15",
                 "day": 15,
                 "desc": "Makan Malem Wisuda",
@@ -245595,7 +245759,7 @@
               {
                 "tgl": "2026-12-15",
                 "day": 15,
-                "desc": "Cat Studio Dipan",
+                "desc": "Anam Cat Studio Dipan",
                 "jenis": "OPEX",
                 "kategori": "OPEX Lainnya",
                 "nilai": 350000
@@ -284309,8 +284473,48 @@
       "hariBerjalan": 31
     },
     "2027-01": {
-      "orders": [],
-      "shifts": [],
+      "orders": [
+        {
+          "id": "or_1",
+          "tanggal": "2027-01-01",
+          "client": "Radhitia Aidanadi Kusumah",
+          "paket": "Large Group",
+          "tanggalFoto": "2027-01-10",
+          "cash": 0.0,
+          "transfer": 100000.0,
+          "total": 100000.0,
+          "pembayaran": "DP",
+          "admin": "AMEL",
+          "fotografer": ""
+        },
+        {
+          "id": "or_2",
+          "tanggal": "2027-01-01",
+          "client": "Fatih",
+          "paket": "Single",
+          "tanggalFoto": "2027-01-01",
+          "cash": 0.0,
+          "transfer": 100000.0,
+          "total": 100000.0,
+          "pembayaran": "Lunas",
+          "admin": "AMEL",
+          "fotografer": ""
+        }
+      ],
+      "shifts": [
+        {
+          "id": "sh_1",
+          "tanggal": "2027-01-01",
+          "nama": "AMEL",
+          "slot": 1
+        },
+        {
+          "id": "sh_2",
+          "tanggal": "2027-01-01",
+          "nama": "SAKA",
+          "slot": 1
+        }
+      ],
       "cashControl": [
         {
           "id": "cc_2027-01-01",
@@ -284473,9 +284677,9 @@
           "id": "ld_1",
           "tanggal": "2027-01-01",
           "leads": 0.0,
-          "dp": 0.0,
-          "sesiFoto": 0.0,
-          "transaksi": 0.0
+          "dp": 1.0,
+          "sesiFoto": 1.0,
+          "transaksi": 2.0
         },
         {
           "id": "ld_2",
@@ -284711,7 +284915,15 @@
         }
       ],
       "kpi": [],
-      "kpi_raw": {},
+      "kpi_raw": {
+        "AMEL": {
+          "disiplin": [],
+          "akurasi": [],
+          "sop": [],
+          "client": [],
+          "produktivitas": []
+        }
+      },
       "cutoff": "2027-01-01",
       "hariBerjalan": 1
     }
@@ -310722,31 +310934,31 @@
     },
     "2027-01": {
       "bulan": "2027-01",
-      "totalBookings": 16,
-      "potentialOmzet": 7375000.0,
-      "totalDp": 1375000.0,
-      "estimateCashIn": 6000000.0,
-      "remainingCashIn": 6000000.0,
-      "totalPipelineCashIn": 6000000.0,
+      "totalBookings": 19,
+      "potentialOmzet": 8925000.0,
+      "totalDp": 1575000.0,
+      "estimateCashIn": 7075000.0,
+      "remainingCashIn": 7075000.0,
+      "totalPipelineCashIn": 7350000.0,
       "breakdown": {
         "reguler": {
-          "sesi": 16,
-          "nilai": 7375000.0,
-          "dp": 1375000.0
+          "sesi": 19,
+          "nilai": 8925000.0,
+          "dp": 1575000.0
         }
       },
       "statusBreakdown": {
         "done": {
-          "sesi": 0,
-          "nilai": 0,
-          "dp": 0,
-          "cashIn": 0
+          "sesi": 1,
+          "nilai": 375000.0,
+          "dp": 100000.0,
+          "cashIn": 275000.0
         },
         "confirmed": {
-          "sesi": 16,
-          "nilai": 7375000.0,
-          "dp": 1375000.0,
-          "cashIn": 6000000.0
+          "sesi": 18,
+          "nilai": 8550000.0,
+          "dp": 1475000.0,
+          "cashIn": 7075000.0
         },
         "reschedule": {
           "sesi": 0,
@@ -310770,12 +310982,12 @@
           "admin": "IN",
           "noHp": "dp 100",
           "manual": false,
-          "color": "HIJAU",
-          "statusColor": "hijau",
-          "statusSesi": "confirmed",
-          "statusLabel": "Terjadwal",
-          "statusBadge": "prog",
-          "isDone": false,
+          "color": "BIRU",
+          "statusColor": "biru",
+          "statusSesi": "done",
+          "statusLabel": "Selesai / Hadir",
+          "statusBadge": "crit",
+          "isDone": true,
           "isReschedule": false,
           "dp": 100000.0,
           "sisaPelunasan": 275000.0,
@@ -310784,7 +310996,7 @@
         {
           "id": "sc_bk_2",
           "tgl": "2027-01-01",
-          "waktu": "15:00",
+          "waktu": "15:20",
           "studio": "Studio 1",
           "studioNama": "Studio 1",
           "nama": "Fabiansky Trafada Perkasa",
@@ -310808,6 +311020,56 @@
         },
         {
           "id": "sc_bk_3",
+          "tgl": "2027-01-01",
+          "waktu": "17:00",
+          "studio": "Studio 1",
+          "studioNama": "Studio 1",
+          "nama": "fatih",
+          "paket": "Single",
+          "paketRaw": "Single",
+          "jmlOrang": 1,
+          "harga": 100000.0,
+          "admin": "AL",
+          "noHp": "lunas",
+          "manual": false,
+          "color": "HIJAU",
+          "statusColor": "hijau",
+          "statusSesi": "confirmed",
+          "statusLabel": "Terjadwal",
+          "statusBadge": "prog",
+          "isDone": false,
+          "isReschedule": false,
+          "dp": 100000.0,
+          "sisaPelunasan": 0.0,
+          "kategori": "Studio Reguler"
+        },
+        {
+          "id": "sc_bk_4",
+          "tgl": "2027-01-02",
+          "waktu": "11:00",
+          "studio": "Studio 1",
+          "studioNama": "Studio 1",
+          "nama": "- putri safira",
+          "paket": "SIngle",
+          "paketRaw": "SIngle",
+          "jmlOrang": 1,
+          "harga": 0.0,
+          "admin": "AL",
+          "noHp": "",
+          "manual": false,
+          "color": "HIJAU",
+          "statusColor": "hijau",
+          "statusSesi": "confirmed",
+          "statusLabel": "Terjadwal",
+          "statusBadge": "prog",
+          "isDone": false,
+          "isReschedule": false,
+          "dp": 0.0,
+          "sisaPelunasan": 0.0,
+          "kategori": "Studio Reguler"
+        },
+        {
+          "id": "sc_bk_5",
           "tgl": "2027-01-02",
           "waktu": "12:00",
           "studio": "Studio 1",
@@ -310832,7 +311094,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_4",
+          "id": "sc_bk_6",
           "tgl": "2027-01-02",
           "waktu": "13:00",
           "studio": "Studio 1",
@@ -310857,7 +311119,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_5",
+          "id": "sc_bk_7",
           "tgl": "2027-01-03",
           "waktu": "09:30",
           "studio": "Studio 1",
@@ -310882,7 +311144,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_6",
+          "id": "sc_bk_8",
           "tgl": "2027-01-03",
           "waktu": "13:00",
           "studio": "Studio 1",
@@ -310907,7 +311169,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_7",
+          "id": "sc_bk_9",
           "tgl": "2027-01-04",
           "waktu": "17:00",
           "studio": "Studio 1",
@@ -310932,7 +311194,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_8",
+          "id": "sc_bk_10",
           "tgl": "2027-01-06",
           "waktu": "16:40",
           "studio": "Studio 1",
@@ -310957,7 +311219,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_9",
+          "id": "sc_bk_11",
           "tgl": "2027-01-09",
           "waktu": "10:00",
           "studio": "Studio 1",
@@ -310982,7 +311244,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_10",
+          "id": "sc_bk_12",
           "tgl": "2027-01-09",
           "waktu": "16:00",
           "studio": "Studio 1",
@@ -311007,7 +311269,32 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_11",
+          "id": "sc_bk_13",
+          "tgl": "2027-01-10",
+          "waktu": "13:00",
+          "studio": "Studio 1",
+          "studioNama": "Studio 1",
+          "nama": "Radhitia Aidanadi Kusumah",
+          "paket": "Large Group",
+          "paketRaw": "LG 58",
+          "jmlOrang": 58,
+          "harga": 1450000.0,
+          "admin": "AL",
+          "noHp": "dp 100",
+          "manual": false,
+          "color": "HIJAU",
+          "statusColor": "hijau",
+          "statusSesi": "confirmed",
+          "statusLabel": "Terjadwal",
+          "statusBadge": "prog",
+          "isDone": false,
+          "isReschedule": false,
+          "dp": 100000.0,
+          "sisaPelunasan": 1350000.0,
+          "kategori": "Studio Reguler"
+        },
+        {
+          "id": "sc_bk_14",
           "tgl": "2027-01-17",
           "waktu": "10:00",
           "studio": "Studio 1",
@@ -311032,7 +311319,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_12",
+          "id": "sc_bk_15",
           "tgl": "2027-01-19",
           "waktu": "13:00",
           "studio": "Studio 1",
@@ -311057,7 +311344,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_13",
+          "id": "sc_bk_16",
           "tgl": "2027-01-19",
           "waktu": "13:20",
           "studio": "Studio 1",
@@ -311082,7 +311369,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_14",
+          "id": "sc_bk_17",
           "tgl": "2027-01-19",
           "waktu": "14:00",
           "studio": "Studio 1",
@@ -311107,7 +311394,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_15",
+          "id": "sc_bk_18",
           "tgl": "2027-01-19",
           "waktu": "14:40",
           "studio": "Studio 1",
@@ -311132,7 +311419,7 @@
           "kategori": "Studio Reguler"
         },
         {
-          "id": "sc_bk_16",
+          "id": "sc_bk_19",
           "tgl": "2027-01-21",
           "waktu": "11:00",
           "studio": "Studio 1",
@@ -329791,6 +330078,6 @@
       "2026-11"
     ],
     "graceWindowDays": 7,
-    "evaluatedAtWib": "2027-01-01T03:59:00.992271+07:00"
+    "evaluatedAtWib": "2027-01-01T14:59:28.639624+07:00"
   }
 }

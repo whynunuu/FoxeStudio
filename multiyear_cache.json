@@ -44144,10 +44144,10 @@
       "cash": 306741000,
       "transfer": 702992450,
       "cogs": 175400000,
-      "opex": 223902245,
-      "outcome": 399302245,
-      "nettProfit": 610431205,
-      "margin": 60.45,
+      "opex": 224455245,
+      "outcome": 399855245,
+      "nettProfit": 609878205,
+      "margin": 60.4,
       "months": [
         {
           "month": 1,
@@ -52024,10 +52024,10 @@
           "cash": 17090000,
           "transfer": 91385000,
           "cogs": 15821500,
-          "opex": 14724500,
-          "outcome": 30546000,
-          "nettProfit": 77929000,
-          "margin": 71.84,
+          "opex": 15277500,
+          "outcome": 31099000,
+          "nettProfit": 77376000,
+          "margin": 71.33,
           "ads": 3000000,
           "rekapItems": [],
           "pembagian": {
@@ -52513,6 +52513,14 @@
               "nilai": 72000
             },
             {
+              "tgl": "2026-12-14",
+              "day": 14,
+              "desc": "Cat St Dipan",
+              "jenis": "OPEX",
+              "kategori": "OPEX Lainnya",
+              "nilai": 553000
+            },
+            {
               "tgl": "2026-12-15",
               "day": 15,
               "desc": "Makan Malem Wisuda",
@@ -52523,7 +52531,7 @@
             {
               "tgl": "2026-12-15",
               "day": 15,
-              "desc": "Cat Studio Dipan",
+              "desc": "Anam Cat Studio Dipan",
               "jenis": "OPEX",
               "kategori": "OPEX Lainnya",
               "nilai": 350000
